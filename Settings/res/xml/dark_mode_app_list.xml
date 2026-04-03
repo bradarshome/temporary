@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:launchMode="standard" android:layout_width="match_parent" android:layout_height="match_parent" android:title="@string/darkmode_settings" android:key="key_dark_mode_setting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:oplus="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/color_preference_header" android:selectable="false" android:key="preference_header" oplus:isPreferenceVisible="false" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="startup_search" oplus:isPreferenceVisible="false" />
+    <androidx.preference.Preference android:layout="@layout/dark_mode_third_hint" android:selectable="false" android:key="dark_mode_third_app_hint" />
+    <androidx.preference.Preference android:layout="@layout/dark_mode_no_third_app" android:selectable="false" android:key="dark_mode_third_app_empty" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/recommend_open_darkmode_app" android:key="applist_select" android:widgetLayout="@layout/coui_preference_category_widget_layout_textbutton" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/darkmode_other_app_list" android:key="applist_donot_sugguest" android:widgetLayout="@layout/coui_preference_category_widget_layout_textbutton" />
+    <androidx.preference.Preference android:layout="@layout/color_preference_bottom" android:selectable="false" android:key="preference_bottom" oplus:isPreferenceVisible="true" />
+</androidx.preference.PreferenceScreen>

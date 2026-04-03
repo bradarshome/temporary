@@ -1,0 +1,47 @@
+.class Lcom/android/settings/localepicker/LocaleListEditor$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/content/DialogInterface$OnDismissListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/android/settings/localepicker/LocaleListEditor;->showRemoveLocaleWarningDialog()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/settings/localepicker/LocaleListEditor;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/settings/localepicker/LocaleListEditor;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/settings/localepicker/LocaleListEditor$1;->this$0:Lcom/android/settings/localepicker/LocaleListEditor;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onDismiss(Landroid/content/DialogInterface;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/localepicker/LocaleListEditor$1;->this$0:Lcom/android/settings/localepicker/LocaleListEditor;
+
+    const/4 p1, 0x0
+
+    invoke-static {p0, p1}, Lcom/android/settings/localepicker/LocaleListEditor;->o(Lcom/android/settings/localepicker/LocaleListEditor;Z)V
+
+    return-void
+.end method

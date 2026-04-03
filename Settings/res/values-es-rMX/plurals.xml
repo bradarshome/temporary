@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Chip de seguridad</item>
+        <item quantity="other">Chips de seguridad</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Protección de la privacidad protegió su información %1$d vez</item>
+        <item quantity="other">Protección de la privacidad protegió su información %1$d veces</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d vez</item>
+        <item quantity="other">%1$d veces</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">Se seleccionó %d</item>
+        <item quantity="other">Se seleccionaron %d</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">El sistema capturará la pantalla que contiene el informe de errores en %1$d segundo.</item>
+        <item quantity="other">El sistema capturará la pantalla que contiene el informe de errores en %1$d segundos.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d par de nombre de usuario y contraseña está guardado en Contraseñas.</item>
+        <item quantity="other">%d pares de nombre de usuario y contraseña están guardados en Contraseñas.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Página %1$d de %2$d</item>
+        <item quantity="other">Página %1$d de %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Vuelva a intentarlo en %d segundo</item>
+        <item quantity="other">Vuelva a intentarlo en %d segundos</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 vez</item>
+        <item quantity="other">%s veces</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 h</item>
+        <item quantity="other">%s h</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">Se otorgó %1$d permiso</item>
+        <item quantity="other">Se otorgaron %1$d permisos</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s vez</item>
+        <item quantity="other">%s veces</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s aplicación</item>
+        <item quantity="other">%s aplicaciones</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">La contraseña anterior no se puede usar para el restablecimiento después de %1$d intento incorrecto.</item>
+        <item quantity="other">La contraseña anterior no se puede usar para el restablecimiento después de %d intentos incorrectos.</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 agente de confianza activo</item>
+        <item quantity="other">%d agentes de confianza activos</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 aplicación usó memoria en los últimos %2$s</item>
+        <item quantity="other">%1$d aplicaciones usaron memoria en los últimos %2$s</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Si escribe la contraseña nueva cinco veces de manera incorrecta, aún podrá usar la contraseña anterior para restablecer la contraseña en %1$d horas %2$d minutos.</item>
+        <item quantity="other">Si escribe la contraseña nueva cinco veces de manera incorrecta, aún podrá usar la contraseña anterior para restablecer la contraseña durante las próximas %1$d horas %2$d minutos.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Contraseña incorrecta. Queda %1$d intento.</item>
+        <item quantity="other">Contraseña incorrecta. Quedan %d intentos.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">Se puede optimizar %1$d elemento</item>
+        <item quantity="other">Se pueden optimizar %1$d elementos</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d aplicación tiene permisos innecesarios.</item>
+        <item quantity="other">%1$d aplicaciones tienen permisos innecesarios.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Respuesta incorrecta. %1$d intento restante.</item>
+        <item quantity="other">Respuesta incorrecta. %1$d intentos restantes.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Intente de nuevo en %d minuto.</item>
+        <item quantity="other">Inténtelo de nuevo en %d minutos.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Vuelva a intentarlo en %d segundo</item>
+        <item quantity="other">Vuelva a intentarlo en %d segundos</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nueva notificación</item>
+        <item quantity="other">%d notificaciones nuevas</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Intente de nuevo en %d s</item>
+        <item quantity="other">Intente de nuevo en %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">Se cerró %1$d aplicación, se liberaron %2$.2f MB</item>
+        <item quantity="other">Se cerraron %1$d aplicaciones, se liberaron %2$.2f MB</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d aplicación bloqueada</item>
+        <item quantity="other">%1$d aplicaciones bloqueadas</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Se bloqueó %1$d vez</item>
+        <item quantity="other">Bloqueado %1$d veces</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d llamada</item>
+        <item quantity="other">%1$d llamadas</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d mensaje SMS</item>
+        <item quantity="other">%1$d mensajes SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">Se identificó %1$d número</item>
+        <item quantity="other">Se identificaron %1$d números</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">Se protegió %1$d pago</item>
+        <item quantity="other">Se protegieron %1$d pagos</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Se bloqueó %1$d vez</item>
+        <item quantity="other">Bloqueado %1$d veces</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">Se protegió %1$d elemento de información personal</item>
+        <item quantity="other">Se protegieron %1$d elementos de información personal</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">Se bloqueó %1$d pseudo estación base</item>
+        <item quantity="other">Se bloquearon %1$d pseudo estaciones base</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">Se puede optimizar %1$d elemento</item>
+        <item quantity="other">Se pueden optimizar %1$d elementos</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Usted está ahora a %1$d paso para llegar a ser un desarrollador.</item>
+        <item quantity="other">Usted está ahora a %1$d pasos para llegar a ser un desarrollador.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Se otorgó el permiso a %1$d aplicación</item>
+        <item quantity="other">Se otorgó el permiso a %1$d aplicaciones</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d aplicación activada</item>
+        <item quantity="other">%1$d aplicaciones activadas</item>
+    </plurals>
+</resources>

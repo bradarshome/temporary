@@ -1,0 +1,50 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000357",
+      "key": "com.android.settings.open_system_automatic_update",
+      "name": "打开系统自动更新",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "开发者选项",
+        "系统自动更新"
+      ],
+      "description": "\u003c系统自动更新\u003e属于\u003c开关\u003e类设置项，\u003c打开系统自动更新\u003e是\u003c系统自动更新\u003e设置项的一个具体操作指令，主要用于打开开关后，无需用户手动确认，系统会自动进行更新",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_ota_automatic_update"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000358",
+      "key": "com.android.settings.close_system_automatic_update",
+      "name": "关闭系统自动更新",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "开发者选项",
+        "系统自动更新"
+      ],
+      "description": "\u003c系统自动更新\u003e属于\u003c开关\u003e类设置项，\u003c关闭系统自动更新\u003e是\u003c系统自动更新\u003e设置项的一个具体操作指令，主要用于关闭开关后，用户需要手动确认，系统不会自动进行更新",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_ota_automatic_update"
+          }
+        }
+      }
+    }
+  ]
+}

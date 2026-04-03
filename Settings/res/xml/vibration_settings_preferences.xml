@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.StepLessVibrationPreference android:title="@string/ring_alarm_vibration" android:key="ring_vibration" />
+        <com.oplus.settings.widget.preference.StepLessVibrationPreference android:title="@string/sms_notification_vibration" android:key="notification_vibration" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIBottomPreference />
+</PreferenceScreen>

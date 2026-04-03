@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ai_power_translation_height">285.0dp</dimen>
+    <dimen name="ai_power_translation_width">295.0dp</dimen>
+    <dimen name="sud_content_illustration_max_height">468.0dp</dimen>
+    <dimen name="sud_content_illustration_max_width">468.0dp</dimen>
+    <dimen name="switch_user_width">344.0dp</dimen>
+</resources>

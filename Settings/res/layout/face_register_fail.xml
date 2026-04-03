@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="center" android:id="@id/fail_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="344.0dp" style="@style/EnrollSmallTextStyle" />
+    <com.coui.appcompat.button.COUIButton android:gravity="center_horizontal" android:id="@id/retry_btn" android:paddingBottom="3.0dp" android:layout_width="@dimen/biometric_enroll_bottom_btn_width" android:layout_height="@dimen/register_2d_retry_height" android:layout_marginBottom="@dimen/face_enroll_btn_margin_bottom" android:text="@string/enroll_again" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:paddingStart="5.0dp" android:paddingEnd="5.0dp" style="?couiButtonColorfulDefaultStyle" />
+</RelativeLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_bottom_control" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/select_region_bottom_btn_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/wizard_region_picker_button_margin_top" android:layout_marginBottom="@dimen/wizard_region_picker_button_margin_bottom">
+        <com.coui.appcompat.button.COUIButton android:textSize="@dimen/oplus_font_size_16SP" android:id="@id/rl_bottom_control_left" android:layout_width="@dimen/wizard_nav_btn_width" android:layout_height="wrap_content" android:text="@string/back_button_label" android:maxLines="2" android:contentDescription="@string/back_button_label" android:layout_marginEnd="@dimen/wizard_region_picker_button_margin_end" style="?couiButtonColorfulWhiteStyle" />
+        <com.coui.appcompat.button.COUIButton android:textSize="@dimen/oplus_font_size_16SP" android:id="@id/rl_next_step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/next" android:maxLines="2" android:contentDescription="@string/next" android:layout_marginStart="@dimen/wizard_bottom_rl_next_step_margin_start" android:layout_marginEnd="@dimen/wizard_bottom_rl_next_step_margin_end" style="@style/WizardRegionNextBtnStyle" />
+    </LinearLayout>
+</RelativeLayout>

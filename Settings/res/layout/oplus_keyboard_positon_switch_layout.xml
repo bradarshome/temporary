@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:id="@id/rg_keyboard_position" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingTop="40.0dp" android:paddingBottom="27.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/coui_preference_card_margin_horizontal">
+        <LinearLayout android:gravity="end" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/img_default" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oplus_keyboard_position_default" android:forceDarkAllowed="false" />
+                <TextView android:textColor="?couiColorSecondNeutral" android:gravity="center" android:id="@id/tv_default" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxWidth="102.0dp" android:text="@string/screen_zoom_title_default" style="@style/couiTextAppearanceBody" />
+                <RadioButton android:id="@id/rb_default" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="start" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginHorizontal="12.0dp">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/img_raise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/oplus_keyboard_position_raised" android:forceDarkAllowed="false" />
+                <TextView android:textColor="?couiColorSecondNeutral" android:gravity="center" android:id="@id/tv_raise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:maxWidth="102.0dp" android:text="@string/keyboard_position_raise" style="@style/couiTextAppearanceBody" />
+                <RadioButton android:id="@id/rb_raise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@id/tv_desc" android:paddingBottom="30.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/keyboard_position_desc_new" android:layout_below="@android:id/title" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end" android:layout_alignStart="@android:id/title" style="@style/COUIPreferenceSummaryStyle" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

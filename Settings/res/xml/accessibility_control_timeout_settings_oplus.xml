@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_control_timeout_title" android:key="accessibility_control_timeout_preference" settings:keywords="@string/keywords_accessibility_control_timeout_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.EffectiveAnimationViewPreference android:key="accessibility_control_timeout_animate" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/accessibility_timeout_default" android:key="accessibility_control_timeout_default" settings:controller="com.android.settings.accessibility.AccessibilityTimeoutController" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/accessibility_timeout_10secs" android:key="accessibility_control_timeout_10secs" settings:controller="com.android.settings.accessibility.AccessibilityTimeoutController" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/accessibility_timeout_30secs" android:key="accessibility_control_timeout_30secs" settings:controller="com.android.settings.accessibility.AccessibilityTimeoutController" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/accessibility_timeout_1min" android:key="accessibility_control_timeout_1min" settings:controller="com.android.settings.accessibility.AccessibilityTimeoutController" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/accessibility_timeout_2mins" android:key="accessibility_control_timeout_2mins" settings:controller="com.android.settings.accessibility.AccessibilityTimeoutController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="footer_description" settings:top_margin_type="small">
+        <Preference android:layout="@layout/text_description_preference_oplus" android:selectable="false" android:key="footer_description_pref" android:summary="@string/accessibility_control_timeout_tips" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

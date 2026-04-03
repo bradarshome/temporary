@@ -1,0 +1,20 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877270",
+    "id": "536877270",
+    "type": "apk",
+    "name": "auto_ota",
+    "icons": "",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "����һ��APK��������ṩ�û����ɼ��ķ��񡣰����򿪺͹ر�ϵͳ�Զ����¿��ص����������������������ڡ�"
+  },
+  "intent": {
+  },
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_auto_ota.json"
+  }
+}

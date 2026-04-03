@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/GuidePicture" android:layout_width="442.0dp" android:layout_height="244.0dp" android:scaleType="centerInside" android:contentDescription="@null" android:forceDarkAllowed="false" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp">
+        <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/GuideTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp">
+        <TextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="?couiColorSecondNeutral" android:layout_gravity="center_horizontal" android:id="@id/GuideDescription" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="2" />
+    </LinearLayout>
+</LinearLayout>

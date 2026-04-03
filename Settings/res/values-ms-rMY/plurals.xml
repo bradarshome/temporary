@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Cip keselamatan</item>
+        <item quantity="other">Cip keselamatan</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Perlindungan privasi melindungi maklumat anda %1$d kali.</item>
+        <item quantity="other">Perlindungan privasi melindungi maklumat anda %1$d kali.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d kali</item>
+        <item quantity="other">%1$d kali</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d dipilih</item>
+        <item quantity="other">%d dipilih</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Sistem akan menangkap skrin yang mengandungi laporan ralat dalam masa %1$d saat.</item>
+        <item quantity="other">Sistem akan menangkap skrin yang mengandungi laporan ralat dalam masa %1$d saat.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d pasangan nama pengguna dan kata laluan disimpan dalam Kata laluan.</item>
+        <item quantity="other">%d pasangan nama pengguna dan kata laluan disimpan dalam Kata laluan.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Halaman %1$d daripada %2$d</item>
+        <item quantity="other">Halaman %1$d daripada %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Cuba lagi dalam %d saat</item>
+        <item quantity="other">Cuba lagi dalam masa %d saat</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 kali</item>
+        <item quantity="other">%s kali</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 j</item>
+        <item quantity="other">%s j</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d keizinan diberi</item>
+        <item quantity="other">%1$d keizinan diberi</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s kali</item>
+        <item quantity="other">%s kali</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s aplikasi</item>
+        <item quantity="other">%s aplikasi</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Kata laluan lama tidak boleh digunakan untuk menetapkan semula selepas %1$d percubaan yang salah.</item>
+        <item quantity="other">Kata laluan lama tidak boleh digunakan untuk menetapkan semula selepas %d percubaan yang salah.</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 ejen kepercayaan aktif</item>
+        <item quantity="other">%d ejen kepercayaan aktif</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 aplikasi menggunakan memori dalam %2$s yang lalu</item>
+        <item quantity="other">%1$d aplikasi menggunakan memori dalam %2$s yang lalu</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Jika anda memasukkan kata laluan baharu anda dengan salah sebanyak 5 kali, anda masih boleh menggunakan kata laluan lama anda untuk menetapkannya semula dalam masa %1$d j %2$d min yang seterusnya.</item>
+        <item quantity="other">Jika anda memasukkan kata laluan baharu anda dengan salah sebanyak 5 kali, anda masih boleh menggunakan kata laluan lama anda untuk menetapkannya semula dalam masa %1$d j %2$d min yang seterusnya.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Kata laluan salah. Berbaki %1$d percubaan.</item>
+        <item quantity="other">Kata laluan salah. Berbaki %d percubaan.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d item boleh dioptimumkan</item>
+        <item quantity="other">%1$d item boleh dioptimumkan</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d aplikasi mempunyai keizinan yang tidak diperlukan.</item>
+        <item quantity="other">%1$d aplikasi mempunyai keizinan yang tidak diperlukan.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Jawapan salah. Berbaki %1$d percubaan.</item>
+        <item quantity="other">Jawapan salah. Berbaki %1$d percubaan.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Cuba lagi dalam masa %d minit.</item>
+        <item quantity="other">Cuba lagi dalam masa %d minit.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Cuba lagi dalam %d saat</item>
+        <item quantity="other">Cuba lagi dalam masa %d saat</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d pemberitahuan baharu</item>
+        <item quantity="other">%d pemberitahuan baharu</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Cuba lagi dalam masa %d s</item>
+        <item quantity="other">Cuba lagi dalam masa %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d aplikasi ditutup, %2$.2f MB dibebaskan</item>
+        <item quantity="other">%1$d aplikasi ditutup, %2$.2f MB dibebaskan</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">%1$d aplikasi dikunci</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">Disekat %1$d Kali</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">%1$d Panggilan</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">%1$d Mesej SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">Mengenal pasti %1$d Nombor</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">Pembayaran %1$d dilindungi</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">Disekat %1$d Kali</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">%1$d Item Maklumat Peribadi yang Dilindungi</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">Menyekat %1$d Stesen Pangkalan Pseudo</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d item boleh dioptimumkan</item>
+        <item quantity="other">%1$d item boleh dioptimumkan</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Anda kini %1$d langkah lagi untuk menjadi pembangun.</item>
+        <item quantity="other">Anda kini %1$d langkah lagi untuk menjadi pembangun.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Keizinan diberi kepada %1$d aplikasi</item>
+        <item quantity="other">Keizinan diberi kepada %1$d aplikasi</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d aplikasi dihidupkan</item>
+        <item quantity="other">%1$d aplikasi dihidupkan</item>
+    </plurals>
+</resources>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d araw ang nakalipas</item>
+        <item quantity="other">%d na araw ang nakalipas</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min ang nakalipas</item>
+        <item quantity="other">%d na min ang nakalipas</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d taon ang nakalipas</item>
+        <item quantity="other">%d na taon ang nakalipas</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Security chip</item>
+        <item quantity="other">Mga security chip</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Naprotektahan ng proteksyon sa privacy ang iyong impormasyon nang %1$d beses.</item>
+        <item quantity="other">Naprotektahan ng proteksyon sa privacy ang iyong impormasyon nang %1$d (na) beses.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d beses</item>
+        <item quantity="other">%1$d (na) beses</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d ang napili</item>
+        <item quantity="other">%d ang napili</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Ika-capture ng system ang screen na naglalaman ng ulat sa error sa %1$d segundo.</item>
+        <item quantity="other">Ika-capture ng system ang screen na naglalaman ng ulat sa error sa %1$d (na) segundo.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d pares ng username at password ang naka-save sa Mga password.</item>
+        <item quantity="other">%d (na) pares ng username at password ang naka-save sa Mga password.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d sa %2$d</item>
+        <item quantity="other">Page %1$d sa %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Subukan ulit pagkalipas ng %d segundo</item>
+        <item quantity="other">Subukan ulit pagkalipas ng %d (na) segundo</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 beses</item>
+        <item quantity="other">%s (na) beses</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 h</item>
+        <item quantity="other">%s h</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d pahintulot ang ibinigay</item>
+        <item quantity="other">%1$d (na) pahintulot ang ibinigay</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s beses</item>
+        <item quantity="other">%s (na) beses</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s app</item>
+        <item quantity="other">%s (na) app</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s oras</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Ang lumang password ay hindi magagamit para sa pag-reset pagkatapos ng %1$d maling pagtatangka.</item>
+        <item quantity="other">Ang lumang password ay hindi magagamit para sa pag-reset pagkatapos ng %d (na) maling pagtatangka.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s, %2$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">%d aktibong trust agent</item>
+        <item quantity="other">%d na aktibong trust agent</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 app ang nagamit na memory sa huling %2$s</item>
+        <item quantity="other">%1$d (na) app ang nagamit na memory sa huling %2$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d na bagong notification</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Kung mali mong naipasok ang iyong bagong password nang 5 beses, magagamit mo pa rin ang iyong lumang password para i-reset ito sa susunod na %1$d h %2$d min.</item>
+        <item quantity="other">Kung mali mong naipasok ang iyong bagong password nang 5 beses, magagamit mo pa rin ang iyong lumang password para i-reset ito sa susunod na %1$d h %2$d min.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Maling password. %1$d subok na lang.</item>
+        <item quantity="other">Maling password. %d subok na lang.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d item ang maaaring i-optimize</item>
+        <item quantity="other">%1$d (na) item ang maaaring i-optimize</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">May mga hindi kinakailangang pahintulot ang %1$d app.</item>
+        <item quantity="other">May mga hindi kinakailangang pahintulot ang %1$d (na) app.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Maling sagot. %1$d pagsubok ang natitira.</item>
+        <item quantity="other">Maling sagot. %1$d (mga) pagsubok ang natitira.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Subukang muli sa %d minuto.</item>
+        <item quantity="other">Subukang muli sa %d (na) minuto.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Subukan ulit pagkalipas ng %d segundo</item>
+        <item quantity="other">Subukan ulit pagkalipas ng %d na segundo</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d bagong notification</item>
+        <item quantity="other">%d (na) bagong notification</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Subukang muli sa loob ng %d s</item>
+        <item quantity="other">Subukang muli sa loob ng %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d app ang naisara, %2$.2f MB ang nabakante</item>
+        <item quantity="other">%1$d (na) app ang naisara, %2$.2f MB ang nabakante</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">Na-lock ang %1$d app</item>
+        <item quantity="other">Na-lock ang %1$d (na) app</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Na-block nang %1$d Beses</item>
+        <item quantity="other">Na-block nang %1$d (na) Beses</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d Tawag</item>
+        <item quantity="other">%1$d (na) Tawag</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d SMS Message</item>
+        <item quantity="other">%1$d (na) Mensaheng SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">Natukoy ang %1$d Numero</item>
+        <item quantity="other">Nakatukoy ng %1$d (na) Numero</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">Pinoprotektahan ang %1$d na Operation ng Pagbabayad</item>
+        <item quantity="other">Naprotektahan ang %1$d (na) Operasyon ng Pagbabayad</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Na-block nang %1$d Beses</item>
+        <item quantity="other">Na-block nang %1$d (na) Beses</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">Pinoprotektahan ang %1$d Item ng Personal na Impormasyon</item>
+        <item quantity="other">Pinoprotektahan ang %1$d (na) Item ng Personal na Impormasyon</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">Na-block ang %1$d Pseudo Base Station</item>
+        <item quantity="other">Nag-block ng %1$d (na) Pseudo Base Station</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d item ang maaaring i-optimize</item>
+        <item quantity="other">%1$d (na) item ang maaaring i-optimize</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">%1$d hakbang na lang, magiging developer ka na.</item>
+        <item quantity="other">%1$d na hakbang na lang, magiging developer ka na.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Ibinigay ang pahintulot sa %1$d app</item>
+        <item quantity="other">Ibinigay ang pahintulot sa %1$d (na) app</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d ang naka-on na app</item>
+        <item quantity="other">%1$d ang naka-on na app</item>
+    </plurals>
+</resources>

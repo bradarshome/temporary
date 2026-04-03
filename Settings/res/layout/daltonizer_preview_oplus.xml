@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/daltonizer_preview" android:paddingTop="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/daltonizer_palette_padding_start" android:paddingEnd="@dimen/daltonizer_palette_padding_start"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

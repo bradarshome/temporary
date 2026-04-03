@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_no_data" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:paddingTop="88.0dp" android:paddingBottom="40.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_no_data" android:layout_width="280.0dp" android:layout_height="200.0dp" android:src="@drawable/extreme_refresh_rate_no_app_data" android:contentDescription="@string/app_high_refresh_rate_non_supported_apps" />
+        <com.coui.appcompat.textview.COUITextView android:textSize="16.0sp" android:textColor="?couiColorLabelSecondary" android:gravity="center" android:id="@id/tv_no_data" android:layout_width="200.0dp" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/app_high_refresh_rate_non_supported_apps" />
+    </LinearLayout>
+</FrameLayout>

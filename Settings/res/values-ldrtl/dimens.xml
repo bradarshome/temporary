@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="coui_popup_list_window_item_title_margin_left">24.0dp</dimen>
+    <dimen name="coui_popup_list_window_item_title_margin_right">16.0dp</dimen>
+    <dimen name="coui_popup_list_window_item_title_margin_with_no_icon">24.0dp</dimen>
+    <dimen name="enroll_margin_end">150.0dp</dimen>
+    <dimen name="enroll_padding_end">320.0dp</dimen>
+    <dimen name="enroll_padding_start">-440.0dp</dimen>
+    <dimen name="fingerprint_progress_bar_max_size">242.0dp</dimen>
+    <dimen name="rotation_90_enroll_margin_end">20.0dp</dimen>
+    <dimen name="rotation_90_enroll_padding_start">20.0dp</dimen>
+    <dimen name="sfps_lottie_translate_x">10.0dp</dimen>
+</resources>

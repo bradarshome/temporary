@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/sound_field_expansion_title" android:key="mss_spatial_render_root_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="holo_audio_switch_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/sound_field_expansion_title" android:key="mss_spatial_render_switch_preference" android:summary="@string/sound_field_expansion_summary" android:defaultValue="false" settings:keywords="@string/keywords_sound_field_expansion" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:persistent="false" android:selectable="false" android:key="mss_spatial_render_preview_category">
+        <com.oplus.settings.feature.sound.mssspatialrender.view.MssSpatialRenderOffModePreference android:persistent="false" android:selectable="false" android:key="mss_spatial_render_mode_off_preference" />
+        <com.oplus.settings.feature.sound.mssspatialrender.view.MssSpatialRenderPreviewPreference android:persistent="false" android:selectable="false" android:key="mss_spatial_render_preview_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:key="holo_audio_function_description_preference" android:summary="@string/sound_field_expansion_footer_tip" />
+</PreferenceScreen>

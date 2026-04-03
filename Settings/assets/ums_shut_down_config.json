@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536878634",
+    "id": "536878634",
+    "type": "apk",
+    "name": "关机设置",
+    "version": "1.0.1",
+    "versionCode": 1000001,
+    "description": "我是一个APK软件包，提供不可见的服务。包含【关机设置】属于【单选项】类设置项，该设置项主要功能是设置关机的按键操作方式；【关机设置】是【关机设置】的一个具体操作指令，主要用于设置关机的按键操作方式的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_shut_down.json"
+  }
+}

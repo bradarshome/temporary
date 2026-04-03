@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="30.0dp" android:width="30.0dp" />
+            <solid android:color="@color/dolby_activity_seekbar_thumb_background" />
+        </shape>
+    </item>
+    <item android:left="6.669983dp" android:top="6.669983dp" android:right="6.669983dp" android:bottom="6.669983dp">
+        <shape android:shape="oval">
+            <size android:height="10.0dp" android:width="10.0dp" />
+            <solid android:color="@color/dolby_activity_seekbar_background_enabled" />
+        </shape>
+    </item>
+    <item android:left="10.669983dp" android:top="10.669983dp" android:right="10.669983dp" android:bottom="10.669983dp">
+        <shape android:shape="oval">
+            <size android:height="7.3299866dp" android:width="7.3299866dp" />
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

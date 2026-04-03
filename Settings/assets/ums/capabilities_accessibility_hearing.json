@@ -1,0 +1,187 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000552",
+      "key": "com.android.settings.open_accessibility_recognition_page",
+      "name": "跳转无障碍语音识别文字设置页",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "无障碍语音识别文字"
+      ],
+      "description": "\u003c无障碍语音识别文字\u003e属于\u003c页面\u003e类设置项，\u003c跳转无障碍语音识别文字设置页\u003e是\u003c无障碍语音识别文字\u003e设置项的一个具体操作指令，主要用于【语音识别文字】属于【页面跳转】类设置项，该设置项主要功能是识别语音转为文字。【使用语音识别文字】是【语音识别文字】设置项的一个具体操作指令，主要用于识别外部及媒体声音，并转为文字",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_accessibility_recognition_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000579",
+      "key": "com.android.settings.open_subtitle_with_title_page",
+      "packageName": "com.android.settings",
+      "name": "查看无障碍模式下字幕偏好设置的相关设置",
+      "version": "1.0.3",
+      "versionCode": "1000003",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "字幕偏好设置"
+      ],
+      "description": "字幕偏好设置属于页面类设置项，主要功能是 用于查看字幕偏好设置设置项的开关状态。查看无障碍模式下字幕偏好设置的相关设置是字幕偏好设置设置项的一个具体操作指令，主要用于提供跳转至字幕偏好设置设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_accessibility_subtitle"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000580",
+      "key": "com.android.settings.open_accessibility_subtitle",
+      "name": "打开字幕偏好设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "字幕偏好设置"
+      ],
+      "description": "\u003c字幕偏好设置\u003e属于\u003c开关\u003e类设置项，\u003c打开字幕偏好设置\u003e是\u003c字幕偏好设置\u003e设置项的一个具体操作指令，主要用于【字幕偏好设置】属于【开关】类设置项，该设置项可以调整字幕的大小样式属性。【打开字幕偏好设置】是【字幕偏好设置】设置项的一个具体操作指令，主要可以激活字幕的大小样式属性",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_subtitle_page_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000581",
+      "key": "com.android.settings.open_subtitle_language_page",
+      "name": "听觉中的字幕语言",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "语言"
+      ],
+      "description": "\u003c语言\u003e属于\u003c页面\u003e类设置项，\u003c听觉中的字幕语言\u003e是\u003c语言\u003e设置项的一个具体操作指令，主要用于【语言】属于【页面跳转】类设置项，该设置项可以调整字幕的语言类型。【设置字幕语言】是【语言】设置项的一个具体操作指令，主要可以修改字幕语言类型",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_subtitle_page_with_language"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000582",
+      "key": "com.android.settings.open_subtitle_with_size_page",
+      "name": "听觉中的字幕文字大小",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "文字大小"
+      ],
+      "description": "\u003c文字大小\u003e属于\u003c页面\u003e类设置项，\u003c听觉中的字幕文字大小\u003e是\u003c文字大小\u003e设置项的一个具体操作指令，主要用于【文字大小】属于【页面跳转】类设置项，该设置项可以调整字幕的大小。【设置字幕文字大小】是【文字大小】设置项的一个具体操作指令，主要可以修改字幕的大小程度",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_subtitle_page_with_size"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000583",
+      "key": "com.android.settings.open_subtitle_style_page",
+      "name": "听觉中的字幕样式",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "字幕样式"
+      ],
+      "description": "\u003c字幕样式\u003e属于\u003c页面\u003e类设置项，\u003c听觉中的字幕样式\u003e是\u003c字幕样式\u003e设置项的一个具体操作指令，主要用于【字幕样式】属于【页面跳转】类设置项，该设置项可以调整字幕的样式类型。【设置字幕样式】是【字幕样式】设置项的一个具体操作指令，主要可以修改字幕的样式形态",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_subtitle_page_with_mode"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000651",
+      "key": "com.android.settings.close_accessibility_subtitle",
+      "name": "关闭字幕偏好设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "字幕偏好设置"
+      ],
+      "description": "\u003c字幕偏好设置\u003e属于\u003c开关\u003e类设置项，\u003c关闭字幕偏好设置\u003e是\u003c字幕偏好设置\u003e设置项的一个具体操作指令，主要用于【字幕偏好设置】属于【开关】类设置项，该设置项可以调整字幕的大小样式属性。【关闭字幕偏好设置】是【字幕偏好设置】设置项的一个具体操作指令，主要可以恢复字幕初始状态",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_subtitle_page_switch"
+          }
+        }
+      }
+    }
+  ]
+}

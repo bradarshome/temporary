@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/layout_upgrade_guide_layout" android:background="@color/coui_color_mask" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/layout_upgrade_guide_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginBottom="40.0dp" style="@style/GuidePanelConstraintLayoutStyle">
+        <LinearLayout android:orientation="vertical" android:id="@id/split_screen_guide" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <androidx.viewpager2.widget.ViewPager2 android:layout_gravity="center" android:id="@id/guide_viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+            </FrameLayout>
+            <com.coui.appcompat.indicator.COUIPageIndicator android:layout_gravity="center" android:id="@id/guide_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/flexible_indicator_top" app:dotSize="6.0dp" app:dotSpacing="3.0dp" app:dotStrokeWidth="0.70000005dp" />
+        </LinearLayout>
+        <com.coui.appcompat.button.COUIButton android:id="@id/close" android:layout_width="280.0dp" android:layout_height="44.0dp" android:layout_marginTop="24.0dp" android:layout_marginBottom="24.0dp" android:text="@string/oplus_password_next" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/split_screen_guide" style="?couiButtonColorfulDefaultStyle" />
+    </LinearLayout>
+</com.coui.appcompat.grid.COUIPercentWidthFrameLayout>

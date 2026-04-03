@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/professional_mode" android:key="color_space_professional_mode" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.ScreenColorModeViewpagerPreference android:selectable="false" android:key="screen_color_mode_viewpager_preference" />
+    <com.oplus.settings.feature.display.protecteyes.ColorSpaceSettingsPreferenceCategory android:title="@string/color_space_rgb" android:key="color_space_professional_rgb">
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_r" android:selectable="false" android:key="screen_color_r" />
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_g" android:selectable="false" android:key="screen_color_g" />
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_b" android:selectable="false" android:key="screen_color_b" />
+    </com.oplus.settings.feature.display.protecteyes.ColorSpaceSettingsPreferenceCategory>
+    <com.oplus.settings.feature.display.protecteyes.ColorSpaceSettingsPreferenceCategory android:title="@string/color_space_hsv" android:key="color_space_professional_hsv">
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_hsv_tone" android:selectable="false" android:key="screen_color_h" />
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_hsv_saturation" android:selectable="false" android:key="screen_color_s" />
+        <com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModePreference android:title="@string/color_space_hsv_brightness" android:selectable="false" android:key="screen_color_v" />
+    </com.oplus.settings.feature.display.protecteyes.ColorSpaceSettingsPreferenceCategory>
+</PreferenceScreen>

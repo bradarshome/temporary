@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/fold_device_screen_features" android:key="flip_screen_feature_pref_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="flip_screen_feature_category_key" android:order="0" app:isFirstCategory="true" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:order="4000" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="flip_screen_feature_bottom_recommended" android:order="4001" />
+</PreferenceScreen>

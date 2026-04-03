@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:fitsSystemWindows="true" android:title="@string/password_guide_palm" android:key="palm_settings_parent_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.android.settingslib.widget.LayoutPreference android:persistent="false" android:layout="@layout/palm_settings_gesture_demo_layout" android:selectable="false" android:key="palm_settings_gesture_demo" settings:allowDividerBelow="false" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="palm_category" settings:isFirstCategory="true" settings:keywords="@string/keywords_password_and_security_palm" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.FocusPreference android:title="@string/enroll_palm_title" android:key="key_palm_add" settings:coui_jump_mark="@null" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_palm_feature_used_for" android:key="palm_usage_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/fingerprint_unlock" android:key="palm_unlock" android:defaultValue="false" settings:keywords="@string/keywords_palm_use_fingerprint_unlock" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_title_apps_lock" android:key="palm_encrypt_application" android:defaultValue="false" settings:keywords="@string/keywords_palm_use_apps_lock" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/fingerprint_encrypt_file" android:key="palm_encrypt_file_switch" android:defaultValue="false" settings:keywords="@string/keywords_palm_use_encrypt_file" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/fingerprint_security_center_switch" android:key="palm_security_center_switch" android:defaultValue="false" settings:keywords="@string/keywords_palm_use_center_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="palm_unlock_settings_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/enter_desktop_after_unlock" android:key="palm_unlock_enter_desktop" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_fill_screen_light_in_dark_light" android:key="palm_screen_light" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/raise_palm_to_brighten_screen" android:key="palm_gesture_wake_up" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/palm_unlocked_universal_air_gesture" android:key="palm_universal_air_gesture" android:defaultValue="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.UrlPreference android:layout="@layout/palm_tips_preference" android:title="@string/biometric_palm_title_statement" android:key="palm_usage_statement" settings:textClickContent="@string/biometric_palm_info" settings:textContent="@string/biometric_palm_title_statement" settings:top_margin_type="none" />
+    <com.oplus.settings.widget.preference.UrlPreference android:layout="@layout/palm_tips_preference" android:title="@string/palm_guidance_notes_title_statement" android:key="palm_guidance_notes" settings:textClickContent="@string/palm_guidance_notes_info" settings:textContent="@string/palm_guidance_notes_title_statement" settings:top_margin_type="none" />
+</PreferenceScreen>

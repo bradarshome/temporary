@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/app_landscape_mode" android:key="app_landscape_mode_layout_page_title" app:keywords="@string/app_landscape_mode"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="app_landscape_mode_top_tip_preference" app:top_margin_type="small">
+        <com.oplus.settings.feature.display.applandscapemode.AppLandTopTipPreference android:persistent="false" android:selectable="false" android:key="app_landscape_mode_top_tip" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="app_landscape_mode_guide_preference">
+        <com.oplus.settings.feature.display.applandscapemode.AppLandscapeModeGuidePreference android:layout="@layout/app_landscape_mode_guide_preference" android:selectable="false" android:key="app_landscape_mode_guide" app:isPreferenceVisible="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/supported_applications" android:key="app_landscape_mode_support_app_list" app:isFirstCategory="false" />
+    <Preference android:enabled="false" android:layout="@layout/my_loading_container" android:selectable="false" android:key="app_land_layout_place_holder" app:isPreferenceVisible="true" />
+</PreferenceScreen>

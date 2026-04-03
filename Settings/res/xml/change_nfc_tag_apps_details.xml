@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/change_nfc_tag_apps_title_oplus" android:key="change_nfc_tag_apps"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settings.widget.FilterTouchesSwitchPreference android:title="@string/change_nfc_tag_apps_detail_switch" android:key="app_ops_settings_switch" />
+    <Preference android:layout="@layout/special_access_description_preference_oplus" android:selectable="false" android:key="app_ops_settings_preference" android:summary="@string/change_nfc_tag_apps_title_page_desc_oplus_new1" />
+</PreferenceScreen>

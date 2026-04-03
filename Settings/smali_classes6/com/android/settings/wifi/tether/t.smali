@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/android/settings/wifi/tether/t;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/Observer;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/settings/wifi/tether/WifiTetherSettings;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/settings/wifi/tether/WifiTetherSettings;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/settings/wifi/tether/t;->a:Lcom/android/settings/wifi/tether/WifiTetherSettings;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onChanged(Ljava/lang/Object;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/wifi/tether/t;->a:Lcom/android/settings/wifi/tether/WifiTetherSettings;
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p0, p1}, Lcom/android/settings/wifi/tether/WifiTetherSettings;->onSpeedSummaryChanged(Ljava/lang/Integer;)V
+
+    return-void
+.end method

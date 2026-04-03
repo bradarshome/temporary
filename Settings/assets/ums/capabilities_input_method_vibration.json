@@ -1,0 +1,68 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000237",
+      "key": "com.android.settings.open_input_method_key_vibration",
+      "name": "打开输入法按键触感",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "触感设置",
+        "输入法按键触感（开关）"
+      ],
+      "description": "\u003c输入法按键触感（开关）\u003e属于\u003c开关\u003e类设置项，\u003c打开输入法按键触感\u003e是\u003c输入法按键触感（开关）\u003e设置项的一个具体操作指令，主要用于此开关开启时，系统定制版输入法将会有按键触感",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_input_method_key_vibration_switch"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "input_method_key_vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "输入法按键触感（开关）数值，取值范围为[0,1]，最小为[0],最大为[1]，可缺失",
+            "name": "输入法按键触感打开状态"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000275",
+      "key": "com.android.settings.close_input_method_key_vibration",
+      "name": "关闭输法按键触感",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "触感设置",
+        "输入法按键触感（开关）"
+      ],
+      "description": "\u003c输入法按键触感（开关）\u003e属于\u003c开关\u003e类设置项，\u003c关闭输法按键触感\u003e是\u003c输入法按键触感（开关）\u003e设置项的一个具体操作指令，主要用于此开关关闭时，系统定制版输入法将没有按键触感",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_input_method_key_vibration_switch"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "input_method_key_vibration_close_value",
+            "type": "int32",
+            "required": false,
+            "description": "输入法按键触感（开关）数值，取值范围为[0,1]，最小为[0],最大为[1]，可缺失",
+            "name": "输入法按键触感关闭状态"
+          }
+        ]
+      }
+    }
+  ]
+}

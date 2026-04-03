@@ -1,0 +1,29 @@
+.class public interface abstract Lcom/android/wifitrackerlib/SavedNetworkTracker$SavedNetworkTrackerCallback;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/android/wifitrackerlib/BaseWifiTracker$BaseWifiTrackerCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/wifitrackerlib/SavedNetworkTracker;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "SavedNetworkTrackerCallback"
+.end annotation
+
+
+# virtual methods
+.method public abstract onSavedWifiEntriesChanged()V
+    .annotation build Landroidx/annotation/MainThread;
+    .end annotation
+.end method
+
+.method public abstract onSubscriptionWifiEntriesChanged()V
+    .annotation build Landroidx/annotation/MainThread;
+    .end annotation
+.end method

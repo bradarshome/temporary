@@ -1,0 +1,129 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000591",
+      "key": "com.android.settings.set_from_sunset_to_sunrise",
+      "name": "设置日落到日出",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "定时切换",
+        "日落到日出"
+      ],
+      "description": "日落到日出属于选择类设置项，主要功能是设置根据所在地的日出和日落时间，切换亮暗色模式。设置日落到日出是日落到日出设置项的一个具体操作指令，主要用于设置根据日落日出时间设置自动切换亮暗色模式功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_from_sunset_to_sunrise"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000594",
+      "key": "com.android.settings.open_auto_switch_light_mode_time_page",
+      "name": "打开定时切换亮色模式时间页面",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "定时切换",
+        "亮色模式"
+      ],
+      "description": "亮色模式属于页面类设置项，主要功能是切换亮色模式。打开定时切换亮色模式时间页面是亮色模式设置项的一个具体操作指令，主要用于跳转自定义设置亮色模式开启时间设置页面。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_switch_light_mode_time_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000595",
+      "key": "com.android.settings.open_auto_switch_dark_mode_time_page",
+      "name": "打开定时切换暗色模式时间页面",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "定时切换",
+        "暗色模式"
+      ],
+      "description": "暗色模式属于页面类设置项，主要功能是切换暗色模式。打开定时切换暗色模式时间页面是暗色模式设置项的一个具体操作指令，主要用于跳转自定义设置暗色模式开启时间设置页面。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_switch_dark_mode_time_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001432",
+      "key": "com.android.settings.open_timed_change_light_and_dark_switch",
+      "name": "打开亮暗色模式定时切换",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "定时切换",
+        "定时切换"
+      ],
+      "description": "定时切换属于开关类设置项，主要功能是设置定时切换亮暗色模式。打开亮暗色模式定时切换是定时切换设置项的一个具体操作指令，主要用于开启定时切换功能，可选择日落到日出自动切换亮暗色模式，也可选择自定义时间切换。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001433",
+      "key": "com.android.settings.close_timed_change_light_and_dark_switch",
+      "name": "关闭亮暗色模式定时切换",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "定时切换",
+        "定时切换"
+      ],
+      "description": "定时切换属于开关类设置项，主要功能是设置定时切换亮暗色模式。关闭亮暗色模式定时切换是定时切换设置项的一个具体操作指令，主要用于关闭亮暗色模式定时切换功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_auto_switch"
+          }
+        }
+      }
+    }
+  ]
+}

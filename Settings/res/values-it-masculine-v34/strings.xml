@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_dev_already">Non è necessario, sei già uno sviluppatore.</string>
+    <string name="show_dev_on">Ora sei uno sviluppatore.</string>
+    <string name="user_adding_new_user">Aggiunta nuovo utente…</string>
+    <string name="user_confirm_remove_self_title">Eliminare te stesso?</string>
+    <string name="vpn_replace_always_on_vpn_disable_message">"Sei già connesso a una rete VPN sempre attiva. Se ti connetti a un'altra rete, la rete VPN attuale verrà sostituita e la modalità sempre attiva verrà disattivata."</string>
+    <string name="vpn_replace_vpn_message">"Sei già connesso a una rete VPN. Se ti connetti a un'altra rete, la VPN attuale verrà sostituita."</string>
+</resources>

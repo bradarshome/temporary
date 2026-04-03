@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="@dimen/dimen_32" android:paddingRight="@dimen/dimen_32" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0sp" android:typeface="normal" android:id="@id/game_bounce_mode_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="@string/game_bounce_mode_tips" />
+    <TextView android:textSize="12.0sp" android:typeface="normal" android:ellipsize="marquee" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/game_bounce_list_tips" android:maxLines="1" android:singleLine="true" android:layout_below="@id/game_bounce_mode_tips" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/game_bounce_main_count" />
+    <TextView android:textSize="12.0sp" android:typeface="normal" android:id="@id/game_bounce_main_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_below="@id/game_bounce_mode_tips" android:layout_alignParentEnd="true" />
+</RelativeLayout>

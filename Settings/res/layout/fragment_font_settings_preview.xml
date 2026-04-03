@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:paddingTop="@dimen/font_preview_padding_top" android:paddingBottom="@dimen/support_preference_foot_preference_padding_bottom" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/preview" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coui.appcompat.grid.COUIPercentWidthLinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/preview_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/font_and_display_seekbar_padding_left" android:paddingEnd="@dimen/font_and_display_seekbar_padding_left" app:gridNumber="-1" app:paddingType="listType">
+            <TextView android:textAppearance="@style/couiTextAppearanceBody" android:textColor="@color/coui_color_label_primary" android:id="@id/preview_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/font_size_preview_text_body_new" />
+        </com.coui.appcompat.grid.COUIPercentWidthLinearLayout>
+        <com.coui.appcompat.grid.COUIPercentWidthLinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/preview_layout_shadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.0" android:paddingStart="@dimen/font_and_display_seekbar_padding_left" android:paddingEnd="@dimen/font_and_display_seekbar_padding_left" app:gridNumber="-1" app:paddingType="listType">
+            <TextView android:textAppearance="@style/couiTextAppearanceBody" android:textColor="@color/coui_color_label_primary" android:id="@id/preview_summary_shadow" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/font_size_preview_text_body_new" />
+        </com.coui.appcompat.grid.COUIPercentWidthLinearLayout>
+    </FrameLayout>
+</androidx.core.widget.NestedScrollView>

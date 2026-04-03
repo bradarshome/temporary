@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/layout_upgrade_guide_layout" android:layout_width="match_parent" android:layout_height="@dimen/oplus_font_size_16DP"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

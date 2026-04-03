@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/input_verify_code"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settings.applications.SpacePreference android:layout_height="10.0dp" android:key="verification Code_space" />
+    <com.oplus.settings.widget.preference.CodeInputPreferenceCategory android:key="code_input" />
+</PreferenceScreen>

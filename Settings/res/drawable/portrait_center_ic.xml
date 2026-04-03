@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="@dimen/dashboard_list_item_icon_size" android:width="@dimen/dashboard_list_item_icon_size" />
+            <solid android:color="@color/portrait_center_item_background" />
+        </shape>
+    </item>
+    <item android:height="@dimen/dashboard_list_item_icon_size" android:width="@dimen/dashboard_list_item_icon_size" android:drawable="@drawable/ic_portrait_center_inner" android:top="@dimen/dashboard_padding_top" android:start="@dimen/dashboard_padding_start" />
+</layer-list>

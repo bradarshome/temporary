@@ -1,0 +1,13 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877198",
+    "id": "536877198",
+    "type": "apk",
+    "name": "open_location_control",
+    "version": "1.0.0",
+    "versionCode": 1000000
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_start_location_scan_activity.json"
+  }
+}

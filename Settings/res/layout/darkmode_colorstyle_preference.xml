@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.feature.display.darkmode.ui.CustomLinearLayout android:orientation="horizontal" android:id="@id/ll_dark_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_large" android:layout_marginBottom="@dimen/darkmode_vertical_space_medium" android:layout_marginHorizontal="@dimen/coui_preference_card_margin_horizontal" android:paddingHorizontal="@dimen/darkmode_horizontal_space_small">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_darkmode_high_level" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingHorizontal="@dimen/darkmode_horizontal_space_small">
+            <com.oplus.settings.feature.display.darkmode.ui.CustomDarkModeView android:id="@id/cv_darkmode_heighten" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0dp" android:textColor="?couiColorLabelPrimary" android:id="@id/tv_dark_heighten_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_medium" android:text="@string/darkmode_heighten" android:forceDarkAllowed="false" />
+            <RadioButton android:id="@id/rb_heighten_button" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_small" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_darkmode_mid_level" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingHorizontal="@dimen/darkmode_horizontal_space_small">
+            <com.oplus.settings.feature.display.darkmode.ui.CustomDarkModeView android:id="@id/cv_darkmode_middle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0dp" android:textColor="?couiColorLabelPrimary" android:id="@id/tv_dark_middle_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_medium" android:text="@string/darkmode_moderate" android:forceDarkAllowed="false" />
+            <RadioButton android:id="@id/rb_middle_button" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_small" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_darkmode_gentle_level" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingHorizontal="@dimen/darkmode_horizontal_space_small">
+            <com.oplus.settings.feature.display.darkmode.ui.CustomDarkModeView android:id="@id/cv_darkmode_gentle" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="14.0dp" android:textColor="?couiColorLabelPrimary" android:id="@id/tv_dark_gentle_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_medium" android:text="@string/darkmode_gentle" android:forceDarkAllowed="false" />
+            <RadioButton android:id="@id/rb_gentle_button" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/darkmode_vertical_space_small" />
+        </LinearLayout>
+    </com.oplus.settings.feature.display.darkmode.ui.CustomLinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

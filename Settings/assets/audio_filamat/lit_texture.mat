@@ -1,0 +1,67 @@
+material {
+    name : LitTextured,
+    requires : [
+        uv0
+    ],
+    shadingModel : lit,
+    culling : none,
+    parameters : [
+        {
+            type : sampler2d,
+            name : albedo
+        },
+        {
+            type : sampler2d,
+            name : metallic
+        },
+        {
+            type : sampler2d,
+            name : roughness
+        },
+        {
+            type : sampler2d,
+            name : ao
+        },
+		{
+            type : bool,
+            name : useColor,
+        },
+		{
+           type : float4,
+           name : fragmentColor
+        },
+		{
+            type : float,
+            name : metallic
+        },
+		        {
+            type : float,
+            name : reflectance
+        },
+        {
+            type : float,
+            name : clearCoat
+        },
+		{
+		    type : float,
+            name : roughnessValue
+		}
+    ],
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+		prepareMaterial(material);
+		if(materialParams.useColor )
+			material.baseColor = materialParams.fragmentColor * texture(materialParams_albedo, vec2(getUV0().x,1. - getUV0().y));
+		else
+			material.baseColor = texture(materialParams_albedo, vec2(getUV0().x,1. - getUV0().y));
+		material.metallic = texture(materialParams_metallic, vec2(getUV0().x,1. - getUV0().y)).r;
+		material.roughness = materialParams.roughnessValue; 
+		material.ambientOcclusion = texture(materialParams_ao, vec2(getUV0().x,1. - getUV0().y)).b;
+		material.clearCoat = materialParams.clearCoat; 
+        material.metallic = materialParams.metallic;
+        material.reflectance = materialParams.reflectance;		
+    }
+}
+

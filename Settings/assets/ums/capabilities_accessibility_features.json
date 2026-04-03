@@ -1,0 +1,96 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000889",
+      "key": "com.android.settings.open_red_packet_reminder_sound",
+      "name": "打开红包提示铃声",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "辅助功能",
+        "红包提示铃声"
+      ],
+      "description": "红包提示铃声属于开关类设置项，主要功能是用以控制收到红包时是否有提示音。打开红包提示铃声是红包提示铃声设置项的一个具体操作指令，主要用于该功能打开后，红包助手功能生效时，会有通知音效（金币音）。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_red_packet_reminder_sound"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000891",
+      "key": "com.android.settings.close_red_packet_reminder_sound",
+      "name": "关闭红包提示铃声",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "辅助功能",
+        "红包提示铃声"
+      ],
+      "description": "红包提示铃声属于开关类设置项，主要功能是用以控制收到红包时是否有提示音。关闭红包提示铃声是红包提示铃声设置项的一个具体操作指令，主要用于该功能关闭后，红包助手功能生效时，没有通知音效（金币音）。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_red_packet_reminder_sound"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000892",
+      "key": "com.android.settings.open_auto_redirect_to_packet_chat",
+      "name": "打开收到红包消息时自动跳转至红包聊天界面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "辅助功能",
+        "自动跳转至红包聊天界面"
+      ],
+      "description": "自动跳转至红包聊天界面属于开关类设置项，主要功能是在微信收到红包消息时，会自动跳转至对应的聊天窗口，方便用户快速抢红包。。打开收到红包消息时自动跳转至红包聊天界面是自动跳转至红包聊天界面设置项的一个具体操作指令，主要用于开启此功能。。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_redirect_to_packet_chat"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000894",
+      "key": "com.android.settings.close_auto_redirect_to_packet_chat",
+      "name": "关闭收到红包消息时自动跳转至红包聊天界面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "辅助功能",
+        "自动跳转至红包聊天界面"
+      ],
+      "description": "自动跳转至红包聊天界面属于开关类设置项，主要功能是在微信收到红包消息时，会自动跳转至对应的聊天窗口，方便用户快速抢红包。。关闭收到红包消息时自动跳转至红包聊天界面是自动跳转至红包聊天界面设置项的一个具体操作指令，主要用于关闭此功能。。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_auto_redirect_to_packet_chat"
+          }
+        }
+      }
+    }
+  ]
+}

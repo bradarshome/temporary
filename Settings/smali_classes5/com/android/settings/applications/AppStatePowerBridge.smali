@@ -1,0 +1,127 @@
+.class public Lcom/android/settings/applications/AppStatePowerBridge;
+.super Lcom/android/settings/applications/AppStateBaseBridge;
+.source "SourceFile"
+
+
+# static fields
+.field public static final FILTER_POWER_ALLOWLISTED:Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;
+
+
+# instance fields
+.field private final mBackend:Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lcom/oplus/settingslib/applications/ApplicationsState$CompoundFilter;
+
+    sget-object v1, Lcom/oplus/settingslib/applications/ApplicationsState;->FILTER_WITHOUT_DISABLED_UNTIL_USED:Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;
+
+    new-instance v2, Lcom/android/settings/applications/AppStatePowerBridge$1;
+
+    invoke-direct {v2}, Lcom/android/settings/applications/AppStatePowerBridge$1;-><init>()V
+
+    invoke-direct {v0, v1, v2}, Lcom/oplus/settingslib/applications/ApplicationsState$CompoundFilter;-><init>(Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;)V
+
+    sput-object v0, Lcom/android/settings/applications/AppStatePowerBridge;->FILTER_POWER_ALLOWLISTED:Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState;Lcom/android/settings/applications/AppStateBaseBridge$Callback;)V
+    .locals 0
+
+    invoke-direct {p0, p2, p3}, Lcom/android/settings/applications/AppStateBaseBridge;-><init>(Lcom/oplus/settingslib/applications/ApplicationsState;Lcom/android/settings/applications/AppStateBaseBridge$Callback;)V
+
+    invoke-static {p1}, Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;->getInstance(Landroid/content/Context;)Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/settings/applications/AppStatePowerBridge;->mBackend:Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public loadAllExtraInfo()V
+    .locals 7
+
+    iget-object v0, p0, Lcom/android/settings/applications/AppStateBaseBridge;->mAppSession:Lcom/oplus/settingslib/applications/ApplicationsState$Session;
+
+    invoke-virtual {v0}, Lcom/oplus/settingslib/applications/ApplicationsState$Session;->getAllApps()Ljava/util/ArrayList;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1
+
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    move-result-object v3
+
+    check-cast v3, Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;
+
+    iget-object v4, p0, Lcom/android/settings/applications/AppStatePowerBridge;->mBackend:Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;
+
+    iget-object v5, v3, Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;->info:Landroid/content/pm/ApplicationInfo;
+
+    iget-object v6, v5, Landroid/content/pm/ApplicationInfo;->packageName:Ljava/lang/String;
+
+    iget v5, v5, Landroid/content/pm/ApplicationInfo;->uid:I
+
+    invoke-virtual {v4, v6, v5}, Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;->isAllowlisted(Ljava/lang/String;I)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_0
+
+    sget-object v4, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    goto :goto_1
+
+    :cond_0
+    sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    :goto_1
+    iput-object v4, v3, Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;->extraInfo:Ljava/lang/Object;
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return-void
+.end method
+
+.method public updateExtraInfo(Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;Ljava/lang/String;I)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/applications/AppStatePowerBridge;->mBackend:Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;
+
+    invoke-virtual {p0, p2, p3}, Lcom/android/settingslib/fuelgauge/PowerAllowlistBackend;->isAllowlisted(Ljava/lang/String;I)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    goto :goto_0
+
+    :cond_0
+    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    :goto_0
+    iput-object p0, p1, Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;->extraInfo:Ljava/lang/Object;
+
+    return-void
+.end method

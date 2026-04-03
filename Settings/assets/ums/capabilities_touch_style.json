@@ -1,0 +1,38 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000378",
+      "key": "com.android.settings.set_touch_style",
+      "name": "设置触感风格",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "触感设置",
+        "触感风格"
+      ],
+      "description": "\u003c触感风格\u003e属于\u003c选择\u003e类设置项，\u003c设置触感风格\u003e是\u003c触感风格\u003e设置项的一个具体操作指令，主要用于触感风格单选项，选择后系统触感偏清脆或者缓和",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_touch_style_settings"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "touch_style_value",
+            "type": "string",
+            "required": false,
+            "description": "触感风格类型，取值限定值为[柔和,清脆]，可缺失",
+            "name": "触感风格选项"
+          }
+        ]
+      }
+    }
+  ]
+}

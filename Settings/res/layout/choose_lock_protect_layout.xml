@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/confirm_password_base" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/protect_main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/common_appbar_layout" />
+        <RelativeLayout android:gravity="center_horizontal" android:id="@id/layout_with_anim" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp">
+            <TextView android:textAppearance="?android:textAppearanceLarge" android:textSize="@dimen/oplus_font_size_20SP" android:textColor="@color/coui_color_primary_neutral" android:gravity="center" android:id="@id/header_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="28.0dp" android:fontFamily="sans-serif-medium" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="2.0sp" android:autoSizeMaxTextSize="@dimen/oplus_font_size_20SP" style="@style/LockText" />
+            <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="@dimen/oplus_font_size_14SP" android:textColor="@color/coui_color_secondary_neutral" android:gravity="center" android:id="@id/hint_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/M5" android:maxHeight="80.0dp" android:layout_below="@id/header_text" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/M10" android:layout_marginEnd="@dimen/M10" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="2.0sp" android:autoSizeMaxTextSize="@dimen/oplus_font_size_14SP" />
+        </RelativeLayout>
+    </LinearLayout>
+    <com.oplus.settings.feature.password.EnrollProtectAnimationLayout android:id="@id/enroll_protect_anim" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/protect_anim_margin_top" app:layout_constraintTop_toTopOf="parent" />
+    <com.coui.appcompat.button.COUIButton android:id="@id/btn_complete" android:layout_width="220.0dp" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="24.0dp" android:text="@string/oplus_password_complete" android:contentDescription="@string/oplus_password_complete" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="?couiButtonColorfulDefaultStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

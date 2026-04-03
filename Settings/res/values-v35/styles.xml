@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Banner.Dismiss.SettingsLib.Expressive" parent="@style/Banner.Dismiss.SettingsLib">
+        <item name="android:src">@drawable/settingslib_expressive_icon_cross</item>
+        <item name="android:contentDescription">@string/accessibility_banner_message_dismiss</item>
+        <item name="android:layout_alignParentEnd">true</item>
+    </style>
+    <style name="Banner.Header.SettingsLib.Expressive" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.LabelMedium</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:paddingBottom">@dimen/settingslib_expressive_space_extrasmall4</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="Banner.NegativeButton.SettingsLib.Expressive" parent="@style/SettingsLibButtonStyle.Expressive.Outline.Extra">
+        <item name="materialSizeOverlay">@style/SizeOverlay.Material3Expressive.Button.Small</item>
+    </style>
+    <style name="Banner.PositiveButton.SettingsLib.Expressive" parent="@style/SettingsLibButtonStyle.Expressive.Filled.Extra">
+        <item name="android:textColor">?android:textColorPrimaryInverse</item>
+        <item name="materialSizeOverlay">@style/SizeOverlay.Material3Expressive.Button.Small</item>
+    </style>
+    <style name="Banner.Preference.SettingsLib.Expressive" parent="@style/Banner.Preference.SettingsLib">
+        <item name="android:background">@drawable/settingslib_expressive_card_background</item>
+        <item name="android:padding">@dimen/settingslib_expressive_space_small1</item>
+    </style>
+    <style name="Banner.ResolvedText.SettingsLib.Expressive" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.BodyMedium</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:drawablePadding">@dimen/settingslib_expressive_space_small1</item>
+    </style>
+    <style name="Banner.Subtitle.SettingsLib.Expressive" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.BodyMedium</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:layout_gravity">start</item>
+        <item name="android:paddingTop">@dimen/settingslib_expressive_space_extrasmall4</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="Banner.Summary.SettingsLib.Expressive" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.BodyMedium</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:layout_gravity">start</item>
+        <item name="android:paddingTop">@dimen/settingslib_expressive_space_extrasmall6</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="Banner.Title.SettingsLib.Expressive" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.TitleLarge.Emphasized</item>
+        <item name="android:textColor">?android:textColorPrimary</item>
+        <item name="android:layout_gravity">start</item>
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="CollapsingToolbarLayoutStyle.SettingsLib" parent="@style/Base.CollapsingToolbarLayoutStyle.SettingsLib">
+        <item name="collapsedTitleTextColor">@color/settingslib_materialColorOnSurface</item>
+        <item name="expandedTitleTextColor">@color/settingslib_materialColorOnSurface</item>
+    </style>
+    <style name="EntityHeader">
+        <item name="android:paddingTop">@dimen/settingslib_expressive_space_small4</item>
+        <item name="android:paddingBottom">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:paddingEnd">@dimen/settingslib_expressive_space_small1</item>
+    </style>
+    <style name="PreferenceTheme.SettingsLib.Expressive" parent="@style/PreferenceTheme.SettingsLib">
+        <item name="checkBoxPreferenceStyle">@style/SettingsLibPreference.CheckBoxPreference.Expressive</item>
+        <item name="dialogPreferenceStyle">@style/SettingsLibPreference.DialogPreference.Expressive</item>
+        <item name="dropdownPreferenceStyle">@style/SettingsLibPreference.DropDown.Expressive</item>
+        <item name="editTextPreferenceStyle">@style/SettingsLibPreference.DialogPreference.EditTextPreference.Expressive</item>
+        <item name="preferenceCategoryStyle">@style/SettingsLibPreference.Category.Expressive</item>
+        <item name="preferenceCategoryTitleTextAppearance">@style/TextAppearance.CategoryTitle.SettingsLib</item>
+        <item name="preferenceCategoryTitleTextColor">@color/settingslib_materialColorPrimary</item>
+        <item name="preferenceScreenStyle">@style/SettingsLibPreference.PreferenceScreen.Expressive</item>
+        <item name="preferenceStyle">@style/SettingsLibPreference.Expressive</item>
+        <item name="seekBarPreferenceStyle">@style/SettingsLibPreference.SeekBarPreference.Expressive</item>
+        <item name="switchPreferenceCompatStyle">@style/SettingsLibPreference.SwitchPreferenceCompat.Expressive</item>
+    </style>
+    <style name="SettingsLibActionButton.Expressive" parent="@style/SettingsLibButtonStyle.Expressive.Tonal">
+        <item name="android:textColor">@color/settingslib_expressive_actionbutton_content_color</item>
+        <item name="android:insetTop">@dimen/settingslib_expressive_space_none</item>
+        <item name="android:insetBottom">@dimen/settingslib_expressive_space_none</item>
+        <item name="android:backgroundTint">@color/settingslib_expressive_actionbutton_background</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">@dimen/settingslib_expressive_space_none</item>
+        <item name="iconSize">@dimen/settingslib_expressive_space_small4</item>
+        <item name="iconTint">@color/settingslib_expressive_actionbutton_content_color</item>
+    </style>
+    <style name="SettingsLibActionButton.Expressive.Label" parent="">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.TitleSmall.Emphasized</item>
+        <item name="android:textColor">@color/settingslib_text_color_primary</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/settingslib_expressive_space_small3</item>
+        <item name="android:minHeight">@dimen/settingslib_expressive_space_small3</item>
+    </style>
+    <style name="SettingsLibCollapsingToolbarLayoutStyle">
+        <item name="collapsedTitleTextAppearance">@style/SettingsLibCollapsingToolbarTitle.Collapsed</item>
+        <item name="collapsedTitleTextColor">@color/settingslib_materialColorOnSurface</item>
+        <item name="contentScrim">@color/settingslib_materialColorSurfaceVariant</item>
+        <item name="expandedTitleMarginBottom">@dimen/settingslib_expressive_space_medium1</item>
+        <item name="expandedTitleMarginEnd">@dimen/settingslib_expressive_space_small4</item>
+        <item name="expandedTitleMarginStart">@dimen/settingslib_expressive_space_small4</item>
+        <item name="expandedTitleTextAppearance">@style/SettingsLibCollapsingToolbarTitle.Expanded</item>
+        <item name="expandedTitleTextColor">@color/settingslib_materialColorOnSurface</item>
+        <item name="maxLines">3</item>
+        <item name="scrimAnimationDuration">50</item>
+        <item name="scrimVisibleHeightTrigger">@dimen/settingslib_scrim_visible_height_trigger</item>
+        <item name="statusBarScrim">@null</item>
+    </style>
+    <style name="SettingsLibCollapsingToolbarLayoutStyle.Expressive" parent="@style/SettingsLibCollapsingToolbarLayoutStyle">
+        <item name="contentScrim">@color/settingslib_materialColorSurfaceContainer</item>
+    </style>
+    <style name="SettingsLibCollapsingToolbarTitle.Collapsed" parent="@style/TextAppearance.SettingsLib.TitleLarge.Emphasized">
+        <item name="android:textSize">22.0dp</item>
+    </style>
+    <style name="SettingsLibCollapsingToolbarTitle.Expanded" parent="@style/TextAppearance.SettingsLib.DisplaySmall.Emphasized">
+        <item name="android:textSize">36.0dp</item>
+    </style>
+    <style name="SettingsLibEntityHeaderContent">
+        <item name="android:gravity">center_horizontal</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_centerHorizontal">true</item>
+    </style>
+    <style name="SettingsLibEntityHeaderIcon">
+        <item name="android:layout_width">@dimen/settingslib_expressive_space_large3</item>
+        <item name="android:layout_height">@dimen/settingslib_expressive_space_large3</item>
+        <item name="android:antialias">true</item>
+        <item name="android:scaleType">fitCenter</item>
+    </style>
+    <style name="SettingsLibEntityHeaderTitle">
+        <item name="android:textAppearance">@style/TextAppearance.SettingsLib.TitleLarge.Emphasized</item>
+        <item name="android:ellipsize">marquee</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:singleLine">false</item>
+        <item name="android:textDirection">locale</item>
+    </style>
+    <style name="SettingsLibPreference" parent="@style/SettingsPreference.SettingsLib" />
+    <style name="SettingsLibPreference.Category" parent="@style/SettingsCategoryPreference.SettingsLib" />
+    <style name="SettingsLibPreference.Category.Expressive" parent="@style/SettingsLibPreference.Category" />
+    <style name="SettingsLibPreference.CheckBoxPreference" parent="@style/SettingsCheckBoxPreference.SettingsLib" />
+    <style name="SettingsLibPreference.CheckBoxPreference.Expressive" parent="@style/SettingsLibPreference.CheckBoxPreference">
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibPreference.DialogPreference" parent="@style/SettingsPreference.SettingsLib" />
+    <style name="SettingsLibPreference.DialogPreference.EditTextPreference" parent="@style/SettingsEditTextPreference.SettingsLib" />
+    <style name="SettingsLibPreference.DialogPreference.EditTextPreference.Expressive" parent="@style/SettingsLibPreference.DialogPreference.EditTextPreference">
+        <item name="dialogLayout">@layout/settingslib_preference_dialog_edittext</item>
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibPreference.DialogPreference.Expressive" parent="@style/SettingsLibPreference.DialogPreference">
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibPreference.DropDown" parent="@style/SettingsDropdownPreference.SettingsLib" />
+    <style name="SettingsLibPreference.DropDown.Expressive" parent="@style/SettingsLibPreference.DropDown" />
+    <style name="SettingsLibPreference.Expressive" parent="@style/SettingsLibPreference">
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibPreference.PreferenceScreen" parent="@style/SettingsPreferenceScreen.SettingsLib" />
+    <style name="SettingsLibPreference.PreferenceScreen.Expressive" parent="@style/SettingsLibPreference.PreferenceScreen">
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibPreference.SeekBarPreference" parent="@style/SettingsSeekbarPreference.SettingsLib" />
+    <style name="SettingsLibPreference.SeekBarPreference.Expressive" parent="@style/SettingsLibPreference.SeekBarPreference" />
+    <style name="SettingsLibPreference.SwitchPreference" parent="@style/SettingsSwitchPreference.SettingsLib" />
+    <style name="SettingsLibPreference.SwitchPreference.Expressive" parent="@style/SettingsLibPreference.SwitchPreference" />
+    <style name="SettingsLibPreference.SwitchPreferenceCompat" parent="@style/SettingsSwitchPreferenceCompat.SettingsLib" />
+    <style name="SettingsLibPreference.SwitchPreferenceCompat.Expressive" parent="@style/SettingsLibPreference.SwitchPreferenceCompat">
+        <item name="android:widgetLayout">@layout/settingslib_expressive_preference_switch</item>
+        <item name="layout">@layout/settingslib_expressive_preference</item>
+    </style>
+    <style name="SettingsLibStatusBannerCardStyle">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginHorizontal">?android:listPreferredItemPaddingStart</item>
+        <item name="android:layout_marginVertical">@dimen/settingslib_expressive_space_extrasmall4</item>
+        <item name="cardBackgroundColor">@color/settingslib_materialColorSurfaceBright</item>
+        <item name="cardCornerRadius">@dimen/settingslib_expressive_radius_extralarge2</item>
+        <item name="cardElevation">0.0dp</item>
+        <item name="rippleColor">?android:colorControlHighlight</item>
+    </style>
+    <style name="SettingsLibTheme.CollapsingToolbar.Expressive" parent="@style/Theme.MaterialComponents.DayNight" />
+    <style name="SettingslibMainSwitchStyle.Expressive" parent="@style/SettingslibSwitchStyle.Expressive">
+        <item name="android:layout_gravity">center</item>
+        <item name="trackTint">@color/settingslib_expressive_color_main_switch_track</item>
+    </style>
+    <style name="SettingslibSwitchStyle.Expressive" parent="">
+        <item name="android:background">@null</item>
+        <item name="android:focusable">false</item>
+        <item name="android:clickable">false</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">@dimen/settingslib_expressive_space_medium4</item>
+        <item name="thumbIcon">@drawable/settingslib_expressive_switch_thumb_icon</item>
+    </style>
+    <style name="TextAppearance.SettingsLib.PreferenceSummary" parent="@style/TextAppearance.SettingsLib.BodyMedium">
+        <item name="android:textColor">@color/settingslib_text_color_secondary</item>
+    </style>
+    <style name="TextAppearance.SettingsLib.PreferenceTitle" parent="@style/TextAppearance.SettingsLib.TitleMedium">
+        <item name="android:textColor">@color/settingslib_text_color_primary</item>
+    </style>
+    <style name="Theme.CollapsingToolbar.Settings" parent="@style/Theme.MaterialComponents.DayNight">
+        <item name="colorAccent">@color/settingslib_materialColorPrimary</item>
+        <item name="colorPrimary">@color/settingslib_materialColorOnSurfaceInverse</item>
+        <item name="elevationOverlayColor">?colorPrimary</item>
+        <item name="elevationOverlayEnabled">true</item>
+    </style>
+    <style name="Theme.SettingsBase" parent="@style/Theme.SettingsBase_v35" />
+    <style name="Theme.SettingsBase.Expressive" parent="@style/Theme.SettingsBase">
+        <item name="android:clipChildren">false</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:listPreferredItemHeightSmall">@dimen/settingslib_expressive_space_large3</item>
+        <item name="android:textAppearanceListItem">@style/TextAppearance.SettingsLib.PreferenceTitle</item>
+        <item name="android:listPreferredItemPaddingLeft">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:listPreferredItemPaddingRight">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:listPreferredItemPaddingStart">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:listPreferredItemPaddingEnd">@dimen/settingslib_expressive_space_small1</item>
+        <item name="android:textAppearanceListItemSecondary">@style/TextAppearance.SettingsLib.PreferenceSummary</item>
+        <item name="preferenceTheme">@style/PreferenceTheme.SettingsLib.Expressive</item>
+    </style>
+    <style name="Theme.SettingsBase_v35" parent="@style/Theme.SettingsBase_v33">
+        <item name="android:colorBackground">@color/settingslib_materialColorSurfaceContainer</item>
+        <item name="android:textColorPrimary">@color/settingslib_materialColorOnSurface</item>
+        <item name="android:textColorSecondary">@color/settingslib_text_color_secondary</item>
+        <item name="android:clipChildren">false</item>
+        <item name="android:clipToPadding">false</item>
+        <item name="android:textColorTertiary">@color/settingslib_materialColorOutline</item>
+        <item name="android:colorAccent">@color/settingslib_materialColorPrimary</item>
+    </style>
+    <style name="Theme.SubSettingsBase.Expressive" parent="@style/Theme.SettingsBase.Expressive">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="colorControlNormal">?android:colorControlNormal</item>
+    </style>
+</resources>

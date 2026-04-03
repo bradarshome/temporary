@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/preference" android:background="@drawable/coui_preference_bg_selector" android:clipToPadding="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/COUIPreferenceTitleStyle" />
+            <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/support_preference_margin_between_line" android:layout_below="@android:id/title" android:layout_alignStart="@android:id/title" style="@style/COUIPreferenceSummaryStyle" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:id="@id/two_target_divider" android:background="?couiColorControls" android:layout_width="0.6700001dp" android:layout_height="22.0dp" android:layout_marginEnd="@dimen/support_preference_title_padding_end" android:forceDarkAllowed="false" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/checkbox_frame" android:layout_width="wrap_content" android:layout_height="match_parent" android:minWidth="56.0dp" android:layout_marginEnd="16.0dp">
+        <RadioButton android:layout_gravity="center" android:id="@android:id/checkbox" android:background="@null" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

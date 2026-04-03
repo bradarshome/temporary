@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.oplus.anim.EffectiveAnimationView android:id="@id/lab_mini_capsule_guide_image" android:layout_width="180.0dp" android:layout_height="150.0dp" android:layout_marginTop="@dimen/dimen_24" android:scaleType="centerCrop" android:forceDarkAllowed="false" />
+        <TextView android:textSize="12.0sp" android:gravity="center_horizontal" android:id="@id/lab_mini_capsule_guide_describe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_24" android:layout_marginBottom="@dimen/dimen_24" android:text="@string/lab_mini_capsule_hint_new_new" android:layout_marginStart="@dimen/dimen_32" android:layout_marginEnd="@dimen/dimen_32" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

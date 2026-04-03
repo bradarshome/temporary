@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d 日前</item>
+        <item quantity="other">%d 日前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d 分前</item>
+        <item quantity="other">%d 分前</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d 年前</item>
+        <item quantity="other">%d 年前</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="other">セキュリティチップ</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="other">プライバシー保護が、お客様の情報を %1$d 回保護しました。</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="other">%1$d 回</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="other">%d 件選択済み</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="other">%1$d秒後にエラーレポートを含む画面がキャプチャされます。</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="other">パスワードにユーザー名とパスワードのペアが %d 件保存されています。</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">%1$d / %2$d ページ</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="other">%d 秒後にもう一度お試しください</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="other">%s 回</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="other">%s 時間</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="other">%s 分</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="other">%s 秒</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="other">%1$d 個の権限が付与されました</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="other">%s 回</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="other">%s 個のアプリ</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="other">%s 分</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="other">%s 秒</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="other">%d 回入力を間違えると、古いパスワードをリセットに使用できなくなります。</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="other">%1$s、%2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="other">有効な信頼エージェント: %d 件</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="other">この%2$sで、%1$d 個のアプリによってメモリが使用されました</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d 件の新しい通知</item>
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="other">新しいパスワードの入力を 5 回間違えても、以後 %1$d 時間 %2$d 分は古いパスワードを使用してリセットできます。</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="other">パスワードが間違っています。残りの試行回数は %d 回です。</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="other">%1$d個の項目を最適化できます</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="other">不要な権限が付与されているアプリが %1$d 個あります。</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="other">不正解です。試行回数は残り %1$d 回です。</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="other">%d 分後にやり直してください。</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="other">%d 秒後にもう一度お試しください</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d 件の新しい通知</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="other">%d 秒後にやり直してください</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="other">%1$d アプリを閉じました。%2$.2f MBが解放されました</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">%1$d 個のアプリがロックされています</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">%1$d回ブロック</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">%1$d件の着信</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">%1$d件の SMS メッセージ</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">%1$d件の番号を特定</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">%1$d回の決済操作を保護</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">%1$d回ブロック</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">個人情報の%1$d項目が保護されました</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">%1$dカ所の擬似基地局をブロック</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="other">%1$d個の項目を最適化できます</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">デベロッパーになるまであと%1$dステップです。</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="other">%1$d 個のアプリに権限が付与されました</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="other">%1$d 個のアプリがオン</item>
+    </plurals>
+</resources>

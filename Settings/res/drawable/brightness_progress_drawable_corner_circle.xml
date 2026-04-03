@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:gravity="fill_horizontal|center" android:id="@android:id/progress" android:height="@dimen/brightness_toggle_slider_height">
+        <com.oplus.settings.widget.RoundedCornerProgressDrawable android:drawable="@drawable/brightness_progress_full_drawable_corner_circle" />
+    </item>
+</layer-list>

@@ -1,0 +1,42 @@
+.class Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController$1;
+.super Landroid/content/BroadcastReceiver;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController$1;->this$0:Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;
+
+    invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController$1;->this$0:Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;
+
+    invoke-virtual {p0}, Lcom/android/settings/connecteddevice/fastpair/FastPairDevicePreferenceController;->updatePreferenceVisibility()V
+
+    return-void
+.end method

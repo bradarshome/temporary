@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/date_and_time_settings_title" android:key="date_and_time_screen_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.othersettings.datetime.DateTimeTopTipPreference android:persistent="false" android:selectable="false" android:key="date_time_top_tip_preference" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="10" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.RestrictedMenuPreference android:title="@string/date_time_format_title" android:key="24 hour" android:order="20" android:entryValues="@array/preference_menu_24hour" settings:userRestriction="no_config_date_time" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="auto_set_time_category" android:order="30">
+        <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:title="@string/date_time_auto" android:key="auto_time" android:order="40" settings:useAdditionalSummary="true" settings:userRestriction="no_config_date_time" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:title="@string/date_picker_title" android:key="dateset" android:order="50" settings:coui_jump_mark="@null" settings:showJumpImage="false" settings:showNormalColor="true" settings:userRestriction="no_config_date_time" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:title="@string/time_picker_title" android:key="timeset" android:order="60" settings:coui_jump_mark="@null" settings:showJumpImage="false" settings:showNormalColor="true" settings:userRestriction="no_config_date_time" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="70">
+        <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:title="@string/zone_auto_title_switch" android:key="auto_zone" android:order="80" settings:userRestriction="no_config_date_time" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:title="@string/date_time_set_timezone_title" android:key="timezone" android:order="90" android:fragment="com.oplus.settings.feature.othersettings.datetime.ZonePicker" settings:showNormalColor="true" settings:userRestriction="no_config_date_time" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dual_clock_category" android:order="100">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/dual_clock_settings" android:key="key_dual_clock_switch" android:summary="@string/dual_clock_summary" android:order="110" />
+        <com.coui.appcompat.preference.COUIPreference android:enabled="false" android:title="@string/dual_clock_one" android:key="key_clock_one" android:order="120" android:textDirection="locale" settings:couiAssignment="@string/dual_clock_no_system_timezone" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/dual_clock_two" android:key="key_clock_two" android:order="130" android:textDirection="locale" settings:showNormalColor="true" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:title="@string/dual_clock_show_following_location" android:key="key_show_location" android:order="140" settings:coui_jump_mark="@null" settings:showNormalColor="true" settings:userRestriction="no_config_date_time" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

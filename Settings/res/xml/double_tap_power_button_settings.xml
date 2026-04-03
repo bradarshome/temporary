@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/double_tap_power_button" android:key="double_tap_power_button_parent_screen" settings:keywords="@string/keywords_double_tap_power_button"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_basics" android:order="0" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/double_tap_power_button_none" android:key="none" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/double_tap_power_button_camera" android:key="camera" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/double_tap_power_button_wallet" android:key="wallet" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/double_tap_power_button_ask_alexa" android:key="ask_alexa" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/quick_app_application_shortcut" android:key="quick_app" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

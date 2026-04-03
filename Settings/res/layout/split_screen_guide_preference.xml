@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:id="@id/split_screen_guide" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.viewpager2.widget.ViewPager2 android:layout_gravity="center" android:id="@id/guide_viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+    <com.coui.appcompat.indicator.COUIPageIndicator android:layout_gravity="center|bottom" android:id="@id/guide_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="24.0dp" app:dotSize="6.0dp" app:dotSpacing="3.0dp" app:dotStrokeWidth="0.70000005dp" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

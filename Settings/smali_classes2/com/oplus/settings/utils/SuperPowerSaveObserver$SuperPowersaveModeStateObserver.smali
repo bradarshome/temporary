@@ -1,0 +1,100 @@
+.class final Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;
+.super Lcom/oplus/settings/utils/ContentObserverWithUiThreadHandler;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x11
+    name = "SuperPowersaveModeStateObserver"
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+
+
+# direct methods
+.method private constructor <init>(Lcom/oplus/settings/utils/SuperPowerSaveObserver;)V
+    .locals 0
+
+    .line 2
+    iput-object p1, p0, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;->this$0:Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+
+    invoke-direct {p0}, Lcom/oplus/settings/utils/ContentObserverWithUiThreadHandler;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/oplus/settings/utils/SuperPowerSaveObserver;Lcom/oplus/settings/utils/x1;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;-><init>(Lcom/oplus/settings/utils/SuperPowerSaveObserver;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onChange(Z)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;->this$0:Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+
+    invoke-static {v0}, Lcom/oplus/settings/utils/SuperPowerSaveObserver;->b(Lcom/oplus/settings/utils/SuperPowerSaveObserver;)Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;->this$0:Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+
+    invoke-static {v0}, Lcom/oplus/settings/utils/SuperPowerSaveObserver;->b(Lcom/oplus/settings/utils/SuperPowerSaveObserver;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    iget-object p0, p0, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowersaveModeStateObserver;->this$0:Lcom/oplus/settings/utils/SuperPowerSaveObserver;
+
+    invoke-static {p0}, Lcom/oplus/settings/utils/SuperPowerSaveObserver;->b(Lcom/oplus/settings/utils/SuperPowerSaveObserver;)Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowerSaveCallback;
+
+    invoke-interface {v0, p1}, Lcom/oplus/settings/utils/SuperPowerSaveObserver$SuperPowerSaveCallback;->onSuperPowerSaveStateChanged(Z)V
+
+    goto :goto_0
+
+    :cond_1
+    :goto_1
+    return-void
+.end method

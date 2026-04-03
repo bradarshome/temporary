@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/pwd_bottom" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.widget.LevelFontTextView android:textColor="@color/black_30_percent" android:ellipsize="end" android:id="@id/security_sheild" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:text="@string/quick_setup_pwd_security_hint" android:maxLines="2" android:lineSpacingMultiplier="@dimen/quick_setup_lineSpacing" android:drawableStart="@drawable/security_shield" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="2.0sp" android:autoSizeMaxTextSize="@dimen/TD05" style="@style/FooterNoticeStyle" />
+    <com.coui.appcompat.button.COUIButton android:id="@id/btn_cancel" android:layout_width="220.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:text="@string/button_cancel" android:contentDescription="@string/button_cancel" style="?couiButtonColorfulWhiteStyle" />
+</LinearLayout>

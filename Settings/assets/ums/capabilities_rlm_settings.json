@@ -1,0 +1,251 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001894",
+      "key": "com.android.settings.open_cold_start_speedup_state_switch",
+      "packageName": "com.android.settings",
+      "name": "打开游戏加速",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "游戏加速"
+      ],
+      "description": "游戏加速属于开关类设置项，主要功能是用于控制游戏冷启动时是否加快动画播放。打开游戏加速是游戏加速设置项的一个具体操作指令，主要用于游戏冷启动时加速动画播放。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_cold_start_speedup_state_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001901",
+      "key": "com.android.settings.close_cold_start_speedup_state_switch",
+      "packageName": "com.android.settings",
+      "name": "关闭游戏加速",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "游戏加速"
+      ],
+      "description": "游戏加速属于开关类设置项，主要功能是控制游戏冷启动时是否加快动画播放。关闭游戏加速是游戏加速设置项的一个具体操作指令，主要用于游戏冷启动时动画播放速度正常。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_cold_start_speedup_state_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001902",
+      "key": "com.android.settings.open_breathing_light_master_switch",
+      "packageName": "com.android.settings",
+      "name": "开启觉醒光环",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "觉醒光环"
+      ],
+      "description": "觉醒光环属于开关类设置项，主要功能是开启手机呼吸灯操作。开启觉醒光环是觉醒光环设置项的一个具体操作指令，主要用于开启觉醒光环开关状态。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_breathing_light_master_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001903",
+      "key": "com.android.settings.close_breathing_light_master_switch",
+      "packageName": "com.android.settings",
+      "name": "关闭觉醒光环",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "觉醒光环"
+      ],
+      "description": "觉醒光环属于开关类设置项，主要功能是关闭手机呼吸灯操作。关闭觉醒光环是觉醒光环设置项的一个具体操作指令，主要用于关闭觉醒光环开关状态。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_breathing_light_master_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001906",
+      "key": "com.android.settings.open_start_smart_touch",
+      "packageName": "com.android.settings",
+      "name": "打开隔膜触控界面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "隔膜触控"
+      ],
+      "description": "隔膜触控属于页面类设置项，主要功能是操作隔膜触控相关操作。打开隔膜触控界面是隔膜触控设置项的一个具体操作指令，主要用于设置贴膜模式开关。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "start_smart_touch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001907",
+      "key": "com.android.settings.open_oplus_power_smart_button_switch",
+      "packageName": "com.android.settings",
+      "name": "打开灵动按键",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "灵动按键"
+      ],
+      "description": "灵动按键属于开关类设置项，主要功能是开启手机侧边指纹快速启动功能。打开灵动按键是灵动按键设置项的一个具体操作指令，主要用于开启侧边指纹速启功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_oplus_power_smart_button_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001908",
+      "key": "com.android.settings.close_oplus_power_smart_button_switch",
+      "packageName": "com.android.settings",
+      "name": "关闭灵动按键",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "灵动按键"
+      ],
+      "description": "灵动按键属于开关类设置项，主要功能是关闭手机侧边指纹快速启动功能。关闭灵动按键是灵动按键设置项的一个具体操作指令，主要用于关闭侧边指纹速启功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_oplus_power_smart_button_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001923",
+      "key": "com.android.settings.query_cold_start_speedup_state_switch",
+      "packageName": "com.android.settings",
+      "name": "查看游戏加速",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "游戏加速"
+      ],
+      "description": "游戏加速属于查看类设置项，主要功能是控制游戏冷启动时是否加快动画播放。查看游戏加速是游戏加速设置项的一个具体操作指令，主要用于查看游戏加速开关状态。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_cold_start_speedup_state_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001924",
+      "key": "com.android.settings.query_breathing_light_master_switch",
+      "packageName": "com.android.settings",
+      "name": "查看觉醒光环",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "觉醒光环"
+      ],
+      "description": "觉醒光环属于查看类设置项，主要功能是手机呼吸灯操作。查看觉醒光环是觉醒光环设置项的一个具体操作指令，主要用于查看觉醒光环开关状态。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_breathing_light_master_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001925",
+      "key": "com.android.settings.query_oplus_power_smart_button_switch",
+      "packageName": "com.android.settings",
+      "name": "查看灵动按键",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "灵动按键"
+      ],
+      "description": "灵动按键属于查看类设置项，主要功能是手机侧边指纹快速启动功能。查看灵动按键是灵动按键设置项的一个具体操作指令，主要用于查看侧边指纹速启功能状态。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_oplus_power_smart_button_switch"
+          }
+        }
+      }
+    }
+  ]
+}

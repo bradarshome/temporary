@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/lab_mini_capsule_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.android.settingslib.widget.LayoutPreference android:persistent="false" android:layout="@layout/lab_mini_capsule_header" android:selectable="false" android:key="lab_mc_guide_preference" settings:allowDividerBelow="false" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lab_mini_capsule_title" android:key="lab_mc_master_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="lab_mc_grab_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lab_mini_capsule_grab_title" android:key="lab_mc_scene_grab_switch" android:summary="@string/lab_mini_capsule_grab_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/lab_mini_capsule_grab_title" android:key="lab_mc_scene_grab_jump" android:summary="@string/lab_mini_capsule_grab_summary" settings:couiAssignment="@string/lab_mini_capsule_grab_assignment" settings:layoutCategory="summary_vertical" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="lab_mc_scenes_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lab_mini_capsule_battery_switch" android:key="lab_mc_scenes_battery" android:summary="@string/lab_mini_capsule_battery_hint" android:order="10" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/music_scene_title" android:key="lab_mc_scenes_music" android:summary="@string/music_scene_title_summary_new_new" android:order="11" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lab_mini_capsule_timer_title" android:key="lab_mc_scenes_timer" android:summary="@string/lab_mini_capsule_timer_summary" android:order="12" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_other_screen_recording" android:key="lab_mc_scenes_screen_record" android:order="15" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/weather_reminder_title" android:key="lab_mc_scenes_weather" android:summary="@string/weather_reminder_title_summary" android:order="18" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/lab_mini_capsule_flow_switch" android:key="lab_mc_scenes_flow" android:summary="@string/lab_mini_capsule_flow_hint" android:order="20" settings:couiAssignment="@string/data_usage_limit_editor_title" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:layout="@layout/coui_switch_with_divider_preference" android:title="@string/lab_mini_capsule_step_switch" android:key="lab_mc_scenes_step" android:summary="@string/lab_mini_capsule_step_hint" android:order="30" settings:couiAssignment="@string/set_step_goal" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

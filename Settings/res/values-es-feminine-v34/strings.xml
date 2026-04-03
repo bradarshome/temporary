@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="security_settings_face_settings_footer_class3_attention_not_supported">"Usa la cara para desbloquear tu teléfono o verificar que eres tú (por ejemplo, al iniciar sesión en aplicaciones o para aprobar compras).
+
+Ten en cuenta lo siguiente:
+Solo puedes tener registrada una cara. Si quieres añadir otra, debes eliminar la que ya está registrada.
+
+Es posible que el teléfono se desbloquee si lo miras, aunque no sea tu intención.
+
+Otra persona puede desbloquear el teléfono si lo pone frente a tu cara, incluso si tienes los ojos cerrados.
+
+Es posible que una persona que se parezca mucho a ti (como una gemela) pueda desbloquear el teléfono."</string>
+    <string name="user_admin">Administradora</string>
+    <string name="user_owner">Propietaria</string>
+    <string name="vpn_disconnected">Desconectada de la VPN</string>
+    <string name="vpn_replace_vpn_message">Ya estás conectada a una red VPN. Si te conectas a otra, esta sustituirá a la VPN actual.</string>
+    <string name="wifitrackerlib_hotspot_network_summary_new">{DEVICE_TYPE,select, PHONE{{NETWORK_NAME} desde tu teléfono}TABLET{{NETWORK_NAME} desde tu teléfono}COMPUTER{{NETWORK_NAME} desde tu teléfono}WATCH{{NETWORK_NAME} desde tu reloj}VEHICLE{{NETWORK_NAME} desde tu reloj}other{{NETWORK_NAME} desde tu reloj}}</string>
+</resources>

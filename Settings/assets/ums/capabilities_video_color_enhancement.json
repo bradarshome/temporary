@@ -1,0 +1,73 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000688",
+      "key": "com.android.settings.open_video_color_enhancement_page",
+      "name": "打开视频色彩增强页面",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "显示与亮度",
+        "视频色彩增强"
+      ],
+      "description": "视频色彩增强属于页面类设置项，主要功能是调整屏幕的色彩对比度。打开视频色彩增强页面是视频色彩增强设置项的一个具体操作指令，主要用于打开视频色彩增强页面，便于用户了解色彩增强功能以及开关状态切换。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_video_color_enhancement_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000689",
+      "key": "com.android.settings.open_video_color_enhancement",
+      "name": "打开视频色彩增强",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "显示与亮度",
+        "视频色彩增强"
+      ],
+      "description": "视频色彩增强属于开关类设置项，主要功能是调整屏幕的色彩对比度。打开视频色彩增强是视频色彩增强设置项的一个具体操作指令，主要用于开启视频色彩增强功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_video_color_enhancement"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000690",
+      "key": "com.android.settings.close_video_color_enhancement",
+      "name": "关闭视频色彩增强",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "显示与亮度",
+        "视频色彩增强"
+      ],
+      "description": "视频色彩增强属于开关类设置项，主要功能是调整屏幕的色彩对比度。关闭视频色彩增强是视频色彩增强设置项的一个具体操作指令，主要用于关闭视频色彩增强功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_video_color_enhancement"
+          }
+        }
+      }
+    }
+  ]
+}

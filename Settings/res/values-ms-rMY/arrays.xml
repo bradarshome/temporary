@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>Kecil</item>
+        <item>Besar</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>Paparkan kalendar Gregory</item>
+        <item>Paparkan kalendar Gregory dan qamari (lunar)</item>
+        <item>Jangan paparkan</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>Tiada</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP atau CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>Sentiasa diperlukan</item>
+        <item>Diperlukan selepas 15 minit</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>Dimatikan</item>
+        <item>Nyahpepijat</item>
+        <item>Berjela-jela</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>Lebih daripada 30 hari</item>
+        <item>Lebih daripada 60 hari</item>
+        <item>Lebih daripada 90 hari</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>Gunakan lalai sistem: %1$d</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>Lalai</item>
+        <item>Tiada</item>
+        <item>Garis luar</item>
+        <item>Bayang jatuh</item>
+        <item>Timbul</item>
+        <item>Terbenam</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>25%</item>
+        <item>50%</item>
+        <item>75%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>Lalai</item>
+        <item>Sans-serif</item>
+        <item>Sans-serif dipadatkan</item>
+        <item>Sans-serif monospace</item>
+        <item>Serif</item>
+        <item>Serif monospace</item>
+        <item>Kasual</item>
+        <item>Tulisan sambung</item>
+        <item>Huruf besar yang kecil</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>Rumah sahaja</item>
+        <item>Automatik</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>Autosuai</item>
+        <item>Tunjukkan kamera depan</item>
+        <item>Sembunyikan kamera hadapan (apabila aplikasi dalam skrin penuh)</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>Kelantangan nada dering</item>
+        <item>Kelantangan media</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>Mati</item>
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>Country</item>
+        <item>Jaz</item>
+        <item>Klasik</item>
+        <item>Metal</item>
+        <item>Blues</item>
+        <item>Hip Hop</item>
+        <item>Tarian</item>
+        <item>Elektro</item>
+        <item>Tersuai</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>FAT32 (Lalai)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>Jenis sistem fail yang paling banyak digunakan untuk peranti storan mudah alih</item>
+        <item>Sistem fail dipertingkat yang membenarkan fail melebihi 4GB. Mungkin perlu memasang pemacu pada PC anda untuk pemindahan fail.</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>Serta-merta</item>
+        <item>5 saat</item>
+        <item>15 saat</item>
+        <item>30 saat</item>
+        <item>1 minit</item>
+        <item>2 minit</item>
+        <item>5 minit</item>
+        <item>10 minit</item>
+        <item>30 minit</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>Pendek</item>
+        <item>Sederhana</item>
+        <item>Panjang</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>Tiada</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>Ikon</item>
+        <item>Bilangan pemberitahuan</item>
+        <item>Jangan tunjuk</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>Tunjukkan ikon</item>
+        <item>Tunjukkan bilangan pemberitahuan</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>Storan sistem</item>
+        <item>Storan telefon</item>
+        <item>Lalai sistem</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>Ruang sistem</item>
+        <item>Storan telefon</item>
+        <item>Bergantung kepada sistem</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>Lalai</item>
+        <item>Pop</item>
+        <item>Rock</item>
+        <item>Country</item>
+        <item>Jaz</item>
+        <item>Klasik</item>
+        <item>Metal</item>
+        <item>Blues</item>
+        <item>Hip Hop</item>
+        <item>Tarian</item>
+        <item>Elektronik</item>
+        <item>Tersuai</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>6 saat</item>
+        <item>Sentiasa hidup</item>
+        <item>Mati</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>Siapakah nama salah seorang guru anda?</item>
+        <item>Siapakah nama ibu anda?</item>
+        <item>Siapakah nama ayah anda?</item>
+        <item>Apakah nama sekolah tinggi anda?</item>
+        <item>Apakah nama restoran kegemaran anda?</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>Biasa</item>
+        <item>Sederhana</item>
+        <item>Rendah</item>
+        <item>Sangat rendah</item>
+        <item>tidak diketahui</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>Aplikasi pihak ketiga</item>
+        <item>Aplikasi sistem</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 saat</item>
+        <item>30 saat</item>
+        <item>1 minit</item>
+        <item>2 minit</item>
+        <item>5 minit</item>
+        <item>10 minit</item>
+        <item>30 minit</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>Tanya</item>
+        <item>Jangan benarkan</item>
+        <item>Sentiasa benarkan</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>Tiada</item>
+        <item>Manual</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>Diputuskan sambungan</item>
+        <item>Memulakan...</item>
+        <item>Menyambung...</item>
+        <item>Disambungkan</item>
+        <item>Tamat masa</item>
+        <item>Tidak berjaya</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>Wi-Fi</item>
+        <item>Mudah alih</item>
+        <item>Wi-Fi sahaja</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>Wi-Fi</item>
+        <item>Mudah alih</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>Tidak</item>
+        <item>Ya</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>Statik</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>Kesan secara automatik</item>
+        <item>Anggap sebagai bermeter</item>
+        <item>Anggap sebagai tidak bermeter</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>Bersambung</item>
+        <item>Dijemput</item>
+        <item>Tidak berjaya</item>
+        <item>Ada</item>
+        <item>Di luar liputan</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>Teruk</item>
+        <item>Teruk</item>
+        <item>Sederhana</item>
+        <item>Baik</item>
+        <item>Cemerlang</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>Mengimbas …</item>
+        <item>Menyambung…</item>
+        <item>Mengesahkan ketulenan…</item>
+        <item>Mendapatkan alamat IP…</item>
+        <item>Bersambung</item>
+        <item>Digantung</item>
+        <item>Memutuskan sambungan…</item>
+        <item>Sambungan terputus</item>
+        <item>Tidak berjaya</item>
+        <item>Disekat</item>
+        <item>Mengelakkan sambungan kurang baik buat sementara waktu</item>
+    </string-array>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:paddingBottom="@dimen/dimen_24" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/app_icon" android:layout_width="60.0dp" android:layout_height="60.0dp" android:layout_marginTop="@dimen/dimen_24" android:scaleType="fitCenter" android:layout_centerHorizontal="true" android:contentDescription="@null" />
+    <TextView android:textAppearance="?couiTextAppearanceHeadline4" android:textColor="@color/coui_preference_title_color" android:ellipsize="marquee" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:singleLine="true" android:layout_below="@id/app_icon" android:layout_centerHorizontal="true" android:textDirection="locale" />
+    <TextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="@color/coui_preference_title_color" android:id="@id/app_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4" android:layout_below="@id/app_name" android:layout_centerHorizontal="true" android:textAlignment="center" />
+</RelativeLayout>

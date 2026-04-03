@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877608",
+    "id": "536877608",
+    "type": "apk",
+    "name": "定时切换亮暗色模式",
+    "version": "1.0.1",
+    "versionCode": 1000001,
+    "description": "我是一个APK软件包，提供不可见的服务。包含开启后，设备会根据日出日落时间或自定义时间自动开启和关闭暗色模式的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_darkmode_from_sunset_to_sunrise.json"
+  }
+}

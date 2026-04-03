@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="game_list_category" />
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/my_loading_container" android:key="game_list_loading" settings:isPreferenceVisible="false" />
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/game_list_empty_view" android:key="game_list_empty" settings:isPreferenceVisible="false" />
+</PreferenceScreen>

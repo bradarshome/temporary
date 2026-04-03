@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/game_bounce_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.gamebounce.preference.AddWidgetPreference android:key="game_bounce_add_widget" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.feature.gamebounce.preference.GameBounceDataPreference android:selectable="false" android:key="game_bounce_data_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/game_bounce_title" android:key="game_bounce_master_switch" android:summary="@string/game_bounce_switch_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/game_bounce_mode_title" android:key="game_bounce_mode_category">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/game_bounce_mode_auto" android:key="game_bounce_mode_auto" android:summary="@string/game_bounce_mode_auto_summary" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/game_bounce_mode_manual" android:key="game_bounce_mode_custom" android:summary="@string/game_bounce_mode_custom_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/game_bounce_list_tips" android:key="game_bounce_list_category" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/more_settings_button_new" android:key="game_preupdate_switch_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/game_bounce_update_detection_title" android:key="game_preupdate_preference" android:fragment="com.oplus.settings.feature.gamebounce.fragment.GamePreUpdateFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

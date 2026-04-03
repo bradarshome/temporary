@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/title_area" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/couiTextAppearanceHeadline1" android:id="@id/top_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="63.0dp" android:text="@string/quick_setup_pwd_title_setted" android:maxLines="@integer/quick_setup_pwd_title_lines" android:fontFamily="sans-serif-semibold" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="2.0sp" android:paddingHorizontal="@dimen/M10" android:autoSizeMaxTextSize="32.0sp" />
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:textSize="12.0sp" android:textColor="@color/quick_setup_hint_color" android:id="@id/hint_text" android:layout_width="match_parent" android:layout_height="32.0dp" android:text="@string/quick_setup_pwd_hint_save" android:autoSizeMinTextSize="2.0sp" android:autoSizeMaxTextSize="12.0sp" style="@style/LockText" />
+</LinearLayout>

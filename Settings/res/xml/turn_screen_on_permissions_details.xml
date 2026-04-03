@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/turn_screen_on_title_oplus" android:key="turn_screen_on_permission_detail_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.android.settings.widget.FilterTouchesSwitchPreference android:title="@string/allow_turn_screen_on_oplus" android:key="app_ops_settings_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <Preference android:layout="@layout/special_access_description_preference_oplus" android:selectable="false" android:summary="@string/turn_screen_on_page_desc_oplus" />
+</PreferenceScreen>

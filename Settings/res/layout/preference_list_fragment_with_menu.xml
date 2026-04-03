@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/menu" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <com.coui.appcompat.button.COUIButton android:enabled="true" android:id="@id/menu_text" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="24.0dp" android:text="abc" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/common_margin" android:layout_marginEnd="@dimen/common_margin" style="?couiButtonColorfulDefaultStyle" />
+        </RelativeLayout>
+        <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@android:id/list_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/menu" android:layout_centerHorizontal="true" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true" />
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

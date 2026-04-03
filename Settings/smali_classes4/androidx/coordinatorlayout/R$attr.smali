@@ -1,0 +1,68 @@
+.class public final Landroidx/coordinatorlayout/R$attr;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/coordinatorlayout/R;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "attr"
+.end annotation
+
+
+# static fields
+.field public static alpha:I = 0x7f04003f
+
+.field public static coordinatorLayoutStyle:I = 0x7f040205
+
+.field public static font:I = 0x7f0405d7
+
+.field public static fontProviderAuthority:I = 0x7f0405d9
+
+.field public static fontProviderCerts:I = 0x7f0405da
+
+.field public static fontProviderFetchStrategy:I = 0x7f0405db
+
+.field public static fontProviderFetchTimeout:I = 0x7f0405dc
+
+.field public static fontProviderPackage:I = 0x7f0405dd
+
+.field public static fontProviderQuery:I = 0x7f0405de
+
+.field public static fontStyle:I = 0x7f0405e0
+
+.field public static fontVariationSettings:I = 0x7f0405e1
+
+.field public static fontWeight:I = 0x7f0405e2
+
+.field public static keylines:I = 0x7f0406bf
+
+.field public static layout_anchor:I = 0x7f0406d5
+
+.field public static layout_anchorGravity:I = 0x7f0406d6
+
+.field public static layout_behavior:I = 0x7f0406d7
+
+.field public static layout_dodgeInsetEdges:I = 0x7f040708
+
+.field public static layout_insetEdge:I = 0x7f040713
+
+.field public static layout_keyline:I = 0x7f040714
+
+.field public static statusBarBackground:I = 0x7f040966
+
+.field public static ttcIndex:I = 0x7f040b74
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

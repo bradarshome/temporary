@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="head_category" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="operate_category" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="list_category">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/account_sync_details" android:key="key_details_account" settings:titleTextColor="?couiColorLabelPrimary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="coui_larger_btn_width">344.0dp</dimen>
+    <dimen name="coui_medium_btn_width">280.0dp</dimen>
+    <dimen name="coui_search_view_padding_end_in_toolbar">40.0dp</dimen>
+    <dimen name="coui_search_view_padding_end_in_toolbar_with_navigation">40.0dp</dimen>
+    <dimen name="coui_search_view_padding_start_in_toolbar">40.0dp</dimen>
+    <dimen name="coui_search_view_padding_start_in_toolbar_with_navigation">72.0dp</dimen>
+    <dimen name="layout_grid_margin_large">40.0dp</dimen>
+    <dimen name="layout_grid_margin_small">40.0dp</dimen>
+    <dimen name="responsive_ui_extend_hierarchy_parent_width">360.0dp</dimen>
+    <dimen name="sud_glif_expressive_button_margin_end">44.0dp</dimen>
+    <dimen name="sud_glif_expressive_button_margin_start">32.0dp</dimen>
+    <dimen name="sud_glif_expressive_content_padding_top">80.0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_end">44.0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_start">32.0dp</dimen>
+    <dimen name="sud_glif_expressive_header_title_line_height">52.0sp</dimen>
+    <dimen name="sud_glif_expressive_header_title_size">45.0sp</dimen>
+    <dimen name="sud_glif_expressive_land_middle_horizontal_spacing">72.0dp</dimen>
+    <dimen name="sud_glif_expressive_margin_end">48.0dp</dimen>
+    <dimen name="sud_glif_expressive_margin_start">48.0dp</dimen>
+</resources>

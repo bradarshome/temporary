@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oplus_settings_title" android:key="color_settings_title" app:keywords="@string/keywords_oplus_settings_title_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.ScreenColorModeViewpagerPreference android:selectable="false" android:key="screen_color_mode_viewpager_preference" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="color_mode_color_management2_category" app:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:key="color_mode_color_management2_natural" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:key="color_mode_color_management2_subject" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:key="color_mode_color_management2_colorful" />
+        <com.coui.appcompat.preference.COUIMarkWithDividerPreference android:persistent="false" android:title="@string/color_space_rgb_title" android:key="color_space_management2" android:summary="@string/color_space_rgb_summary" android:fragment="com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModeFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:selectable="false" android:key="color_mode_color_management2_tip" android:summary="@string/oplus_mode_color_anagement_tip" />
+    <com.coui.appcompat.preference.COUIMarkWithDividerPreference android:persistent="false" android:title="@string/color_mode3_more" android:key="color_mode3_more_management_divider" android:fragment="com.oplus.settings.feature.display.protecteyes.RmProfessionalMode3Fragment" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="color_mode_category" app:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_vivid_title" android:key="color_mode_vivid" android:summary="@string/mode_vivid_summary" app:keywords="@string/keywords_color_mode_vivid_title" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:key="color_mode_soft" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_cinema_title" android:key="color_mode_cinema_3" android:summary="@string/color_mode3_cinema_new_summary" app:keywords="@string/keywords_color_mode_cinema_title" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_colorful_title" android:key="color_mode_colorful_oplus_3" android:summary="@string/oplus_mode_colorful_summary" />
+        <com.coui.appcompat.preference.COUIMarkWithDividerPreference android:persistent="false" android:title="@string/professional_mode" android:key="color_space" android:fragment="com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModeFragment" />
+        <com.oplus.settings.widget.OplusSettingsProfessionalModePreference android:title="@string/professional_mode" android:key="professional_mode" app:keywords="@string/keywords_professional_mode" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_colorful_title" android:key="color_mode_colorful" android:summary="@string/color_mode_colorful_summary" app:keywords="@string/keywords_color_mode_colorful_title" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_power_saving_title" android:key="color_power_saving" android:summary="@string/color_mode_power_saving_summary" app:keywords="@string/keywords_color_mode_power_saving_title" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_adaptive_title" android:key="color_mode_adaptive" android:summary="@string/color_mode_adaptive_summery" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/color_mode_cinema_title" android:key="color_mode_cinema" android:summary="@string/color_mode_cinema_summary_with_period" app:keywords="@string/keywords_color_mode_cinema_title" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:key="color_mode_colorful_oplus" />
+        <com.coui.appcompat.preference.COUIMarkWithDividerPreference android:persistent="false" android:title="@string/color_mode3_more" android:key="color_mode3_more_divider" android:fragment="com.oplus.settings.feature.display.protecteyes.RmProfessionalMode3Fragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:persistent="false" android:title="@string/color_mode_color_customize" android:key="color_mode_color_customize" android:summary="@string/color_mode_color_preference_summary2" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/screen_color_temperature_title_new" android:key="screen_color_temperature_category" app:keywords="@string/keywords_screen_color_temperature_title_new">
+        <com.oplus.settings.feature.display.screencolortemp.ScreenColorTemperaturePreference android:selectable="false" android:key="screen_color_temperature" />
+        <com.oplus.settings.feature.display.screencolortemp.ScreenColorTemperatureNewPreference android:selectable="false" android:key="screen_color_temperature_new" />
+        <com.oplus.settings.feature.display.screencolortemp.ScreenColorTemperateBallPreference android:selectable="false" android:key="screen_color_temperature_ball" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:selectable="false" android:key="screen_color_summary" android:summary="@string/screen_color_temperature_helper_new" app:showBottomPadding="true" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:key="recommend_space" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="color_mode_recommend" />
+</PreferenceScreen>

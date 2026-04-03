@@ -1,0 +1,50 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001079",
+      "key": "com.android.settings.open_google_mobile_services",
+      "name": "打开Google移动服务",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "Google移动服务"
+      ],
+      "description": "\u003cGoogle移动服务\u003e属于\u003c开关\u003e类设置项，\u003c打开Google移动服务\u003e是\u003cGoogle移动服务\u003e设置项的一个具体操作指令，主要用于为用户开启谷歌移动服务",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_google_mobile_services"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001080",
+      "key": "com.android.settings.close_google_mobile_services",
+      "name": "关闭Google移动服务",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "Google移动服务"
+      ],
+      "description": "\u003cGoogle移动服务\u003e属于\u003c开关\u003e类设置项，\u003c关闭Google移动服务\u003e是\u003cGoogle移动服务\u003e设置项的一个具体操作指令，主要用于为用户关闭谷歌移动服务",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_google_mobile_service"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/video_call_portrait_center_new" android:key="portrait_center_settings_title_key" app:keywords="@string/video_call_portrait_center_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:layout="@layout/preference_layout_portrait_center" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="portrait_center_category" />
+</androidx.preference.PreferenceScreen>

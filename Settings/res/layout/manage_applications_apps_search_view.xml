@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.searchview.COUISearchBar android:id="@id/search_view" android:layout_width="match_parent" android:layout_height="@dimen/app_list_search_bar_height" android:paddingStart="@dimen/coui_search_view_padding_start_in_toolbar" android:paddingEnd="@dimen/coui_search_view_padding_start_in_toolbar"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" />

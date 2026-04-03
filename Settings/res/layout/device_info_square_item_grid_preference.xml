@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.LinearLayoutWithCard android:gravity="start" android:orientation="vertical" android:id="@id/settings_preference_layout" android:background="@drawable/square_card_preference_background" android:paddingBottom="@dimen/coui_preference_card_margin_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="112.0dp" android:paddingStart="@dimen/coui_selected_background_horizontal_padding" android:paddingEnd="9.0dp" android:layout_marginStart="5.0dp" android:layout_marginEnd="@dimen/coui_preference_card_margin_horizontal" android:forceDarkAllowed="false" settings:cardRoundRadius="@dimen/coui_preference_card_radius"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardview.COUICardView android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_marginTop="22.0dp" android:layout_marginEnd="6.0dp" android:forceDarkAllowed="false" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="10.0dp"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+        <RelativeLayout android:id="@id/re_ratio_bar" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oplus.settings.feature.storage.widgets.ColorfulRatioBar android:id="@id/ratio_bar" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </RelativeLayout>
+    </com.coui.appcompat.cardview.COUICardView>
+    <TextView android:textSize="16.0sp" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="19.5dp" android:textDirection="locale" android:layout_marginEnd="6.0dp" style="@style/COUIPreferenceSummaryStyle" />
+    <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:textDirection="locale" style="@style/COUIPreferenceTitleStyle" />
+    <View android:id="@id/line" android:background="?couiColorDivider" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.33000004dp" android:layout_marginTop="8.0dp" android:layout_marginEnd="6.0dp" />
+    <TextView android:textSize="16.0sp" android:id="@id/external_device_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:textDirection="locale" android:layout_marginEnd="6.0dp" style="@style/COUIPreferenceSummaryStyle" />
+    <TextView android:id="@id/external_device_summary" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="4.0dp" android:textDirection="locale" android:layout_marginEnd="6.0dp" style="@style/COUIPreferenceTitleStyle" />
+</com.oplus.settings.widget.LinearLayoutWithCard>

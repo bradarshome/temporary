@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/fluid_cloud_display_real_time_activity_title" android:key="fluid_cloud_display_real_time_activity_detail"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/fluid_cloud_display_real_time_activity_title" android:key="app_ops_settings_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <Preference android:layout="@layout/special_access_description_preference_oplus" android:selectable="false" android:summary="@string/fluid_cloud_display_real_time_activity_permission" settings:searchable="false" />
+</PreferenceScreen>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:fitsSystemWindows="true" android:title="@string/password_guide_face" android:key="face_settings_parent_screen" settings:keywords="@string/keywords_face_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="face_category" settings:isFirstCategory="true" settings:keywords="@string/keywords_password_and_security_face" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="add_face_category" />
+    <Preference android:layout="@layout/coui_face_pager_footer_preference" android:selectable="false" android:key="color_mode_tip" android:summary="@string/phone_all_face_summary" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_facial_feature_used_for" android:key="face_usage_category" settings:keywords="@string/keywords_face_use">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/fingerprint_unlock" android:key="face_unlock" android:defaultValue="false" settings:keywords="@string/keywords_unlock" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_title_apps_lock" android:key="face_encrypt_application" android:defaultValue="false" settings:keywords="@string/keywords_app_lock" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_title_apps_hiden" android:key="face_app_hidden" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/biometric_data_protect" android:key="face_encrypt_file_switch" android:summary="@string/biometric_data_protect_discription" android:defaultValue="false" settings:keywords="@string/keywords_app_privacy" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_facial_feature_used_for" android:key="multiple_face_usage_category" settings:keywords="@string/keywords_face_use">
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/fingerprint_unlock" android:key="multiple_face_unlock" android:defaultValue="false" settings:keywords="@string/keywords_unlock" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/privacy_title_apps_lock" android:key="multiple_face_encrypt_application" android:defaultValue="false" settings:keywords="@string/keywords_app_lock" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/privacy_title_apps_hiden" android:key="multiple_face_app_hidden" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUISwitchWithDividerPreference android:title="@string/biometric_data_protect" android:key="multiple_face_encrypt_file_switch" android:summary="@string/biometric_data_protect_discription" android:defaultValue="false" settings:keywords="@string/keywords_app_privacy" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="face_unlock_settings_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/enter_desktop_after_unlock" android:key="face_unlock_enter_desktop" android:defaultValue="false" settings:keywords="@string/keywords_unlock_to" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_fill_screen_light_in_dark_light" android:key="face_screen_light" android:order="5" android:defaultValue="false" settings:keywords="@string/keywords_screen_fill_light" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_dont_recongnize_while_eyes_closed" android:key="dont_recognize_while_eyes_closed" android:order="6" android:defaultValue="false" settings:keywords="@string/oplus_dont_recongnize_while_eyes_closed_en" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.UrlPreference android:title="@string/biometric_face_title_statement" android:key="face_usage_statement" settings:textClickContent="@string/biometric_face_info_face" settings:textContent="@string/biometric_face_title_statement" settings:textUrlDefaultTypeface="true" settings:top_margin_type="none" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:key="space" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="face_bottom_recommended" settings:isPreferenceVisible="false" />
+</PreferenceScreen>

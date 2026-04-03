@@ -1,0 +1,45 @@
+version: 3.0.1
+apkFileName: Settings.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 33
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 16000000
+  versionName: 16.0.0
+resourcesInfo:
+  packageId: 127
+featureFlags:
+  com.android.settings.keyboard.keyboard_and_touchpad_a11y_new_page_enabled: true
+  android.app.modes_ui: false
+  android.app.supervision.flags.supervision_manager_apis: true
+  android.app.ui_rich_ongoing: true
+  android.security.aapm_api: true
+  android.provider.new_default_account_api_enabled: true
+  com.android.settings.flags.catalyst_service: true
+  com.android.settingslib.flags.settings_catalyst: true
+  android.view.contentprotection.flags.exported_settings_activity_enabled: true
+doNotCompress:
+- arsc
+- dex
+- gif
+- jpg
+- mp4
+- ogg
+- png
+- so
+- webp
+- assets/dexopt/baseline.prof
+- assets/dexopt/baseline.profm
+- res/raw/face_education_lottie.json
+- res/raw/face_posture_guidance_lottie.json
+- res/raw/flip_camera_for_selfie_lottie.json
+- res/raw/lottie_adaptive_brightness.json
+- res/raw/lottie_lift_to_check_phone.json
+- res/raw/lottie_one_hand_mode.json
+- res/raw/lottie_prevent_ringing.json
+- res/raw/lottie_swipe_fingerprint.json
+- res/raw/lottie_swipe_for_notifications.json
+- res/raw/lottie_tap_to_check_phone.json

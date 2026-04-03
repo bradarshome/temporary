@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_dev_already">Okay, du bist bereits Entwickler.</string>
+    <string name="show_dev_on">Du bist jetzt Entwickler!</string>
+    <string name="user_owner">Eigentümer</string>
+</resources>

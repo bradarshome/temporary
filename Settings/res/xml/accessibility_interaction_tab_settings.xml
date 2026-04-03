@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/accessibility_category_feedback" android:key="interaction_control_category" settings:isFirstCategory="true" settings:keywords="@string/keywords_accessibility_category_feedback">
+        <com.oplus.settings.widget.preference.OplusMenuPreference android:persistent="false" android:entries="@array/long_press_timeout_selector_titles" android:title="@string/accessibility_long_press_timeout_preference_title" android:key="select_long_press_timeout_preference" android:entryValues="@array/long_press_timeout_selector_values" settings:couiAssignment="%s" settings:keywords="@string/keywords_accessibility_long_press_timeout_preference_title" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/accessibility_control_timeout_title" android:key="accessibility_control_timeout_preference_fragment" android:fragment="com.oplus.settings.feature.accessibility.OplusAccessibilityControlTimeoutPreferenceFragment" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/accessibility_ignore_repeat_click" android:key="accessibility_ignore_repeat_click" android:fragment="com.oplus.settings.feature.accessibility.AccessibilityIgnoreRepeatClickFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/accessibility_category_input" android:key="input_category" settings:keywords="@string/keywords_accessibility_category_input">
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_switch_access" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/accessibility_autoclick_preference_title" android:key="autoclick_preference" android:fragment="com.oplus.settings.feature.accessibility.OplusToggleAutoclickPreferenceFragment" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

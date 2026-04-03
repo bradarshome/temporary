@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="ringtone_category_key" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_vibration_effect" android:key="special_category_key" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="none_category_key" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceFooter android:key="empty_preference_key" android:order="5100" />
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,48 @@
+.class public final synthetic Lcom/oplus/settings/feature/gamebounce/widget/e;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Supplier;
+
+
+# instance fields
+.field public final synthetic a:Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;
+
+.field public final synthetic b:Landroid/content/Context;
+
+.field public final synthetic c:Ljava/lang/String;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;Landroid/content/Context;Ljava/lang/String;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->a:Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;
+
+    iput-object p2, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->b:Landroid/content/Context;
+
+    iput-object p3, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->c:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final get()Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->a:Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;
+
+    iget-object v1, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->b:Landroid/content/Context;
+
+    iget-object p0, p0, Lcom/oplus/settings/feature/gamebounce/widget/e;->c:Ljava/lang/String;
+
+    invoke-static {v0, v1, p0}, Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;->c(Lcom/oplus/settings/feature/gamebounce/widget/GameBounceWidgetProvider;Landroid/content/Context;Ljava/lang/String;)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+.end method

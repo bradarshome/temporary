@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/root_view" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/user_account_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/account_avatar" android:layout_width="@dimen/privacy_account_page_avatar_size" android:layout_height="@dimen/privacy_account_page_avatar_size" android:layout_marginTop="88.0dp" />
+        <TextView android:textSize="28.0sp" android:textColor="?couiColorLabelPrimary" android:id="@id/account_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:fontFamily="OPlusSans SC 4.0" android:textFontWeight="500" />
+        <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorLabelSecondary" android:id="@id/account_phone_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4" />
+        <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorLabelSecondary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4" android:text="@string/privacy_bind_account_description" android:layout_marginHorizontal="@dimen/common_margin" />
+    </LinearLayout>
+    <com.coui.appcompat.button.COUIButtonLayout android:gravity="center" android:orientation="vertical" android:id="@id/vertical_text_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="26.0dp" app:layout_constraintBottom_toBottomOf="parent">
+        <com.coui.appcompat.button.COUIButton android:id="@id/link_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/privacy_account_bind" android:contentDescription="@string/privacy_account_bind" style="?couiButtonColorfulLargeStyle" />
+        <com.coui.appcompat.button.COUIButton android:id="@id/not_link" android:layout_marginTop="@dimen/coui_double_btn_text_margin_top" android:text="@string/privacy_account_not_bind" android:contentDescription="@string/privacy_account_not_bind" style="@style/COUIAlertDialogBottomButtonNewNormal" />
+    </com.coui.appcompat.button.COUIButtonLayout>
+    <include layout="@layout/common_appbar_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

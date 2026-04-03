@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="172.0dp" android:width="176.0dp" android:viewportWidth="176.0" android:viewportHeight="172.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="@drawable/$icon_game_bounce_preview__0" android:pathData="M34,14L160,14A16,16 0,0 1,176 30L176,156A16,16 0,0 1,160 172L34,172A16,16 0,0 1,18 156L18,30A16,16 0,0 1,34 14z" android:fillAlpha="0.9" />
+    <path android:fillColor="#ffffff" android:pathData="M42,67L62,67A8,8 0,0 1,70 75L70,95A8,8 0,0 1,62 103L42,103A8,8 0,0 1,34 95L34,75A8,8 0,0 1,42 67z" />
+    <path android:fillColor="#ffffff" android:pathData="M87,67L107,67A8,8 0,0 1,115 75L115,95A8,8 0,0 1,107 103L87,103A8,8 0,0 1,79 95L79,75A8,8 0,0 1,87 67z" />
+    <path android:fillColor="#ffffff" android:pathData="M132,67L152,67A8,8 0,0 1,160 75L160,95A8,8 0,0 1,152 103L132,103A8,8 0,0 1,124 95L124,75A8,8 0,0 1,132 67z" />
+    <path android:fillColor="#ffffff" android:pathData="M42,118L62,118A8,8 0,0 1,70 126L70,146A8,8 0,0 1,62 154L42,154A8,8 0,0 1,34 146L34,126A8,8 0,0 1,42 118z" />
+    <path android:fillColor="#ffffff" android:pathData="M87,118L107,118A8,8 0,0 1,115 126L115,146A8,8 0,0 1,107 154L87,154A8,8 0,0 1,79 146L79,126A8,8 0,0 1,87 118z" />
+    <path android:fillColor="#ffffff" android:pathData="M132,118L152,118A8,8 0,0 1,160 126L160,146A8,8 0,0 1,152 154L132,154A8,8 0,0 1,124 146L124,126A8,8 0,0 1,132 118z" />
+    <path android:fillColor="#ffffff" android:pathData="M72,34L122,34A2,2 0,0 1,124 36L124,42A2,2 0,0 1,122 44L72,44A2,2 0,0 1,70 42L70,36A2,2 0,0 1,72 34z" />
+    <path android:fillColor="#fb6e38" android:pathData="M28,28m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0" />
+    <path android:fillColor="#ffffff" android:pathData="M21.34,17.5C18.29,17.5 15.59,19.47 14.67,22.38L11.56,32.15C10.74,34.74 11.92,37.54 14.35,38.76C16.93,40.05 20.06,39.13 21.55,36.66L23.37,33.63C23.6,33.24 24.02,33 24.47,33H31.53C31.98,33 32.4,33.24 32.64,33.63L34.46,36.66C35.94,39.13 39.08,40.05 41.65,38.76C44.08,37.54 45.27,34.74 44.44,32.15L41.33,22.38C40.41,19.47 37.71,17.5 34.66,17.5H21.34ZM18,23.44C18.47,21.99 19.82,21 21.34,21H34.66C36.19,21 37.54,21.99 38,23.44L38.34,24.5H17.67L18,23.44Z" android:fillType="evenOdd" />
+</vector>

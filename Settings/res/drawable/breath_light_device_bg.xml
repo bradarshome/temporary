@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="178.0dp" android:width="328.0dp" android:viewportWidth="328.0" android:viewportHeight="178.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M0,0h328v178h-328z" />
+        <path android:fillColor="#e4e7eb" android:pathData="M105,-0L223,-0A21,21 0,0 1,244 21L244,316.25A21,21 0,0 1,223 337.25L105,337.25A21,21 0,0 1,84 316.25L84,21A21,21 0,0 1,105 -0z" />
+        <path android:fillColor="#ebedf0" android:pathData="M106.71,4.71L221.3,4.71A18,18 0,0 1,239.3 22.71L239.3,314.55A18,18 0,0 1,221.3 332.55L106.71,332.55A18,18 0,0 1,88.71 314.55L88.71,22.71A18,18 0,0 1,106.71 4.71z" />
+        <path android:fillColor="#d6d9dd" android:pathData="M134,18L134,18A32,32 0,0 1,166 50L166,114A32,32 0,0 1,134 146L134,146A32,32 0,0 1,102 114L102,50A32,32 0,0 1,134 18z" />
+        <path android:fillColor="#00000000" android:pathData="M134,16.8L134,16.8A33.2,33.2 0,0 1,167.2 50L167.2,114A33.2,33.2 0,0 1,134 147.2L134,147.2A33.2,33.2 0,0 1,100.8 114L100.8,50A33.2,33.2 0,0 1,134 16.8z" android:strokeColor="#a9abaf" android:strokeWidth="2.4" />
+        <path android:fillColor="#7b7d80" android:pathData="M134,18.6L134,18.6A31.4,31.4 0,0 1,165.4 50L165.4,114A31.4,31.4 0,0 1,134 145.4L134,145.4A31.4,31.4 0,0 1,102.6 114L102.6,50A31.4,31.4 0,0 1,134 18.6z" android:strokeColor="#ebedf0" android:strokeWidth="1.2" />
+        <path android:fillColor="#ebedf0" android:pathData="M155,48L155,48A4,4 0,0 1,159 52L159,62A4,4 0,0 1,155 66L155,66A4,4 0,0 1,151 62L151,52A4,4 0,0 1,155 48z" />
+        <path android:fillColor="#00000000" android:pathData="M157.79,96.12H110.21C107.95,96.12 106.12,97.95 106.12,100.21V114C106.12,129.4 118.6,141.88 134,141.88C149.4,141.88 161.88,129.4 161.88,114V100.21C161.88,97.95 160.05,96.12 157.79,96.12Z" android:strokeColor="#ffffff" android:strokeWidth="0.24" />
+        <path android:fillColor="@drawable/$breath_light_device_bg__0" android:pathData="M162,100.21C162,97.89 160.11,96 157.79,96H110.21C107.89,96 106,97.89 106,100.21V114C106,129.46 118.54,142 134,142V142C149.46,142 162,129.46 162,114V100.21Z" android:fillAlpha="0.6" />
+        <path android:fillColor="@drawable/$breath_light_device_bg__1" android:pathData="M106,100.21C106,97.89 107.89,96 110.21,96H157.79C160.11,96 162,97.89 162,100.21V114C162,129.46 149.46,142 134,142V142C118.54,142 106,129.46 106,114V100.21Z" android:fillAlpha="0.6" />
+        <path android:fillColor="#86888b" android:pathData="M134,41m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+        <path android:fillColor="#86888b" android:pathData="M134,73m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+        <group>
+            <clip-path android:pathData="M106,92h56v52h-56z" />
+            <path android:fillColor="#8dafff" android:pathData="M110.21,96C107.89,96 106,97.89 106,100.21V114C106,129.46 118.54,142 134,142C149.46,142 162,129.46 162,114V100.21C162,97.89 160.11,96 157.79,96H110.21Z" android:fillType="evenOdd" />
+        </group>
+        <path android:fillColor="#7b7d80" android:pathData="M113,98L121,98A5,5 0,0 1,126 103L126,117A5,5 0,0 1,121 122L113,122A5,5 0,0 1,108 117L108,103A5,5 0,0 1,113 98z" />
+        <path android:fillColor="#86888b" android:pathData="M117,108m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    </group>
+</vector>

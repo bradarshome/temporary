@@ -1,0 +1,38 @@
+.class public final synthetic Lcom/android/settings/notification/modes/m;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Function;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/settings/notification/modes/ZenHelperBackend;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/settings/notification/modes/ZenHelperBackend;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/settings/notification/modes/m;->a:Lcom/android/settings/notification/modes/ZenHelperBackend;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/notification/modes/m;->a:Lcom/android/settings/notification/modes/ZenHelperBackend;
+
+    check-cast p1, Landroid/os/UserHandle;
+
+    invoke-static {p0, p1}, Lcom/android/settings/notification/modes/ZenHelperBackend;->a(Lcom/android/settings/notification/modes/ZenHelperBackend;Landroid/os/UserHandle;)Landroid/database/Cursor;
+
+    move-result-object p0
+
+    return-object p0
+.end method

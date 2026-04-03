@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dimen_16">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/add_widget_msg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_16" android:layout_marginEnd="@dimen/dimen_16">
+            <ImageView android:layout_width="@dimen/dimen_30" android:layout_height="@dimen/dimen_30" android:src="@drawable/icon_add_widget_tips" />
+            <TextView android:textSize="12.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/game_bounce_add_widget_msg" android:layout_marginStart="@dimen/dimen_12" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10" android:layout_below="@id/add_widget_msg" android:layout_alignParentEnd="true">
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/barchart_background_normal" android:gravity="center" android:id="@id/add_widget_neglect_button" android:paddingTop="@dimen/dimen_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/game_bounce_add_widget_neglect" android:paddingStart="@dimen/dimen_15" android:paddingEnd="@dimen/dimen_10" />
+            <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/barchart_background_normal" android:gravity="center" android:id="@id/add_widget_confirm_button" android:paddingTop="@dimen/dimen_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/game_bounce_add_widget_to_launcher" android:paddingStart="@dimen/dimen_10" android:paddingEnd="@dimen/dimen_15" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

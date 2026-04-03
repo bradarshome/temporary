@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:fitsSystemWindows="true" android:key="fingerprint_parent_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="fingerprint_category" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.FocusPreference android:title="@string/enroll_fingerprint_title" android:key="key_fingerprint_add" settings:coui_jump_mark="@null" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="fingerprint_hide_category">
+        <com.oplus.settings.widget.preference.FullScreenListPreference android:title="@string/hide_apps_shortcut" android:key="hide_app_shortcut" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_fingerprint_usage" android:key="fingerprint_usage_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/fingerprint_unlock" android:key="fingerprint_unlock" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_title_apps_lock" android:key="fingerprint_encrypt_application" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_title_apps_hiden" android:key="fingerprint_app_hidden" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/biometric_data_protect" android:key="fingerprint_encrypt_file_switch" android:summary="@string/biometric_data_protect_discription" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/fingerprint_security_center_switch" android:key="fingerprint_security_center_switch" android:defaultValue="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="optical_fingerprint_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/fingerprint_ql_title" android:key="quick_launch_key" settings:controller="com.oplus.settings.feature.fingerprint.controller.FingerprintQuickLaunchPreferenceController">
+            <intent android:action="com.oplus.intent.action.FINGERPRINT_QUICK_LAUNCH_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/fingerprint_style" android:key="anim_styles" settings:controller="com.oplus.settings.feature.fingerprint.controller.FingerprintAnimStyleController">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.oplus.settings.feature.fingerprint.FingerprintAnimStyleActivity" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/show_fingerprint_while_screen_off" android:key="show_fingerprint_when_screen_off" android:summary="@string/show_fingerprint_while_screen_off_tips" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/continue_using_fp_while_screen_off" android:key="continue_using_fp_while_screen_off" android:summary="@string/continue_using_fp_while_screen_off_summary" settings:controller="com.oplus.settings.feature.fingerprint.controller.FingerprintFastUnlockPreferenceController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="side_fingerprint_category" settings:controller="com.oplus.settings.feature.fingerprint.controller.SideFingerprintSettingsCategoryController">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/enter_desktop_after_unlock" android:key="fingerprint_unlock_enter_desktop" android:defaultValue="true" settings:controller="com.oplus.settings.feature.fingerprint.controller.SideFingerprintUnlockEnterHomeController" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/unlock_while_screen_off" android:key="way_to_unlock_when_screen_off" settings:coui_jump_mark="@drawable/coui_pop_up_next" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:id="@id/loading_view_new" android:visibility="gone" android:layout_width="@dimen/dimen_26" android:layout_height="@dimen/dimen_26" android:layout_centerInParent="true" android:forceDarkAllowed="false" app:anim_loop="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_no_thing" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/no_thing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_151" />
+        <TextView android:textSize="@dimen/oplus_font_size_9" android:textColor="@color/color_black_30" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_app" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_load_failed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:background="@drawable/load_failed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_151" />
+        <TextView android:textSize="@dimen/oplus_font_size_9" android:textColor="@color/color_black_30" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_22" android:text="@string/loading_failed" />
+        <TextView android:textSize="@dimen/oplus_font_size_15" android:textColor="@color/color_black_30" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_16" android:text="@string/please_refresh" />
+        <TextView android:textAppearance="@style/couiTextAppearanceButton" android:textColor="?couiColorPrimary" android:id="@id/tv_try_again" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10" android:text="@string/please_try_again" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/oplus_font_size_18" android:autoSizeMaxTextSize="@dimen/oplus_font_size_14" />
+    </LinearLayout>
+</RelativeLayout>

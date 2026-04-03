@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877840",
+    "id": "536877840",
+    "type": "apk",
+    "name": "设置无障碍视觉功能",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "我是一个APK软件包，提供不可见的服务。包含【无障碍视觉】属于【页面跳转】类设置项，该设置项主要功能是展示视觉功能辅助视障用户用机。【使用视觉功能】是【视觉】设置项的一个具体操作指令，主要用于将视力辅助功能集合展示。的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_open_accessible_visual_page.json"
+  }
+}

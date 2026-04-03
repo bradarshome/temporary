@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginTop="17.0dp" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/coui_jump" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coui_btn_next" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginBottom="10.0dp" android:layout_centerVertical="true" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" android:layout_toStartOf="@id/coui_jump" android:layout_toEndOf="@id/img_icon">
+        <TextView android:textSize="18.0sp" android:gravity="center_vertical" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" style="?android:textAppearanceLarge" />
+        <TextView android:textSize="10.0sp" android:gravity="center_vertical" android:id="@id/tv_memory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" style="?android:textAppearanceSmall" />
+        <com.coui.appcompat.progressbar.COUIHorizontalProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="1.5dp" android:layout_marginTop="5.0dp" android:max="1000" android:forceDarkAllowed="false" settings:couiHorizontalProgressBarBackgroundColor="#00000000" settings:couiHorizontalProgressBarProgressColor="?couiColorPrimary" style="?android:progressBarStyleHorizontal" />
+    </LinearLayout>
+</RelativeLayout>

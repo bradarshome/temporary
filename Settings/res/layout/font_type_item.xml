@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_font_type" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/font_type_layout" android:layout_width="match_parent" android:layout_height="@dimen/font_type_view_height">
+        <com.oplus.settings.feature.display.font.FontTypeSelectableView android:id="@id/font_type_background" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false" />
+        <TextView android:textSize="36.0dp" android:textColor="?couiColorLabelPrimary" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/font_type_preview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" />
+    </FrameLayout>
+    <com.oplus.settings.widget.FocusTextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="?couiColorLabelPrimary" android:ellipsize="marquee" android:layout_gravity="center_horizontal" android:id="@id/font_type_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Roboto" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:forceDarkAllowed="false" />
+</LinearLayout>

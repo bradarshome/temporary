@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d dag geleden</item>
+        <item quantity="other">%d dagen geleden</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min geleden</item>
+        <item quantity="other">%d min geleden</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d jaar geleden</item>
+        <item quantity="other">%d jaar geleden</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Beveiligingschip</item>
+        <item quantity="other">Beveiligingschips</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Privacybescherming heeft uw gegevens %1$d keer beschermd</item>
+        <item quantity="other">Privacybescherming heeft uw gegevens %1$d keer beschermd</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d keer</item>
+        <item quantity="other">%1$d keer</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d geselecteerd</item>
+        <item quantity="other">%d geselecteerd</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Het systeem zal het scherm met het foutrapport vastleggen over %1$d seconde.</item>
+        <item quantity="other">Het systeem zal het scherm met het foutrapport vastleggen over %1$d seconden.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">Er is %d combinatie van gebruikersnaam en wachtwoord opgeslagen in Wachtwoorden.</item>
+        <item quantity="other">Er zijn %d combinaties van gebruikersnaam en wachtwoord opgeslagen in Wachtwoorden.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Pagina %1$d van %2$d</item>
+        <item quantity="other">Pagina %1$d van %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Probeer het over %d seconde opnieuw</item>
+        <item quantity="other">Probeer het over %d seconden opnieuw</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 keer</item>
+        <item quantity="other">%s keer</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 u</item>
+        <item quantity="other">%s u</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d machtiging verleend</item>
+        <item quantity="other">%1$d machtigingen verleend</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s tijd</item>
+        <item quantity="other">%s tijden</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s app</item>
+        <item quantity="other">%s apps</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Na %1$d mislukte poging kan het oude wachtwoord niet meer worden gebruikt om opnieuw in te stellen.</item>
+        <item quantity="other">Na %d mislukte pogingen kan het oude wachtwoord niet meer worden gebruikt om opnieuw in te stellen.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 actieve trust agent</item>
+        <item quantity="other">%d actieve trust agents</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 app gebruikte geheugen in de afgelopen %2$s</item>
+        <item quantity="other">%1$d apps gebruikten geheugen in de afgelopen %2$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Als u uw nieuwe wachtwoord vijf keer verkeerd invoert, kunt u uw oude wachtwoord de komende %1$d u %2$d min nog gebruiken om het wachtwoord te resetten.</item>
+        <item quantity="other">Als u uw nieuwe wachtwoord vijf keer verkeerd invoert, kunt u uw oude wachtwoord de komende %1$d u %2$d min nog gebruiken om het wachtwoord te resetten.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Onjuist wachtwoord. Nog %1$d poging over.</item>
+        <item quantity="other">Onjuist wachtwoord. Nog %d pogingen over.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d item kan worden geoptimaliseerd</item>
+        <item quantity="other">%1$d items kunnen worden geoptimaliseerd</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d app heeft onnodige machtigingen.</item>
+        <item quantity="other">%1$d apps hebben onnodige machtigingen.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Onjuist antwoord. %1$d poging over.</item>
+        <item quantity="other">Onjuist antwoord. Nog %1$d pogingen over.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Probeer het over %d minuut opnieuw.</item>
+        <item quantity="other">Probeer het over %d minuten opnieuw.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Probeer het over %d seconde opnieuw</item>
+        <item quantity="other">Probeer het over %d seconden opnieuw</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nieuwe melding</item>
+        <item quantity="other">%d nieuwe meldingen</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Probeer het opnieuw over %d s</item>
+        <item quantity="other">Probeer het opnieuw over %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d app afgesloten, %2$.2f MB vrijgemaakt</item>
+        <item quantity="other">%1$d apps afgesloten, %2$.2f MB vrijgemaakt</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d app vergrendeld</item>
+        <item quantity="other">%1$d apps vergrendeld</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">%1$d keer geblokkeerd</item>
+        <item quantity="other">%1$d keer geblokkeerd</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d gesprek</item>
+        <item quantity="other">%1$d oproepen</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d sms-bericht</item>
+        <item quantity="other">%1$d sms-berichten</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">%1$d nummer geïdentificeerd</item>
+        <item quantity="other">%1$d nummers geïdentificeerd</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">%1$d betaling beveiligd</item>
+        <item quantity="other">%1$d betalingen beveiligd</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">%1$d keer geblokkeerd</item>
+        <item quantity="other">%1$d keer geblokkeerd</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">%1$d item persoonlijke informatie beveiligd</item>
+        <item quantity="other">%1$d items persoonlijke informatie beveiligd</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">%1$d pseudo-basisstation geblokkeerd</item>
+        <item quantity="other">%1$d pseudo-basisstations geblokkeerd</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d item kan worden geoptimaliseerd</item>
+        <item quantity="other">%1$d items kunnen worden geoptimaliseerd</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Je moet nog %1$d stap uitvoeren om ontwikkelaar te worden.</item>
+        <item quantity="other">Je moet nog %1$d stappen uitvoeren om ontwikkelaar te worden.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Machtiging verleend aan %1$d app</item>
+        <item quantity="other">Machtiging verleend aan %1$d apps</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d app ingeschakeld</item>
+        <item quantity="other">%1$d apps ingeschakeld</item>
+    </plurals>
+</resources>

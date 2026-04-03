@@ -1,0 +1,27 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000820",
+      "key": "com.android.settings.open_one_hand_mode_page",
+      "name": "设置单手模式",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置\\辅助功能",
+        "单手模式"
+      ],
+      "description": "单手模式属于页面类设置项，主要功能是允许用户使用下滑导航条的方法进入单手模式。设置单手模式是单手模式设置项的一个具体操作指令，主要用于跳转至单手模式设置页\n。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_one_hand_mode_page"
+          }
+        }
+      }
+    }
+  ]
+}

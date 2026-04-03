@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/container_material" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/pinned_header" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:layout_gravity="center_horizontal" android:id="@android:id/list_container" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true">
+        <include layout="@layout/loading_container" />
+    </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+    <TextView android:gravity="center" android:id="@android:id/empty" android:padding="@dimen/preference_fragment_padding_side" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/tab_container" android:visibility="gone" android:clipChildren="true" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.viewpager.COUIViewPager2 android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.coui.appcompat.tablayout.COUITabLayout android:id="@id/tabs" style="@style/SettingsSmallTabLayoutStyle" />
+    </FrameLayout>
+</LinearLayout>

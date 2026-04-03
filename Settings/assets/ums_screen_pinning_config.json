@@ -1,0 +1,13 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877293",
+    "id": "auto_generate",
+    "type": "apk",
+    "name": "SettingsUmsServiceAPK",
+    "version": "1.0.0",
+    "versionCode": 1000000
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_screen_pinning.json"
+  }
+}

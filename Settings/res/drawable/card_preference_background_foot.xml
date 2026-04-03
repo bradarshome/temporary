@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/coui_preference_card_margin_horizontal" android:right="@dimen/coui_preference_card_margin_horizontal">
+        <shape>
+            <corners android:bottomLeftRadius="@dimen/coui_preference_card_radius" android:bottomRightRadius="@dimen/coui_preference_card_radius" />
+            <solid android:color="@color/coui_color_card_background" />
+        </shape>
+    </item>
+</layer-list>

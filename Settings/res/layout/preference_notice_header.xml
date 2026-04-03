@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.LevelFontTextView android:id="@id/footer_title" android:paddingTop="@dimen/support_preference_foot_preference_padding_top" android:paddingBottom="0.0dp" android:layout_width="match_parent" android:text="@string/privacy_password_settings_hint" android:drawableStart="@drawable/security_shield" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end" settings:isTextSizeChange="true" style="@style/FooterNoticeStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" />

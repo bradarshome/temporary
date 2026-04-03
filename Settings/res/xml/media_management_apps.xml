@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/media_management_apps_title"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.android.settings.widget.FilterTouchesSwitchPreference android:title="@string/media_management_apps_toggle_label" android:key="media_management_apps_toggle" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <Preference android:layout="@layout/special_access_description_preference_oplus" android:selectable="false" android:key="media_management_apps_description" android:summary="@string/media_management_apps_description" />
+</PreferenceScreen>

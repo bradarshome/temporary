@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/coui_preference_title_color" android:ellipsize="marquee" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:singleLine="false" android:layout_marginHorizontal="@dimen/manage_language_list_margin_horizontal" android:layout_marginVertical="@dimen/manage_language_text_margin_vertical" style="@style/COUIListViewTextAppearance.Large" />
+</FrameLayout>

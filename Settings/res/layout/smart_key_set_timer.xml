@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_parent_layout" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/common_margin" android:paddingEnd="@dimen/common_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.feature.smartkey.SmartKeyCustomTimePicker android:id="@id/time_picker" android:layout_width="match_parent" android:layout_height="@dimen/dark_mode_picker_height" android:layout_centerHorizontal="true" />
+</LinearLayout>

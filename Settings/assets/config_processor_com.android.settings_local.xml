@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?><!--
+    *  Device processor config like this:
+    *
+    *  <settings_device_processor_config>
+    *      <processor model_name="SM8475" name_cn="第一代骁龙&#174;8+\n移动平台"  name_en=“Snapdragon&#174; 8+\nGen 1\nMobile Platform” />
+    *      <processor model_name="SM8550" name_cn="第二代骁龙&#174;8\n移动平台"  name_en=“Snapdragon&#174; 8\nGen 2\nMobile Platform” />
+    *  </settings_device_processor_config>
+    */
+-->
+<settings_device_processor_config>
+    <processor model_name="SM8475" name_cn="第一代骁龙&#174;8+\n移动平台 config" name_en="Snapdragon&#174; 8+\nGen1\nMobile Platform config" />
+    <processor model_name="SM8550" name_cn="第二代骁龙&#174;8\n移动平台" name_en="Snapdragon&#174; 8\nGen2\nMobile Platform"/>
+    <processor model_name="MT6896" name_cn="天玑 8200 config" name_en="Dimensity 8200 config"/>
+</settings_device_processor_config>

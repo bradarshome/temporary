@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="preference_fragment_padding_side">48.0dp</dimen>
+    <dimen name="search_common_margin">40.0dp</dimen>
+    <dimen name="search_view_padding_horizontal">24.0dp</dimen>
+    <dimen name="sud_glif_expressive_content_padding_top">8.0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_min_height">52.0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_end">20.0dp</dimen>
+    <dimen name="sud_glif_expressive_footer_bar_padding_start">8.0dp</dimen>
+    <dimen name="wizard_nav_btn_width">280.0dp</dimen>
+    <dimen name="wizard_nav_btn_width_new">344.0dp</dimen>
+</resources>

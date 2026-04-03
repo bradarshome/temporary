@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:paddingTop="@dimen/toolbar_margin_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_min_height" android:layout_alignParentTop="true" settings:supportNavigationIcon="@drawable/coui_back_arrow" settings:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_fingerprint_phone_bg" android:background="@drawable/fingerprint_anim_style_phone_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/dimen_20">
+        <VideoView android:layout_gravity="center_horizontal" android:id="@id/anim_style_video_view" android:clickable="false" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginTop="@dimen/anim_style_video_view_top_margin" />
+    </LinearLayout>
+    <com.coui.appcompat.tips.marquee.COUIMarqueeTopTips android:id="@id/enable_finger_print_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dp" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_20">
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/anim_style_list" android:background="@drawable/fingerprint_anim_style_panel_bg" android:paddingLeft="12.0dp" android:paddingTop="20.0dp" android:paddingRight="12.0dp" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_width="match_parent" android:layout_height="26.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/fingerprint_anim_list_top_fg" />
+    </RelativeLayout>
+</LinearLayout>

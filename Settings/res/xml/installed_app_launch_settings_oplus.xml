@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/launch_by_default"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/app_launch_open_in_app" android:key="app_launch_open_in_app" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:title="@string/app_launch_open_in_browser" android:key="app_launch_open_in_browser" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:layout="@layout/preference_category_no_label" android:key="open_by_default_main_category" settings:searchable="false">
+        <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/app_launch_links_category">
+            <com.coui.appcompat.preference.COUIPreference android:title="@string/summary_placeholder" android:key="open_by_default_verified_links" android:order="-100" settings:searchable="false" />
+            <com.coui.appcompat.preference.COUIPreferenceCategory android:layout="@layout/oplus_app_launch_settings_preference_category" android:key="open_by_default_selected_links_category" android:order="100" />
+            <com.coui.appcompat.preference.COUIPreferenceCategory android:layout="@layout/oplus_app_launch_settings_preference_category" android:key="open_by_default_add_link_category" android:order="300">
+                <com.coui.appcompat.preference.COUIPreference android:title="@string/app_launch_add_link" android:key="open_by_default_add_link" settings:titleTextColor="@color/focus_text_color" />
+            </com.coui.appcompat.preference.COUIPreferenceCategory>
+        </com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/app_launch_other_defaults_title" android:key="app_launch_other_defaults">
+            <com.android.settings.applications.ClearDefaultsPreference android:selectable="false" android:key="app_launch_clear_defaults" />
+        </com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.oplus.settings.widget.CustomSettingslibFooterPreference android:selectable="false" android:key="open_by_default_footer" settings:searchable="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</PreferenceScreen>

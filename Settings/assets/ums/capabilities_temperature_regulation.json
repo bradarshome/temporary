@@ -1,0 +1,50 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000708",
+      "key": "com.android.settings.open_color_temperature_regulation",
+      "name": "打开环境色自适应",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "显示与亮度",
+        "环境色自适应"
+      ],
+      "description": "环境色自适应属于开关类设置项，主要功能是设置手机环境色自适应开关，根据周围环境自动切换色温使色彩更加真实。打开环境色自适应是环境色自适应设置项的一个具体操作指令，主要用于打开设置项，环境自适应功能可以根据环境变化调节屏幕色温，保持不同环境下的色彩一致。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_color_temperature_regulation"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000709",
+      "key": "com.android.settings.close_color_temperature_regulation",
+      "name": "关闭环境色自适应",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "显示与亮度",
+        "环境色自适应"
+      ],
+      "description": "环境色自适应属于开关类设置项，主要功能是设置手机环境色自适应开关，根据周围环境自动切换色温使色彩更加真实。关闭环境色自适应是环境色自适应设置项的一个具体操作指令，主要用于关闭该设置项，环境自适应功能不会再根据环境变化调节屏幕色温\n。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_color_temperature_regulation"
+          }
+        }
+      }
+    }
+  ]
+}

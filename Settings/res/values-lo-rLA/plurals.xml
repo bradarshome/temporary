@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="other">ຊິບຄວາມປອດໄພ</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="other">ການປົກປ້ອງຄວາມເປັນສ່ວນຕົວໄດ້ປົກປ້ອງຂໍ້ມູນຂອງທ່ານ %1$d ຄັ້ງ</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="other">%1$d ຄັ້ງ</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="other">%d ເລືອກແລ້ວ</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="other">ລະບົບຈະຈັບພາບໜ້າຈໍທີ່ມີການລາຍງານຂໍ້ຜິດພາດເປັນເວລາ %1$d ວິນາທີ.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="other">ຄູ່ຊື່ຜູ້ໃຊ້ ແລະ ລະຫັດຜ່ານ %d ຄູ່ຈະຖືກບັນທຶກໃສ່ໃນລະຫັດຜ່ານ.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ໜ້າທີ %1$d ຈາກ %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="other">%s ຄັ້ງ</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="other">%s ຊມ</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="other">%s ນທ</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="other">%s ວິ</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="other">ໃຫ້ການອະນຸຍາດ %1$d ແລ້ວ</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="other">%s ຄັ້ງ</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="other">%s ແອັບ</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="other">%s ນາທີ</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="other">%s ວິ</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="other">​ບໍ່​ສາ​ມາດ​ໃຊ້ລະຫັດຜ່ານເກົ່າ​ສຳ​ລັບ​ການ​ຕັ້ງ​ຄ່າຄືນ​ໃໝ່​ໄດ້ ຫຼັງ​ຈາກ​ຄວາມ​ພະ​ຍາ​ຍາມ​ບໍ່​ຖືກ​ຕ້ອງ %d ຄັ້ງ.</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="other">%d ຕົວແທນທີ່ເຊື່ອຖືກໄດ້ທີ່ໃຊ້ງານຢູ່</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="other">%1$d ແອັບໃຊ້ຄວາມຈຳໃນ %2$s ຜ່ານມາ</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="other">ຖ້າ​ທ່ານ​ປ້ອນ​ລະຫັດຜ່ານໃໝ່ຂອງ​ທ່ານ​ບໍ່​ຖືກ​ຕ້ອງ 5 ຄັ້ງ, ທ່ານ​ຍັງ​ຄົງ​ສາ​ມາດ​ໃຊ້ລະຫັດຜ່ານເກົ່າ​ຂອງ​ທ່ານ​ເພື່ອ​ຕັ້ງ​ມັນ​ຄືນ​ໃໝ່​ໄດ້ໃນ​ອີກ %1$d ຊມ %2$d ນທ ຖັດ​ໄປ.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="other">ລະຫັດຜ່ານບໍ່ຖືກຕ້ອງ. ຍັງເຫຼືອຄວາມພະຍາຍາມ %d ຄັ້ງ.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="other">%1$d ລາຍການສາມາດຖືກເພີ່ມປະສິດທິພາບການທໍາງານ</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="other">%1$d ແອັບ​ມີການອະນຸຍາດ​ທີ່​ບໍ່​ຈຳ​ເປັນ.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="other">ຄຳ​ຕອບ​ຜິດ. ຍັງ​ເຫຼືອ​ຄວາມ​ພະ​ຍາ​ຍາມ %1$d ຄັ້ງ.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ນາທີ.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="other">ລອງໃໝ່ອີກຄັ້ງໃນ %d ວິນາທີ</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">%d ການແຈ້ງເຕືອນໃໝ່</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="other">ລອງໃໝ່ໃນອີກ %d ວິ</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="other">​ປິດ %1$d ແອັບ​ແລ້ວ, ​ເພີ່ມ​ບ່ອນ​ຫວ່າງ​ໄດ້ %2$.2f MB</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">ລັອກແລ້ວ %1$d ແອັບ</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">ບລັອກ %1$d ຄັ້ງແລ້ວ</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">%1$d ສາຍໂທ</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">%1$d ຂໍ້ຄວາມ SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">ລະບຸ %1$d ໝາຍເລກແລ້ວ</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">ການ​ຊຳ​ລະ​ເງິນ %1$d ​ຄັ້ງ​ທີ່​ໄດ້​ຮັບ​ການ​ປົກ​ປ້ອງ</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">ບລັອກ %1$d ຄັ້ງແລ້ວ</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">ປົກປ້ອງ %1$d ລາຍການຂອງຂໍ້ມູນສ່ວນບຸກຄົນແລ້ວ</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">ບລັອກ %1$d ສະຖານີຖານແອບແຝງແລ້ວ</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="other">%1$d ລາຍການສາມາດຖືກເພີ່ມປະສິດທິພາບການທໍາງານ</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ຕອນນີ້ທ່ານຢູ່ຫ່າງຈາກການເປັນຜູ້ພັດທະນາ %1$d ບາດກ້າວ.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="other">ໃຫ້ການອະນຸຍາດແກ່ %1$d ແອັບແລ້ວ</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="other">ໃຊ້ງານຢູ່ %1$d ແອັບ</item>
+    </plurals>
+</resources>

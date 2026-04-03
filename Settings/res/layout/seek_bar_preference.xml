@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:id="@id/seek_bar_title" android:paddingTop="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <RelativeLayout android:clipChildren="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeight">
+        <LinearLayout android:id="@id/left_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/left_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/text_descripe_seekbar_value" android:textColor="@color/section_seekbar_text_color" android:layout_gravity="center_vertical" android:id="@id/left_vertical_center_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/text_descripe_seekbar_padding" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/right_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true">
+            <ImageView android:id="@id/right_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/text_descripe_seekbar_value" android:textColor="@color/section_seekbar_text_color" android:layout_gravity="center_vertical" android:id="@id/right_vertical_center_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10.0dp" />
+        </LinearLayout>
+        <TextView android:textColor="@color/C24" android:id="@id/right_text" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="0.5dp" android:text="@string/seek_bar_right_text" android:layout_alignParentBottom="true" android:layout_alignEnd="@id/right_tip" />
+        <com.coui.appcompat.seekbar.COUISeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toStartOf="@id/right_tip" android:layout_toEndOf="@id/left_tip" />
+    </RelativeLayout>
+    <ImageView android:gravity="bottom" android:id="@id/color_divider" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@null" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

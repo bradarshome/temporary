@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/container_material" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/preference_header_height">
+        <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:layout_gravity="center_horizontal" android:id="@android:id/list_container" android:layout_width="match_parent" android:layout_height="match_parent" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true">
+            <ViewStub android:id="@id/language_search_result_panel_stub" android:layout="@layout/language_search_result_panel" android:inflatedId="@id/language_search_result_frame" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+        <View android:id="@id/background_mask" style="@style/BackgroundMaskStyle" />
+    </FrameLayout>
+    <include layout="@layout/common_divider_appbar_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877870",
+    "id": "536877870",
+    "type": "apk",
+    "name": "设置应用美颜效果程度",
+    "version": "1.0.1",
+    "versionCode": 1000001,
+    "description": "我是一个APK软件包，提供不可见的服务。包含设置应用美颜效果程度的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_app_beauty_effects.json"
+  }
+}

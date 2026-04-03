@@ -1,0 +1,50 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000896",
+      "key": "com.android.settings.open_automatically_set_time_zone",
+      "name": "打开自动设置时区",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "自动设置时区"
+      ],
+      "description": "\u003c自动设置时区\u003e属于\u003c开关\u003e类设置项，\u003c打开自动设置时区\u003e是\u003c自动设置时区\u003e设置项的一个具体操作指令，主要用于【自动设置时区】是【开关】类设置项，该功能主要是设定【时区是否自动跟随设备所在时区进行调整】；功能开启后，时区会跟随设备所在时区自动调整。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_automatically_set_time_zone"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000897",
+      "key": "com.android.settings.close_automatically_set_time_zone",
+      "name": "关闭自动设置时区",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "自动设置时区"
+      ],
+      "description": "\u003c自动设置时区\u003e属于\u003c开关\u003e类设置项，\u003c关闭自动设置时区\u003e是\u003c自动设置时区\u003e设置项的一个具体操作指令，主要用于【自动设置时区】是【开关】类设置项，该功能主要是设定【时区是否自动跟随设备所在时区进行调整】；功能关闭后，时区将一直显示用户设定的时区",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_automatically_set_time_zone"
+          }
+        }
+      }
+    }
+  ]
+}

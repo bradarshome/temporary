@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ai_search_result_root" android:background="?android:windowBackground" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.grid.COUIPercentWidthRecyclerView android:id="@id/ai_search_result_recycler_view" android:layout_width="match_parent" android:layout_height="0.0dp" android:nestedScrollingEnabled="false" settings:layout_behavior="@null" settings:layout_constraintBottom_toBottomOf="parent" settings:layout_constraintLeft_toLeftOf="parent" settings:layout_constraintRight_toRightOf="parent" settings:layout_constraintTop_toBottomOf="@id/action_bar" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/action_bar" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" settings:elevation="0.0dp" settings:layout_behavior="@string/app_list_search_behavior" settings:layout_constraintBottom_toTopOf="@id/ai_search_result_recycler_view" settings:layout_constraintEnd_toEndOf="parent" settings:layout_constraintStart_toStartOf="parent" settings:layout_constraintTop_toTopOf="parent">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/ai_search_result_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" settings:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+    </com.google.android.material.appbar.AppBarLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

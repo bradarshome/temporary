@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@null" android:focusable="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.button.COUIButton android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/sync_button" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/sync_menu_sync_now" android:singleLine="true" android:drawableTop="@drawable/ic_sync" android:layout_weight="1.0" style="@style/OperateAccountButtonStyle" />
+    <com.coui.appcompat.button.COUIButton android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/remove_button" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/remove_account_label_new" android:singleLine="true" android:drawableTop="@drawable/ic_settings_account_uninstall" android:layout_weight="1.0" android:layout_marginStart="16.0dp" style="@style/OperateAccountButtonStyle" />
+</LinearLayout>

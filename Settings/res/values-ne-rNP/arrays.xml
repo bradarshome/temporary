@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>सानो</item>
+        <item>ठूलो</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>ग्रेगोरियन पात्रो देखाउनुहोस्</item>
+        <item>ग्रेगोरियन र चन्द्र पात्रो देखाउनुहोस्</item>
+        <item>नदेखाउनुहोस्</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>कुनैपनि होइन</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP वा CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>सधैँ आवश्यक पर्छ</item>
+        <item>१५ मिनेट पछि आवश्यक पर्छ</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>निष्क्रिय छ</item>
+        <item>समस्या समाधान गर्नुहोस्</item>
+        <item>भर्बोस</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>30 दिनभन्दा बढी</item>
+        <item>60 दिनभन्दा बढी</item>
+        <item>90 दिनभन्दा बढी</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>प्रणालीको पूर्वनिर्धारित एप प्रयोग गर्नुहोस्:%1$d</item>
+        <item>१</item>
+        <item>२</item>
+        <item>३</item>
+        <item>४</item>
+        <item>५</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>पूर्वनिर्धारित</item>
+        <item>कुनैपनि होइन</item>
+        <item>सीमा रेखा</item>
+        <item>छाया राख्न</item>
+        <item>उठेको</item>
+        <item>दबेको</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>२५%</item>
+        <item>५०%</item>
+        <item>७५%</item>
+        <item>१००%</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>पूर्वनिर्धारित</item>
+        <item>सान्स-सेरिफ</item>
+        <item>सान्स-सेरिफ कन्डेन्स्ड</item>
+        <item>सान्स-सेरिफ मोनोस्पेस</item>
+        <item>सेरिफ</item>
+        <item>सेरिफ मोनोस्पेस</item>
+        <item>क्याज्युअल</item>
+        <item>कर्सिभ</item>
+        <item>स्मल क्यापिटल</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>गृह मात्र</item>
+        <item>स्वचालित</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>स्वतः अनुकूलन</item>
+        <item>अगाडिको क्यामेरा देखाउनुहोस्</item>
+        <item>अगाडिको क्यामेरा लुकाउनुहोस् (एप पूर्ण स्क्रिनमा खोलिएका बेला)</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>रिङ्गटोनको भोल्यूम</item>
+        <item>मिडियाको भोल्युम</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>अफ</item>
+        <item>पप</item>
+        <item>रक</item>
+        <item>कन्ट्री</item>
+        <item>ज्याज</item>
+        <item>क्लासिकल</item>
+        <item>मेटल</item>
+        <item>ब्लूज</item>
+        <item>हिप हप</item>
+        <item>डान्स</item>
+        <item>इलेक्ट्रो</item>
+        <item>अनुकूलन</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>FAT32 (पूर्वनिर्धारित)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>मोबाइल भण्डारण यन्त्रहरूका लागि सर्वाधिक प्रयोग हुने फाइल सिस्टम</item>
+        <item>४ जिबी भन्दा ठूला फाइलहरू राख्न तथा स्थानान्तरण गर्न मिल्ने सुधारिएको फाइल सिस्टम। फाइल स्थानान्तरण गर्न तपाईंको PC मा एउटा ड्राइभर स्थापना गर्नुपर्ने हुन सक्छ।</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>तत्कालै</item>
+        <item>५ सेकेण्ड</item>
+        <item>१५ सेकेण्ड</item>
+        <item>३० सेकेण्ड</item>
+        <item>१ मिनेट</item>
+        <item>२ मिनेट</item>
+        <item>५ मिनेट</item>
+        <item>१० मिनेट</item>
+        <item>३० मिनट</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>छोटो</item>
+        <item>मध्यम</item>
+        <item>लामो</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>कुनैपनि होइन</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>आइकन</item>
+        <item>सूचनाको सङ्ख्या</item>
+        <item>नदेखाउनुहोस्</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>आइकनहरू देखाउनुहोस्</item>
+        <item>सूचनाहरूको सङ्ख्या देखाउनुहोस्</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>प्रणाली भण्डारण</item>
+        <item>फोन भण्डारण</item>
+        <item>सिस्टम पूर्वनिर्धारित</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>प्रणाली ठाउँ</item>
+        <item>फोन भण्डारण</item>
+        <item>प्रणालीमा आधारित छ</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>पूर्वनिर्धारित</item>
+        <item>पप</item>
+        <item>Rock</item>
+        <item>कन्ट्री</item>
+        <item>ज्याज</item>
+        <item>क्लासिकल</item>
+        <item>मेटल</item>
+        <item>ब्लूज</item>
+        <item>हिप हप</item>
+        <item>डान्स</item>
+        <item>बिद्युतीय</item>
+        <item>आफू अनुकूल</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>६ सेकेन्ड</item>
+        <item>अल्वेज अन</item>
+        <item>अफ</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>तपाईंको कुनै एक शिक्षकको नाम के हो?</item>
+        <item>तपाईंको आमाको नाम के हो?</item>
+        <item>तपाईंको बुवाको नाम के हो?</item>
+        <item>तपाईंको हाई स्कूलको नाम के हो?</item>
+        <item>तपाईंको मनपर्ने रेस्टुरेन्टको नाम के हो?</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>सामान्य</item>
+        <item>मोडरेट</item>
+        <item>कम</item>
+        <item>ज्यादै कम</item>
+        <item>अज्ञात</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>तेस्रो-पक्षीय एपहरू</item>
+        <item>प्रणालीका एपहरू</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>१५ सेकेण्ड</item>
+        <item>३० सेकेण्ड</item>
+        <item>१ मिनेट</item>
+        <item>२ मिनेट</item>
+        <item>५ मिनेट</item>
+        <item>१० मिनेट</item>
+        <item>३० मिनेट</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>सोध्नुहोस्</item>
+        <item>कहिल्यै अनुमति नदिनुहोस्</item>
+        <item>सँधैं अनुमति दिनुहोस्</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>१</item>
+        <item>०</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>कुनै पनि होइन</item>
+        <item>म्यानुअल</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>डिस्कनेक्ट भयो</item>
+        <item>सुरूवात गर्दै…</item>
+        <item>कनेक्ट हुँदैछ…</item>
+        <item>कनेक्ट भयो</item>
+        <item>टाइमआउट</item>
+        <item>असफल</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>Wi-Fi</item>
+        <item>मोबाइल</item>
+        <item>Wi-Fi मात्र</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>Wi-Fi</item>
+        <item>मोबाइल</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>होइन</item>
+        <item>हो</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>स्थिर</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>स्वतः पत्ता लगाउनुहोस्</item>
+        <item>मिटर्डको रूपमा लिनुहोस्</item>
+        <item>अनमिटर्डको रूपमा लिनुहोस्</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>कनेक्ट भयो</item>
+        <item>आमन्त्रित</item>
+        <item>असफल</item>
+        <item>उपलब्ध</item>
+        <item>दायरा भन्दा बाहिर</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>नराम्रो</item>
+        <item>नराम्रो</item>
+        <item>ठीकै</item>
+        <item>राम्रो</item>
+        <item>उत्कृष्ट</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>…स्क्यान गर्दै</item>
+        <item>जोडिँदै…</item>
+        <item>प्रमाणीकरण गर्दै…</item>
+        <item>IP ठेगाना प्राप्त गर्दै…</item>
+        <item>जोडिएको छ</item>
+        <item>स्थगित गरिएको छ</item>
+        <item>विच्छेद हुँदै…</item>
+        <item>विच्छेद गरिएको छ</item>
+        <item>असफल</item>
+        <item>ब्लक गरियो</item>
+        <item>केही समयका लागि कमजोर जडानहरू वेवास्ता गर्दै</item>
+    </string-array>
+</resources>

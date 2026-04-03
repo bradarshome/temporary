@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/underwater_camera_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.underwatercamera.UnderwaterCameraAnimationPreference android:selectable="false" android:key="underwater_camera_animation" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/underwater_camera_title" android:key="underwater_camera_master" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.UrlPreference android:title="@string/underwater_camera_command" android:key="underwater_camera_urlpreference" settings:textClickContent="@string/underwater_camera_instructions" settings:textContent="@string/underwater_camera_command" settings:textUrlDefaultTypeface="true" />
+</PreferenceScreen>

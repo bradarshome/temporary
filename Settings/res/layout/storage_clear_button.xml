@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/content_rl" android:background="@drawable/card_list_item_foot_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_16" android:layout_marginRight="@dimen/dimen_16" android:minHeight="52.0dp" android:forceDarkAllowed="false">
+        <Button android:textAppearance="?android:textAppearanceMedium" android:textSize="@dimen/oplus_font_size_16SP" android:textColor="@color/clear_button_color" android:gravity="start|center" android:id="@id/button" android:background="@android:color/transparent" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="0.0dp" android:text="@string/cancel" android:singleLine="true" android:textAllCaps="false" android:paddingStart="@dimen/dimen_16" android:paddingEnd="@dimen/dimen_16" />
+        <TextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="?couiColorLabelTertiary" android:gravity="start|center" android:id="@id/summary" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/storage_clear_summary_margin_top" android:layout_below="@id/button" android:paddingStart="@dimen/dimen_16" android:paddingEnd="@dimen/dimen_16" android:forceDarkAllowed="false" />
+    </RelativeLayout>
+</LinearLayout>

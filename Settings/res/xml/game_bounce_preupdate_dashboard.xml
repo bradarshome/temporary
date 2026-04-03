@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/game_bounce_update_detection_title" android:key="game_preupdate_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="game_preupdate_switch_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/game_preupdate_switch_title" android:key="game_preupdate_switch" android:summary="@string/game_preupdate_switch_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/game_bounce_detection_title" android:key="game_check_time_category">
+        <com.oplus.settings.feature.gamebounce.preference.CheckTimeMarkPreference android:title="@string/game_bounce_detection_night" android:key="game_check_time_night" settings:couiMarkAssignment="@string/game_bounce_detection_night_hint" />
+        <com.oplus.settings.feature.gamebounce.preference.CheckTimeMarkPreference android:title="@string/game_bounce_detection_idle" android:key="game_check_time_idel" settings:couiMarkAssignment="@string/game_bounce_detection_idle_hint" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:key="game_bounce_tips_preference" android:summary="@string/game_bounce_update_detection_desc" />
+</PreferenceScreen>

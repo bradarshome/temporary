@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_32" android:paddingEnd="@dimen/dimen_32"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_16">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_precompiled_count" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:viewText="@string/hyper_mode_system_precompiled_count" />
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_intercept_count" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_20" settings:viewText="@string/hyper_mode_system_intercept_count_new" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_24">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_optimize_start" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:descVisiable="false" />
+                <com.oplus.settings.widget.FocusTextView android:id="@id/hyper_mode_system_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" style="@style/HyperModeTextTitleStyle" />
+                <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_optimize_start_count" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:descVisiable="false" />
+            </LinearLayout>
+            <com.oplus.settings.widget.FocusTextView android:id="@id/hyper_mode_system_desc" android:layout_marginTop="@dimen/dimen_4" android:text="@string/hyper_mode_system_optimize_start" style="@style/HyperModeTextSummaryStyle" />
+        </LinearLayout>
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_optimize_click" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_20" settings:viewText="@string/hyper_mode_system_optimize_click" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_24">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_optimize_protect" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:viewText="@string/hyper_mode_system_optimize_protect" />
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_optimize_memory" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_20" settings:viewText="@string/hyper_mode_system_optimize_memory" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_24" android:layout_marginBottom="@dimen/dimen_16">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_system_improve_fluency" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:viewText="@string/hyper_mode_system_improve_fluency" />
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:visibility="invisible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_20" />
+    </LinearLayout>
+    <com.coui.appcompat.button.COUIButton android:id="@id/hyper_mode_system_optimize_button" android:scrollbars="none" android:layout_width="220.0dp" android:layout_height="44.0dp" android:layout_marginTop="@dimen/dimen_16" android:layout_marginBottom="@dimen/dimen_24" android:text="@string/hyper_mode_system_optimization" android:singleLine="true" style="?couiButtonColorfulDefaultStyle" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

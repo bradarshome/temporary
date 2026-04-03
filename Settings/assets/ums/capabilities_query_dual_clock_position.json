@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1002036",
+      "key": "com.android.settings.query_dual_clock_position_settings",
+      "packageName": "com.android.settings",
+      "name": "查看在以下位置显示双时钟",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "系统与更新",
+        "查看双时钟显示位置的相关设置"
+      ],
+      "description": "查看双时钟显示位置的相关设置属于查看类设置项，主要功能是用于查看在以下位置显示双时钟设置项的选项切换状态。查看在以下位置显示双时钟是查看双时钟显示位置的相关设置设置项的一个具体操作指令，主要用于提供跳转至在以下位置显示双时钟设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_dual_clock_position"
+          }
+        }
+      }
+    }
+  ]
+}

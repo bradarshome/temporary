@@ -1,0 +1,922 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LegalInfos version="1.0">
+    <MODEL_CPH1969>
+        <CE />
+        <PHI number="1805263" />
+        <INA number="59807" year="2019" />
+        <THA number="B38017-19-0448" />
+        <MAS />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1969>
+    <MODEL_CPH1911>
+        <CE />
+        <PHI number="1905365" />
+        <INA number="60487" year="2019" />
+        <THA number="B38152-19-0448" />
+        <KSA number="2019-768" />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1911>
+    <MODEL_CPH1917>
+        <CE />
+        <INA number="61444" year="2019" />
+        <KSA number="2019-468" />
+        <PHI number="1905385" />
+        <THA number="B38170-19-0448" />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1917>
+    <MODEL_CPH1923>
+        <CE />
+        <PHI number="1905364" />
+        <THA number="B38167-19-0448" />
+        <MAS />
+        <INA number="60488" year="2019" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1923>
+    <MODEL_CPH1925>
+        <CE />
+        <INA number="61468" year="2019" />
+        <PHI number="1905463" />
+        <THA number="B38317-19-0448" />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1925>
+    <MODEL_CPH1921>
+        <CE />
+        <AUS />
+        <KSA number="2019-1449" />
+    </MODEL_CPH1921>
+    <MODEL_CPH1919>
+        <CE />
+        <AUS />
+        <INA made_in_place="China" number="61317" year="2019" />
+        <THA number="B38264-19-0448" />
+        <PHI number="1905464" />
+        <KSA number="2019-917" />
+        <MAS />
+        <JPN r_number="018-190111" t_number="19-0020018" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1919>
+    <MODEL_CPH1938>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1938>
+    <MODEL_CPH1945>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1945>
+    <MODEL_CPH1955>
+        <CE />
+        <INA number="61521" year="2019" />
+        <THA number="B38318-19-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1955>
+    <MODEL_CPH1983>
+        <IMG drawable="@drawable/regulatory_jp_cph1983" />
+    </MODEL_CPH1983>
+    <MODEL_CPH1979>
+        <CE />
+        <AUS />
+        <KSA number="2019-1242" />
+    </MODEL_CPH1979>
+    <MODEL_CPH1989>
+        <CE />
+        <MAS />
+        <INA number="62605" year="2019" />
+        <PHI number="1905618" />
+        <THA number="B38589-19-0448" />
+        <KSA number="2019-2020" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1989>
+    <MODEL_CPH1907>
+        <CE />
+        <AUS />
+        <MAS />
+        <INA number="62636" year="2019" />
+        <KSA number="2019-1896" />
+        <THA number="B38592-19-0448" />
+        <PHI number="1905617" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1907>
+    <MODEL_CPH1951>
+        <CE />
+        <AUS />
+    </MODEL_CPH1951>
+    <MODEL_CPH1931>
+        <CE />
+        <AUS />
+        <MAS />
+        <INA number="62531" year="2019" />
+        <KSA number="2019-2021" />
+        <PHI number="1905619" />
+        <THA number="B38595-19-0448" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1931>
+    <MODEL_CPH1933>
+        <CE />
+        <MAS />
+        <INA number="62596" year="2019" />
+        <KSA number="2019-2079" />
+        <PHI number="1905621" />
+        <THA number="B38594-19-0448" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1933>
+    <MODEL_CPH1937>
+        <CE />
+        <MAS />
+        <INA number="62541" year="2019" />
+        <KSA number="2019-2022" />
+        <PHI number="1905620" />
+        <THA number="B38579-19-0448" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1937>
+    <MODEL_CPH1941>
+        <CE />
+        <AUS />
+        <MEX bottom_tip_hide="true" company_capital="true" />
+    </MODEL_CPH1941>
+    <MODEL_CPH1943>
+        <CE />
+        <AUS />
+        <JPN is_5g="false" r_number="018-190280" t_number="19-0080018" />
+    </MODEL_CPH1943>
+    <MODEL_CPH1976>
+        <CE />
+        <MAS />
+        <INA number="63653" year="2019" />
+        <PHI number="1905714" />
+        <THA number="B38667-19-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH1976>
+    <MODEL_CPH2035>
+        <CE />
+        <INA number="65860" year="2020" />
+        <KSA number="2020-156" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2035>
+    <MODEL_CPH2037>
+        <CE />
+        <MAS />
+        <PHI number="2005907" />
+        <THA number="B38102-20-0448" />
+    </MODEL_CPH2037>
+    <MODEL_CPH2135>
+        <CE />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2135>
+    <MODEL_CPH2137>
+        <CE />
+        <INA number="69855" year="2020" />
+        <THA number="B38607-20-0448" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2137>
+    <MODEL_CPH2139>
+        <CE />
+        <INA made_in_number="6813" number="70486" year="2020" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2139>
+    <MODEL_CPH2159>
+        <CE />
+        <INA made_in_number="6813" number="71283" year="2020" />
+        <THA number="B38731-20-0448" />
+        <PHI number="2006387" />
+    </MODEL_CPH2159>
+    <MODEL_CPH2161>
+        <CE />
+        <AUS />
+        <KSA number="2020-1798" />
+    </MODEL_CPH2161>
+    <MODEL_CPH2071>
+        <CE />
+        <INA number="69470" year="2020" />
+    </MODEL_CPH2071>
+    <MODEL_CPH2015>
+        <CE />
+        <MAS />
+        <INA number="65149" year="2019" />
+        <KSA number="2019-2759" />
+        <MEX bottom_tip_hide="true" company_capital="true" />
+        <PHI number="1905825" />
+        <THA number="B38019-20-0448" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2015>
+    <MODEL_CPH2063>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2063>
+    <MODEL_CPH2001>
+        <CE />
+        <MAS />
+        <INA number="65152" year="2019" />
+        <THA number="B38018-20-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2001>
+    <MODEL_CPH2023>
+        <CE />
+        <INA made_in_number="6813" made_in_place="China" number="65489" year="2020" />
+        <MAS />
+        <THA number="B38067-20-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2023>
+    <MODEL_CPH2025>
+        <CE />
+        <INA made_in_number="6813" made_in_place="China" number="65490" year="2020" />
+        <AUS />
+        <PHI number="2005857" />
+        <MAS />
+        <THA number="B38068-20-0448" />
+        <JPN r_number="201-200176" t_number="20-0037003" />
+        <KSA number="2020-306" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="CN-" region="India" />
+    </MODEL_CPH2025>
+    <MODEL_CPH2013>
+        <JPN r_number="201-200059" t_number="200018201" />
+    </MODEL_CPH2013>
+    <MODEL_CPH2059>
+        <CE />
+        <MAS />
+        <INA made_in_number="6813" number="70484" year="2020" />
+        <KSA number="2020-491" />
+        <THA number="B38177-20-0448" />
+        <PHI number="2006007" />
+    </MODEL_CPH2059>
+    <MODEL_CPH2067>
+        <MEX bottom_tip_hide="true" />
+        <CE />
+        <AUS />
+    </MODEL_CPH2067>
+    <MODEL_CPH2061>
+        <CE />
+        <INA made_in_number="6813" number="70485" year="2020" />
+        <KSA number="2020-489" />
+        <PHI number="2006006" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="IN-02" region="India" />
+    </MODEL_CPH2061>
+    <MODEL_CPH2069>
+        <CE />
+        <AUS />
+    </MODEL_CPH2069>
+    <MODEL_FNI>
+        <JPN r_number="201-200176" t_number="20-0037003" />
+    </MODEL_FNI>
+    <MODEL_OPG01>
+        <IMG drawable="@drawable/regulatory_image_japan_opg01" />
+    </MODEL_OPG01>
+    <MODEL_OPG02>
+        <IMG drawable="@drawable/regulatory_image_japan_opg02" />
+    </MODEL_OPG02>
+    <MODEL_CPH2053>
+        <JPN r_number="201-200016" />
+    </MODEL_CPH2053>
+    <MODEL_CPH2043>
+        <CE />
+        <INA number="65913" year="2020" />
+        <KSA number="2020-157" />
+        <PHI number="2005886" />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2043>
+    <MODEL_CPH2109>
+        <CE />
+        <MAS />
+        <KSA number="2020-769" />
+        <INA number="69034" year="2020" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="IN-02" region="India" />
+    </MODEL_CPH2109>
+    <MODEL_CPH2179>
+        <CE />
+        <MAS />
+        <KSA number="2020-2371" />
+        <PHI number="2006316" />
+        <INA made_in_number="6813" number="72439" year="2021" />
+        <THA number="B38789-20-0448" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="IN-02" region="India" />
+    </MODEL_CPH2179>
+    <MODEL_CPH2021>
+        <CE />
+        <AUS />
+    </MODEL_CPH2021>
+    <MODEL_CPH2031>
+        <CE />
+    </MODEL_CPH2031>
+    <MODEL_CPH2009>
+        <MEX bottom_tip_hide="true" />
+        <CE />
+        <AUS />
+    </MODEL_CPH2009>
+    <MODEL_CPH2083>
+        <CE />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="IN-02" region="India" />
+    </MODEL_CPH2083>
+    <MODEL_CPH2005>
+        <CE />
+        <AUS />
+    </MODEL_CPH2005>
+    <MODEL_CPH2061>
+        <CE />
+    </MODEL_CPH2061>
+    <MODEL_CPH2069>
+        <CE />
+    </MODEL_CPH2069>
+    <MODEL_A001OP>
+        <IMG drawable="@drawable/regulatory_image_japan_a001op" />
+    </MODEL_A001OP>
+    <MODEL_A002OP>
+        <IMG drawable="@drawable/regulatory_image_japan_a002op" />
+    </MODEL_A002OP>
+    <MODEL_CPH2089>
+        <CE />
+        <AUS />
+        <KSA number="2020-1237" />
+        <MEX />
+        <THA number="B38516-20-0448" />
+    </MODEL_CPH2089>
+    <MODEL_CPH2091>
+        <CE />
+        <AUS />
+    </MODEL_CPH2091>
+    <MODEL_CPH2185>
+        <CE />
+        <MAS />
+        <AUS />
+        <PHI number="2006278" />
+        <INA made_in_number="6813" number="70514" year="2020" />
+        <MEX />
+        <THA number="B38630-20-0448" />
+        <KSA number="2020-1812" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="IN-02" region="India" />
+    </MODEL_CPH2185>
+    <MODEL_CPH2065>
+        <CE />
+        <AUS />
+        <MEX />
+        <PHI number="2006183" />
+        <THA number="B38543-20-0448" />
+    </MODEL_CPH2065>
+    <MODEL_CPH2113>
+        <CE />
+        <MAS />
+        <KSA number="2020-777" />
+        <PHI number="2006019" />
+        <INA number="68462" year="2020" />
+        <THA number="B38375-20-0448" />
+    </MODEL_CPH2113>
+    <MODEL_CPH2119>
+        <CE />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2119>
+    <MODEL_CPH2127>
+        <CE />
+        <MAS />
+        <AUS />
+        <MEX />
+        <KSA number="2020-1231" />
+        <INA made_in_number="6813" number="69695" year="2020" />
+        <THA number="B38528-20-0448" />
+        <PHI number="2006194" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2127>
+    <MODEL_CPH2121>
+        <CE />
+        <MAS />
+        <PHI number="2006172" />
+        <KSA number="2020-1236" />
+        <THA number="B38611-20-0448" />
+    </MODEL_CPH2121>
+    <MODEL_CPH2125>
+        <CE />
+        <MEX />
+    </MODEL_CPH2125>
+    <MODEL_CPH2209>
+        <CE />
+        <INA made_in_number="6813" number="70285" year="2020" />
+    </MODEL_CPH2209>
+    <MODEL_CPH2123>
+        <MEX />
+    </MODEL_CPH2123>
+    <MODEL_CPH2095>
+        <CE />
+        <MAS />
+        <THA number="B38527-20-0448" />
+        <KSA number="2020-1238" />
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2095>
+    <MODEL_CPH2099>
+        <JPN r_number="201-200520" t_number="200129201" />
+    </MODEL_CPH2099>
+    <MODEL_CPH2201>
+        <CE />
+        <MAS />
+        <THA number="B38838-20-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2201>
+    <MODEL_CPH2213>
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+        <elabel factory_no="CN-" region="India" />
+    </MODEL_CPH2213>
+    <MODEL_CPH2211>
+        <CE />
+        <AUS />
+        <MEX />
+        <KSA number="2021-456" />
+    </MODEL_CPH2211>
+    <MODEL_CPH2145>
+        <CE />
+        <AUS />
+        <MAS />
+        <THA number="B38833-20-0448" />
+        <PHI number="2006457" />
+        <INA made_in_number="6813" number="75107" year="2021" />
+        <MEX />
+    </MODEL_CPH2145>
+    <MODEL_CPH2207>
+        <CE />
+        <AUS />
+        <MEX />
+        <KSA number="2021-206" />
+    </MODEL_CPH2207>
+    <MODEL_CPH2195>
+        <CE />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2195>
+    <MODEL_CPH2197>
+        <CE />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" number="75074" year="2021" />
+        <THA number="B38087-21-0448" />
+        <PHI number="2106599" />
+        <KSA number="2021-610" />
+        <MEX />
+    </MODEL_CPH2197>
+    <MODEL_CPH2263>
+        <elabel factory_no="IN-02" region="India" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2263>
+    <MODEL_CPH2199>
+        <JPN r_number="018-210016" t_number="21-0002018" />
+    </MODEL_CPH2199>
+    <MODEL_CPH2173>
+        <CE />
+        <AUS />
+        <MAS />
+        <THA number="B38055-21-0448" />
+        <INA made_in_number="6813" made_in_place="China" number="75605" year="2021" />
+        <MEX />
+        <IMG drawable="@drawable/regulatory_image_japan_cph2173" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2173>
+    <MODEL_CPH2217>
+        <CE />
+        <MAS />
+        <INA made_in_number="6813" number="72543" year="2021" />
+    </MODEL_CPH2217>
+    <MODEL_CPH2203>
+        <CE />
+        <AUS />
+        <PHI number="2106506" />
+        <KSA number="2021-314" />
+        <THA number="B38031-21-0448" />
+    </MODEL_CPH2203>
+    <MODEL_CPH2205>
+        <CE />
+        <MEX />
+    </MODEL_CPH2205>
+    <MODEL_CPH2285>
+        <CE />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2285>
+    <MODEL_CPH2219>
+        <CE />
+        <MAS />
+        <AUS />
+        <THA number="B38084-21-0448" />
+        <KSA number="2021-606" />
+        <INA made_in_number="6813" number="73047" year="2021" />
+        <PHI number="2106570" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2219>
+    <MODEL_CPH2239>
+        <CE />
+        <MAS />
+        <INA made_in_number="6813" made_in_place="none" number="73418/R" year="2022" />
+        <KSA number="2021-616" />
+        <PHI number="2106608" />
+        <THA number="B38097-21-0448" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2239>
+    <MODEL_CPH2321>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2321>
+    <MODEL_CPH2303>
+        <IMG drawable="@drawable/regulatory_image_japan_cph2303" />
+    </MODEL_CPH2303>
+    <MODEL_A101OP>
+        <IMG drawable="@drawable/regulatory_image_japan_a101op" />
+    </MODEL_A101OP>
+    <MODEL_OPG03>
+        <IMG drawable="@drawable/regulatory_image_japan_opg03" />
+    </MODEL_OPG03>
+    <MODEL_OPG04>
+        <IMG drawable="@drawable/regulatory_image_japan_opg04" />
+    </MODEL_OPG04>
+    <MODEL_A102OP>
+        <IMG drawable="@drawable/regulatory_image_japan_a102op" />
+    </MODEL_A102OP>
+    <MODEL_A103OP>
+        <IMG drawable="@drawable/regulatory_image_japan_a103op" />
+    </MODEL_A103OP>
+    <MODEL_A201OP>
+        <MEX />
+        <IMG drawable="@drawable/regulatory_image_japan_a201op" />
+    </MODEL_A201OP>
+    <MODEL_CPH2247>
+        <CE />
+        <MAS />
+        <AUS />
+        <THA number="B38258-21-0448" />
+        <INA made_in_number="6813" number="75101" year="2021" />
+        <KSA number="2021-1021" />
+        <MEX />
+    </MODEL_CPH2247>
+    <MODEL_CPH2249>
+        <CE />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2249>
+    <MODEL_CPH2235>
+        <CE />
+        <INA made_in_number="6813" number="74568" year="2021" />
+    </MODEL_CPH2235>
+    <MODEL_CPH2333>
+        <CE />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" made_in_place="none" number="80055/R" year="2022" />
+        <KSA new_style="true" number="2022-269" />
+        <PHI number="2207272" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2333>
+    <MODEL_CPH2421>
+        <CE />
+        <INA made_in_number="6813" made_in_place="none" number="80710/R" year="2022" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2421>
+    <MODEL_CPH2373>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2373>
+    <MODEL_CPH2375>
+        <CE />
+        <MAS />
+        <AUS />
+        <KSA new_style="true" number="2022-52" />
+        <INA made_in_number="6813" made_in_place="none" number="79578/R" year="2022" />
+        <PHI number="2207188" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2375>
+    <MODEL_CPH2237>
+        <CE />
+        <MAS />
+        <KSA number="2021-1148" />
+        <THA number="B38297-21-0448" />
+        <PHI number="2106718" />
+    </MODEL_CPH2237>
+    <MODEL_CPH2269>
+        <CE />
+        <MAS />
+        <THA number="B38335-21-0448" />
+        <INA made_in_number="6813" made_in_place="none" number="75399/R" year="2022" />
+        <KSA number="2021-1231" />
+        <PHI number="2106747" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2269>
+    <MODEL_CPH2271>
+        <CE />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2271>
+    <MODEL_CPH2273>
+        <CE />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2273>
+    <MODEL_CPH2251>
+        <CE />
+        <MAS />
+        <INA made_in_number="6813" number="76103" year="2021" />
+        <PHI number="2106808" />
+        <THA number="B38403-21-0448" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2251>
+    <MODEL_CPH2223>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2223>
+    <MODEL_CPH2309>
+        <JPN r_number="018-210200" t_number="21-0029018" />
+    </MODEL_CPH2309>
+    <MODEL_CPH2349>
+        <CE />
+        <MAS />
+        <PHI number="2106929" />
+        <KSA new_style="true" number="2021-2000" />
+        <INA made_in_number="6813" made_in_place="none" number="77371/R" year="2022" />
+        <THA number="B38462-21-0448" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2349>
+    <MODEL_CPH2325>
+        <CE />
+        <MAS />
+        <THA number="B38455-21-0448" />
+        <KSA new_style="true" number="2021-1988" />
+        <PHI number="2106923" />
+        <INA made_in_number="6813" made_in_place="none" number="77039/R" year="2022" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2325>
+    <MODEL_CPH2365>
+        <CE />
+        <MAS />
+        <THA number="B38524-21-0448" />
+        <PHI number="2106974" />
+        <INA made_in_number="6813" number="77725" year="2021" />
+        <MEX />
+    </MODEL_CPH2365>
+    <MODEL_CPH2293>
+        <CE />
+        <MAS />
+        <KSA new_style="true" number="2021-2351" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2293>
+    <MODEL_CPH2371>
+        <CE />
+        <MAS />
+        <AUS />
+        <KSA new_style="true" number="2022-14" />
+        <INA made_in_number="6813" number="79591" year="2022" />
+        <PHI number="2207208" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2371>
+    <MODEL_CPH2307>
+        <CE />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2307>
+    <MODEL_CPH2305>
+        <CE />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" made_in_place="none" number="79277/R" year="2022" />
+        <MEX />
+    </MODEL_CPH2305>
+    <MODEL_CPH2343>
+        <CE />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" number="80072" year="2022" />
+        <KSA new_style="true" number="2022-261" />
+        <PHI number="2207267" />
+        <MEX />
+    </MODEL_CPH2343>
+    <MODEL_CPH2341>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2341>
+    <MODEL_CPH2353>
+        <MEX />
+        <IMG drawable="@drawable/regulatory_image_japan_cph2353" />
+    </MODEL_CPH2353>
+    <MODEL_CPH2363>
+        <CE />
+        <CRI number="20001-2022" />
+        <INA made_in_number="6813" number="80081" year="2022" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2363>
+    <MODEL_CPH2337>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2337>
+    <MODEL_CPH2385>
+        <CE />
+        <CRI number="20002-2022" />
+        <MAS />
+        <AUS />
+        <MEX />
+        <PHI number="2207468" />
+        <KSA new_style="true" number="2022-955" />
+        <IMG drawable="@drawable/regulatory_image_japan_cph2385" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2385>
+    <MODEL_CPH2387>
+        <CE />
+        <CRI number="20003-2022" />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" made_in_place="none" number="81609/R" year="2022" />
+        <MEX />
+        <PHI number="2207472" />
+        <KSA new_style="true" number="2022-953" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2387>
+    <MODEL_CPH2339>
+        <CE />
+        <MAS />
+        <AUS />
+        <MEX />
+    </MODEL_CPH2339>
+    <MODEL_CPH2359>
+        <CE />
+        <INA made_in_number="6813" made_in_place="none" number="82525/R" year="2022" />
+        <MEX />
+        <MAS />
+        <AUS />
+        <PHI number="2207489" />
+        <KSA new_style="true" number="2022-1141" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2359>
+    <MODEL_CPH2357>
+        <CE />
+        <INA made_in_number="6813" made_in_place="none" number="83320" year="2022" />
+        <MEX />
+        <MAS />
+        <AUS />
+        <KSA new_style="true" number="2022-956" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2357>
+    <MODEL_CPH2455>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2455>
+    <MODEL_CPH2457>
+        <CE />
+        <INA made_in_number="6813" made_in_place="none" number="82907" year="2022" />
+        <MAS />
+        <PHI number="2207492" />
+        <KSA new_style="true" number="2022-1071" />
+    </MODEL_CPH2457>
+    <MODEL_OPD2102A>
+        <IMG drawable="@drawable/regulatory_image_ce_opd2102a" region="CE" />
+        <IMG drawable="@drawable/regulatory_image_uk_opd2102a" region="UK" />
+        <MAS />
+        <AUS />
+        <IMG drawable="@drawable/regulatory_image_japan_opd2102a" region="JPN" />
+        <IMG drawable="@drawable/regulatory_image_india_opd2102a" region="India" />
+        <IMG drawable="@drawable/regulatory_image_indonesia_opd2102a" region="INA" />
+    </MODEL_OPD2102A>
+    <MODEL_CPH2461>
+        <CE />
+        <INA made_in_number="6813" made_in_place="none" number="82908" year="2022" />
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2461>
+    <MODEL_CPH2477>
+        <CE />
+        <MAS />
+        <AUS />
+        <CRI number="20003-2022" />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+        <INA made_in_number="6813" made_in_place="none" number="84265" year="2022" />
+        <KSA new_style="true" number="2022-2267" />
+        <PHI number="2207614" />
+    </MODEL_CPH2477>
+    <MODEL_CPH2471>
+        <CE />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+        <INA made_in_number="6813" made_in_place="none" number="84418" year="2022" />
+        <KSA new_style="true" number="2022-2281" />
+        <PHI number="2207629" />
+    </MODEL_CPH2471>
+    <MODEL_CPH2473>
+        <elabel factory_no="IN-04" region="India" />
+        <INA made_in_number="6813" made_in_place="none" number="84264" year="2022" />
+        <CE />
+        <MAS />
+        <KSA new_style="true" number="2022-2270" />
+        <PHI number="2207606" />
+    </MODEL_CPH2473>
+    <MODEL_CPH2481>
+        <elabel factory_no="IN-04" region="India" />
+        <CE />
+        <MAS />
+        <INA made_in_number="6813" made_in_place="none" number="86271" year="2022" />
+        <PHI number="2207760" />
+        <KSA new_style="true" number="2022-3127" />
+    </MODEL_CPH2481>
+    <MODEL_CPH2483>
+        <CE />
+        <MAS />
+        <AUS />
+        <KSA new_style="true" number="2022-3135" />
+        <INA made_in_number="6813" made_in_place="none" number="86418" year="2022" />
+        <PHI number="2207771" />
+        <MEX />
+    </MODEL_CPH2483>
+    <MODEL_CPH2495>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2495>
+    <MODEL_CPH2437>
+        <elabel factory_no="CN-" region="India" />
+        <CE />
+        <MAS />
+        <AUS />
+        <MEX />
+        <PHI number="2307949" />
+        <INA made_in_number="6813" made_in_place="none" number="88597" year="2023" />
+    </MODEL_CPH2437>
+    <MODEL_CPH2505>
+        <elabel factory_no="IN-04" region="India" />
+        <CE />
+        <MAS />
+        <KSA new_style="true" number="2022-3336" />
+        <INA made_in_number="6813" made_in_place="none" number="86936" year="2022" />
+        <PHI number="2307811" />
+    </MODEL_CPH2505>
+    <MODEL_CPH2523>
+        <MEX />
+        <IMG drawable="@drawable/regulatory_image_japan_cph2523" region="JPN" />
+    </MODEL_CPH2523>
+    <MODEL_A301OP>
+        <MEX />
+        <IMG drawable="@drawable/regulatory_image_japan_a301op" region="JPN" />
+    </MODEL_A301OP>
+    <MODEL_CPH2529>
+        <CE />
+        <MAS />
+        <AUS />
+        <INA made_in_number="6813" made_in_place="none" number="89076" year="2023" />
+        <KSA new_style="true" number="2023-589" />
+        <PHI number="2308060" />
+    </MODEL_CPH2529>
+    <MODEL_OPD2202>
+        <MAS />
+        <AUS />
+        <IMG drawable="@drawable/regulatory_image_indonesia_opd2202" region="INA" />
+        <IMG drawable="@drawable/regulatory_image_ce_opd2202" region="CE" />
+        <IMG drawable="@drawable/regulatory_image_uk_opd2202" region="UK" />
+        <IMG drawable="@drawable/regulatory_image_japan_opd2202" region="JPN" />
+    </MODEL_OPD2202>
+    <MODEL_CPH2527>
+        <elabel factory_no="IN-04" region="India" />
+    </MODEL_CPH2527>
+    <MODEL_CPH2541>
+        <MEX fcc_id_number="R9C-AC078" />
+        <IMG drawable="@drawable/regulatory_image_japan_cph2541" region="JPN" />
+    </MODEL_CPH2541>
+    <MODEL_CPH2521>
+        <CE />
+        <MAS />
+        <elabel factory_no="IN-04" region="India" />
+        <KSA new_style="true" number="2023-963" />
+        <PHI number="2308143" />
+        <INA made_in_number="6813" made_in_place="none" number="90328" year="2023" />
+    </MODEL_CPH2521>
+    <MODEL_CPH2525>
+        <CE />
+        <MAS />
+        <AUS />
+        <elabel factory_no="IN-04" region="India" />
+        <KSA new_style="true" number="2023-1079" />
+        <PHI number="2308140" />
+        <INA made_in_number="6813" made_in_place="none" number="90327" year="2023" />
+    </MODEL_CPH2525>
+    <MODEL_CPH2531>
+        <CE />
+        <CRI number="20013-2023" sim_count="2" />
+        <MAS />
+        <AUS />
+        <MEX />
+        <elabel factory_no="IN-04" region="India" />
+        <KSA new_style="true" number="2023-1017" />
+        <PHI number="2308147" />
+        <INA made_in_number="6813" made_in_place="none" number="90472" year="2023" />
+    </MODEL_CPH2531>
+    <MODEL_CPH2565>
+        <CE />
+        <MAS />
+        <AUS />
+        <KSA new_style="true" number="2023-1138" />
+        <PHI number="2308161" />
+        <INA made_in_number="6813" made_in_place="none" number="90738" year="2023" />
+    </MODEL_CPH2565>
+    <MODEL_A302OP>
+        <MEX fcc_id_number="R9C-AC078" />
+        <IMG drawable="@drawable/regulatory_image_japan_a302op" region="JPN" />
+    </MODEL_A302OP>
+</LegalInfos>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="other">ឈីបសុវត្ថិភាព</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="other">ការការពារឯកជនភាពបានការពារព័ត៌មានរបស់អ្នក %1$d ដង។</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="other">%1$d ដង</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="other">បានជ្រើសរើស %d</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="other">ប្រព័ន្ធនឹងថតអេក្រង់ដែលមានរបាយការណ៍កំហុសក្នុងពេល %1$d វិនាទី។</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="other">គូឈ្មោះអ្នកប្រើប្រាស់ និងពាក្យសម្ងាត់ %d ត្រូវបានរក្សាទុកនៅក្នុងពាក្យសម្ងាត់។</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="other">ទំព័រទី %1$d នៃ %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="other">%s ដង</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="other">%s ម៉ោង</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="other">%s នាទី</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="other">%s វិនាទី</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="other">បានផ្ដល់ការអនុញ្ញាត %1$d</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="other">%s ដង</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="other">កម្មវិធី %s</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="other">%s នាទី</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="other">%s វិនាទី</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="other">មិនអាចប្រើពាក្យសម្ងាត់ចាស់សម្រាប់កំណត់ឡើងវិញបានទេ បន្ទាប់ពីការព្យាយាមមិនត្រឹមត្រូវ %d ដង។</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="other">ភ្នាក់ងារទុកចិត្តសកម្មចំនួន %d</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="other">កម្មវិធី %1$d បានប្រើអង្គចងចាំនៅក្នុងរយៈពេល %2$s ចុងក្រោយ</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="other">ប្រសិនបើអ្នកបញ្ចូលពាក្យសម្ងាត់ថ្មីរបស់អ្នកមិនត្រឹមត្រូវ 5 ដង អ្នកនៅតែអាចប្រើពាក្យសម្ងាត់ចាស់របស់អ្នក ដើម្បីកំណត់វាឡើងវិញក្នុងរយៈពេល %1$d ម៉ោង %2$d នាទី។</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="other">ពាក្យសម្ងាត់មិនត្រឹមត្រូវទេ។ អាចព្យាយាមបាន %d ដងទៀត។</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="other">%1$d ធាតុអាចត្រូវបានបង្កើនប្រសិទ្ធភាព</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="other">កម្មវិធី %1$d មានការអនុញ្ញាតដែលមិនចាំបាច់។</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="other">ចម្លើយមិនត្រឹមត្រូវទេ។ នៅសល់ការព្យាយាម %1$d ទៀត។</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d នាទី។</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="other">សូមព្យាយាមម្ដងទៀតក្នុងរយៈពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="other">ការជូនដំណឹងថ្មីៗ %d</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="other">ព្យាយាមម្ដងទៀតក្នុងពេល %d វិនាទី</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="other">បានបិទកម្មវិធី %1$d បានបង្កើនទំហំផ្ទុក %2$.2f MB</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">កម្មវិធី %1$d ត្រូវបានចាក់សោ</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">បានប្លុក %1$d ដង</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">ការហៅ%1$d</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">សារ SMS %1$d</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">បានកំណត់អត្តសញ្ញាណ %1$d លេខ</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">បានការពារប្រតិបត្តិការបង់ប្រាក់ %1$d</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">បានប្លុក %1$d ដង</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">បានការពារធាតុនៃព័ត៌មានផ្ទាល់ខ្លួនចំនួន %1$d</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">បានប្លុកស្ថានីយមូលដ្ឋានសហនាម %1$d</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="other">%1$d ធាតុអាចត្រូវបានបង្កើនប្រសិទ្ធភាព</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="other">ឥឡូវនេះ អ្នកនៅសល់ %1$d ជំហានទៀតប៉ុណ្ណោះនឹងក្លាយជាអ្នកអភិវឌ្ឍហើយ។</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="other">បានផ្ដល់ការអនុញ្ញាតទៅកម្មវិធី %1$d</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="other">កម្មវិធី %1$d បានបើក</item>
+    </plurals>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/system_strengthen_service" android:key="strength_service_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/coui_list_to_ex_top_padding" android:order="-100" />
+</PreferenceScreen>

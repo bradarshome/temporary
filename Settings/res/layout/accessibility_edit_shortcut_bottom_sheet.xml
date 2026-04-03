@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <include android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/accessibility_edit_shortcut_oplus" />
+</LinearLayout>

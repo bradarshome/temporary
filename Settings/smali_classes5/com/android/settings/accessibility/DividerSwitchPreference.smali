@@ -1,0 +1,148 @@
+.class public final Lcom/android/settings/accessibility/DividerSwitchPreference;
+.super Lcom/oplus/settings/widget/preference/SettingSwitchPreference;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# instance fields
+.field private mDividerAllowBelow:Ljava/lang/Boolean;
+
+.field private mDividerAllowedAbove:Ljava/lang/Boolean;
+
+.field private mSwitchVisibility:I
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/oplus/settings/widget/preference/SettingSwitchPreference;-><init>(Landroid/content/Context;)V
+
+    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    iput-object p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowedAbove:Ljava/lang/Boolean;
+
+    iput-object p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowBelow:Ljava/lang/Boolean;
+
+    const/4 p1, 0x0
+
+    iput p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mSwitchVisibility:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public hide()V
+    .locals 1
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p0, v0}, Lcom/android/settings/accessibility/DividerSwitchPreference;->setSwitchVisibility(I)V
+
+    return-void
+.end method
+
+.method public onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/oplus/settings/widget/preference/SettingSwitchPreference;->onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
+
+    iget-object v0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowedAbove:Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Landroidx/preference/PreferenceViewHolder;->setDividerAllowedAbove(Z)V
+
+    iget-object v0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowBelow:Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Landroidx/preference/PreferenceViewHolder;->setDividerAllowedBelow(Z)V
+
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    const v0, 0x1020018
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    iget p0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mSwitchVisibility:I
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->setVisibility(I)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setDividerAllowedAbove(Z)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowedAbove:Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eq v0, p1, :cond_0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowedAbove:Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setDividerAllowedBelow(Z)V
+    .locals 1
+
+    iget-object v0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowedAbove:Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eq v0, p1, :cond_0
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mDividerAllowBelow:Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public setSwitchVisibility(I)V
+    .locals 1
+
+    iget v0, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mSwitchVisibility:I
+
+    if-eq v0, p1, :cond_0
+
+    iput p1, p0, Lcom/android/settings/accessibility/DividerSwitchPreference;->mSwitchVisibility:I
+
+    invoke-virtual {p0}, Landroidx/preference/Preference;->notifyChanged()V
+
+    :cond_0
+    return-void
+.end method

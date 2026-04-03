@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/privacy_fragment_settings" android:key="privacy_fragment_settings" settings:keywords="@string/keywords_privacy_fragment_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.OplusNoticeFooterPreference android:title="@string/privacy_password_settings_hint" android:key="head_privacy_password_hint" settings:isFooter="false" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="privacy_password_settings">
+        <com.oplus.settings.widget.preference.FocusPreference android:title="@string/change_password" android:key="privacy_password_modify" settings:coui_jump_mark="@null" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/privacy_password_reset_category_title" android:key="privacy_password_forget">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/privacy_bind_account_new" android:key="privacy_account_modify" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/safe_email" android:key="privacy_email_modify" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/privacy_question_title" android:key="privacy_answer_modify" settings:layoutCategory="no_icon" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/biometric_assist_unlock" android:key="privacy_biometric_unlock">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/fingerprint_support_unlock" android:key="privacy_finger" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/face_support_unlock" android:key="privacy_face" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/recently_deleted_verify" android:key="recently_deleted_verify">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/photos" android:key="verify_for_photos" settings:controller="com.oplus.settings.privacy.PhotosRecentlyDeleteVerifyController" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/notes" android:key="verify_for_notes" settings:controller="com.oplus.settings.privacy.NotesRecentlyDeletedVerifyController" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/files_manager" android:key="verify_for_files_manager" settings:controller="com.oplus.settings.privacy.FileManagerRecentlyDeletedVerifyController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.feature.password.FullCardSettingPreference android:title="@string/turn_off_password" android:key="privacy_password" settings:showTopMargin="true" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="privacy_password_bottom_recommended" />
+</PreferenceScreen>

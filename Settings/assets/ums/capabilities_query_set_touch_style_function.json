@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001945",
+      "key": "com.android.settings.query_set_touch_style_settings",
+      "packageName": "com.android.settings",
+      "name": "查看触感风格",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "触感设置",
+        "触感风格"
+      ],
+      "description": "触感风格属于查看类设置项，主要功能是 用于查看触感风格设置项的选择切换状态。查看触感风格是触感风格设置项的一个具体操作指令，主要用于提供跳转至触感风格设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_set_touch_style_function"
+          }
+        }
+      }
+    }
+  ]
+}

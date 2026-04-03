@@ -1,0 +1,385 @@
+.class public final Lcom/android/settingslib/widget/SettingsThemeHelper;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u00000\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0002\n\u0002\u0010\u000e\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0006\n\u0002\u0010\u0002\n\u0002\u0008\u0002\u0008\u00c6\u0002\u0018\u00002\u00020\u0001:\u0001\u0013B\u0007\u0008\u0002\u00a2\u0006\u0002\u0010\u0002J \u0010\u0008\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u000c\u001a\u00020\u00042\u0006\u0010\r\u001a\u00020\tH\u0002J \u0010\u000e\u001a\u00020\u00042\u0006\u0010\n\u001a\u00020\u000b2\u0006\u0010\u000c\u001a\u00020\u00042\u0006\u0010\r\u001a\u00020\u0004H\u0002J\u0010\u0010\u000f\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bH\u0007J\u0010\u0010\u0010\u001a\u00020\t2\u0006\u0010\n\u001a\u00020\u000bH\u0007J\u0010\u0010\u0011\u001a\u00020\u00122\u0006\u0010\n\u001a\u00020\u000bH\u0002R\u000e\u0010\u0003\u001a\u00020\u0004X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0005\u001a\u00020\u0004X\u0082T\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0006\u001a\u00020\u0007X\u0082\u000e\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0014"
+    }
+    d2 = {
+        "Lcom/android/settingslib/widget/SettingsThemeHelper;",
+        "",
+        "()V",
+        "IS_EXPRESSIVE_DESIGN_ENABLED",
+        "",
+        "RO_BUILD_CHARACTERISTICS",
+        "expressiveThemeState",
+        "Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;",
+        "getPropBoolean",
+        "",
+        "context",
+        "Landroid/content/Context;",
+        "property",
+        "def",
+        "getPropString",
+        "isExpressiveTheme",
+        "isTablet",
+        "tryInit",
+        "",
+        "ExpressiveThemeState",
+        "SettingsLibSettingsTheme_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/android/settingslib/widget/SettingsThemeHelper;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private static final IS_EXPRESSIVE_DESIGN_ENABLED:Ljava/lang/String; = "is_expressive_design_enabled"
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private static final RO_BUILD_CHARACTERISTICS:Ljava/lang/String; = "ro.build.characteristics"
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private static expressiveThemeState:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/android/settingslib/widget/SettingsThemeHelper;
+
+    invoke-direct {v0}, Lcom/android/settingslib/widget/SettingsThemeHelper;-><init>()V
+
+    sput-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper;->INSTANCE:Lcom/android/settingslib/widget/SettingsThemeHelper;
+
+    sget-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;->UNKNOWN:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    sput-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper;->expressiveThemeState:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private final getPropBoolean(Landroid/content/Context;Ljava/lang/String;Z)Z
+    .locals 2
+
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object p0
+
+    const-string p1, "android.os.SystemProperties"
+
+    invoke-virtual {p0, p1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p0
+
+    const-class p1, Ljava/lang/String;
+
+    sget-object v0, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    filled-new-array {p1, v0}, [Ljava/lang/Class;
+
+    move-result-object p1
+
+    const-string v0, "getBoolean"
+
+    const/4 v1, 0x2
+
+    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, [Ljava/lang/Class;
+
+    invoke-virtual {p0, v0, p1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object p1
+
+    invoke-static {p3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v0
+
+    filled-new-array {p2, v0}, [Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-static {p2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p0, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string p1, "null cannot be cast to non-null type kotlin.Boolean"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p0, Ljava/lang/Boolean;
+
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p3
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
+    :catch_1
+    :goto_0
+    return p3
+
+    :goto_1
+    throw p0
+.end method
+
+.method private final getPropString(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
+
+    const-class p0, Ljava/lang/String;
+
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object p1
+
+    const-string v0, "android.os.SystemProperties"
+
+    invoke-virtual {p1, v0}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object p1
+
+    filled-new-array {p0, p0}, [Ljava/lang/Class;
+
+    move-result-object p0
+
+    const-string v0, "get"
+
+    const/4 v1, 0x2
+
+    invoke-static {p0, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [Ljava/lang/Class;
+
+    invoke-virtual {p1, v0, p0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object p0
+
+    filled-new-array {p2, p3}, [Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string p1, "null cannot be cast to non-null type kotlin.String"
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p0, Ljava/lang/String;
+    :try_end_0
+    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
+
+    move-object p3, p0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    goto :goto_1
+
+    :catch_1
+    :goto_0
+    return-object p3
+
+    :goto_1
+    throw p0
+.end method
+
+.method public static final isExpressiveTheme(Landroid/content/Context;)Z
+    .locals 1
+    .param p0    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    const-string v0, "context"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper;->INSTANCE:Lcom/android/settingslib/widget/SettingsThemeHelper;
+
+    invoke-direct {v0, p0}, Lcom/android/settingslib/widget/SettingsThemeHelper;->tryInit(Landroid/content/Context;)V
+
+    sget-object p0, Lcom/android/settingslib/widget/SettingsThemeHelper;->expressiveThemeState:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    sget-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;->UNKNOWN:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    if-eq p0, v0, :cond_1
+
+    sget-object p0, Lcom/android/settingslib/widget/SettingsThemeHelper;->expressiveThemeState:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    sget-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;->ENABLED:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    if-ne p0, v0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return p0
+
+    :cond_1
+    new-instance p0, Ljava/lang/Exception;
+
+    const-string v0, "need to call com.android.settingslib.widget.SettingsThemeHelper.init(Context) first."
+
+    invoke-direct {p0, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static final isTablet(Landroid/content/Context;)Z
+    .locals 9
+    .param p0    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    const-string v0, "context"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    sget-object v0, Lcom/android/settingslib/widget/SettingsThemeHelper;->INSTANCE:Lcom/android/settingslib/widget/SettingsThemeHelper;
+
+    const-string v1, "ro.build.characteristics"
+
+    const-string v2, ""
+
+    invoke-direct {v0, p0, v1, v2}, Lcom/android/settingslib/widget/SettingsThemeHelper;->getPropString(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 p0, 0x1
+
+    new-array v4, p0, [C
+
+    const/16 p0, 0x2c
+
+    const/4 v0, 0x0
+
+    aput-char p0, v4, v0
+
+    const/4 v7, 0x6
+
+    const/4 v8, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    invoke-static/range {v3 .. v8}, Lkotlin/text/StringsKt;->split$default(Ljava/lang/CharSequence;[CZIILjava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    const-string v0, "tablet"
+
+    invoke-interface {p0, v0}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private final tryInit(Landroid/content/Context;)V
+    .locals 2
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x23
+
+    if-le v0, v1, :cond_1
+
+    const-string v0, "is_expressive_design_enabled"
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, p1, v0, v1}, Lcom/android/settingslib/widget/SettingsThemeHelper;->getPropBoolean(Landroid/content/Context;Ljava/lang/String;Z)Z
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    invoke-static {}, Lcom/android/settingslib/widget/theme/flags/Flags;->isExpressiveDesignEnabled()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_1
+
+    :cond_0
+    sget-object p0, Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;->ENABLED:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    goto :goto_0
+
+    :cond_1
+    sget-object p0, Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;->DISABLED:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    :goto_0
+    sput-object p0, Lcom/android/settingslib/widget/SettingsThemeHelper;->expressiveThemeState:Lcom/android/settingslib/widget/SettingsThemeHelper$ExpressiveThemeState;
+
+    return-void
+.end method

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">सुरक्षा चिप</item>
+        <item quantity="other">सुरक्षा चिपहरू</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">गोपनीयता सुरक्षाले %1$d पटक तपाईंको जानकारीको सुरक्षा गरेको थियो</item>
+        <item quantity="other">गोपनीयता सुरक्षाले %1$d पटक तपाईंको जानकारीको सुरक्षा गरेको थियो</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d पटक</item>
+        <item quantity="other">%1$d पटक</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d चयन गरियो</item>
+        <item quantity="other">%d चयन गरियो</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">यस प्रणालीले %1$d सेकेण्डमा त्रुटि सम्बन्धी रिपोर्ट भएको पृष्ठलाई कैद गर्नेछ।</item>
+        <item quantity="other">यस प्रणालीले %1$d सेकेण्डमा त्रुटि सम्बन्धी रिपोर्ट भएको पृष्ठलाई कैद गर्नेछ।</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">प्रयोगकर्ता नाम र पासवर्डको %d जोडी पासवर्डहरूमा सुरक्षित गरिएको छ।</item>
+        <item quantity="other">प्रयोगकर्ता नाम र पासवर्डको %d वटा जोडीहरू पासवर्डहरूमा सुरक्षित गरिएका छन्।</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">पेज %2$d मध्ये %1$d</item>
+        <item quantity="other">पेज %2$d मध्ये %1$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+        <item quantity="other">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">१ पटक</item>
+        <item quantity="other">%s पटक</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">१ घण्टा</item>
+        <item quantity="other">%s घन्टा</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">१ मिनेट</item>
+        <item quantity="other">%s मिनेट</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">१ सेकेन्ड</item>
+        <item quantity="other">%s सेकेन्ड</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d अनुमति दिइयो</item>
+        <item quantity="other">%1$d अनुमतिहरू दिइयो</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s पटक</item>
+        <item quantity="other">%s पटक</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s एप</item>
+        <item quantity="other">%s वटा एपहरू</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">१ मिनेट</item>
+        <item quantity="other">%s मिनेट</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s सेकेन्ड</item>
+        <item quantity="other">%s सेकेन्ड</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">%1$d पटक गलत प्रयास गरेपछि पासवर्ड रिसेट गर्न पुरानो पासवर्ड प्रयोग गर्न सकिँदैन।</item>
+        <item quantity="other">%d पटक गलत प्रयास गरेपछि पासवर्ड रिसेट गर्न पुरानो पासवर्ड प्रयोग गर्न सकिँदैन।</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">१ सक्रिय विश्वसनीय एजेन्ट</item>
+        <item quantity="other">%d वटा सक्रिय विश्वसनीय एजेन्ट</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 एपले विगत %2$s मा मेमोरीको प्रयोग गरेको छ</item>
+        <item quantity="other">%1$d एपहरूले विगत %2$s मा मेमोरीको प्रयोग गरेका छन्</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">तपाईंले ५ पटकसम्म पनि आफ्नो सही नयाँ पासवर्ड प्रविष्ट गर्न सक्नुभएन भने तपाईं %1$d घण्टा %2$d मिनेटभित्र आफ्नो पुरानो पासवर्ड प्रयोग गरेर आफ्नो नयाँ पासवर्ड रिसेट गर्न सक्नुहुन्छ।</item>
+        <item quantity="other">तपाईंले ५ पटकसम्म पनि आफ्नो सही नयाँ पासवर्ड प्रविष्ट गर्न सक्नुभएन भने तपाईं %1$d घण्टा %2$d मिनेटभित्र आफ्नो पुरानो पासवर्ड प्रयोग गरेर आफ्नो नयाँ पासवर्ड रिसेट गर्न सक्नुहुन्छ।</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">पासवर्ड गलत छ। तपाईं अब %1$d पटक मात्र प्रयास गर्न सक्नुहुन्छ।</item>
+        <item quantity="other">पासवर्ड गलत छ। तपाईं अब %d पटक मात्र प्रयास गर्न सक्नुहुन्छ।</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d वस्तुलाई अनुकूलन गर्न सकिन्छ</item>
+        <item quantity="other">%1$d वस्तुहरूलाई अनुकूलन गर्न सकिन्छ</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d एपलाई अनावश्यक अनुमतिहरू दिइएको छ।</item>
+        <item quantity="other">%1$d वटा एपलाई अनावश्यक अनुमतिहरू दिइएको छ।</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">गलत जवाफ। %1$d प्रयास बाँकी।</item>
+        <item quantity="other">गलत जवाफ। %1$d प्रयास बाँकी।</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">%d मिनेटपछि फेरि प्रयास गर्नुहोस्।</item>
+        <item quantity="other">%d मिनेटपछि फेरि प्रयास गर्नुहोस्।</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+        <item quantity="other">%d सेकेन्डपछि फेरि प्रयास गर्नुहोस्</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d नयाँ सूचना</item>
+        <item quantity="other">%d नयाँ सूचनाहरू</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">%d सेकेन्डमा फेरि प्रयास गर्नुहोस्</item>
+        <item quantity="other">%d सेकेन्डमा फेरि प्रयास गर्नुहोस्</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d एप बन्द गरियो, %2$.2f एमबी खाली भयो</item>
+        <item quantity="other">%1$d एपहरू बन्द गरियो, %2$.2f एमबी खाली भयो</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d एप लक गरिएको छ</item>
+        <item quantity="other">%1$d एपहरू लक गरिएका छन्</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">%1$d पटक ब्लक गरिएको</item>
+        <item quantity="other">%1$d पटक ब्लक गरिएको</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d कल</item>
+        <item quantity="other">%1$d कलहरू</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d SMS सन्देश</item>
+        <item quantity="other">%1$d SMS सन्देशहरू</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">%1$d नम्बर पहिचान गरियो</item>
+        <item quantity="other">%1$d नम्बरहरू पहिचान भए</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">%1$d भुक्तान सुरक्षित</item>
+        <item quantity="other">%1$d भुक्तानहरू सुरक्षित</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">%1$d पटक ब्लक गरिएको</item>
+        <item quantity="other">%1$d पटक ब्लक गरिएको</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">%1$d व्यक्तिगत जानकारी सुरक्षित गरियो</item>
+        <item quantity="other">%1$d व्यक्तिगत जानकरी सुरक्षित गरिए</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">%1$d वटा कृत्रिम बेस स्टेशन ब्लक गरियो</item>
+        <item quantity="other">%1$d वटा कृत्रिम बेस स्टेशनहरू ब्लक गरिए</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d वस्तुलाई अनुकूलन गर्न सकिन्छ</item>
+        <item quantity="other">%1$d वस्तुहरूलाई अनुकूलन गर्न सकिन्छ</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">तपाईं विकासकर्ता बन्नबाट अब %1$d कदम मात्रै टाढा हुनुहुन्छ।</item>
+        <item quantity="other">तपाईं विकासकर्ता बन्नबाट अब %1$d कदम मात्रै टाढा हुनुहुन्छ।</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">%1$d एपलाई अनुमति दिइएको छ</item>
+        <item quantity="other">%1$d एपहरूलाई अनुमति दिइएको छ</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d एप अन</item>
+        <item quantity="other">%1$d एपहरू अन</item>
+    </plurals>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:antialias="true" android:shape="rectangle">
+            <corners android:radius="2.0dp" />
+            <size android:height="@dimen/gesture_navigation_bar_height" android:width="@dimen/gesture_navigation_bar_height" />
+            <solid android:color="#eb6e00" />
+        </shape>
+    </item>
+    <item android:height="@dimen/gesture_navigation_bar_height" android:width="@dimen/gesture_navigation_bar_height" android:drawable="@drawable/phone_anti_theft_icon" android:top="0.0dp" android:start="0.0dp" />
+</layer-list>

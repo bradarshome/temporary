@@ -1,0 +1,29 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1002223",
+      "key": "com.android.settings.disable_auto_brightness_adjustment",
+      "packageName": "com.android.settings",
+      "name": "关闭自动亮度调节",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "关闭屏幕自动亮度调节"
+      ],
+      "description": "关闭自动亮度调节",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_auto_light_adjust"
+          }
+        },
+        "protocolVariants": []
+      }
+    }
+  ]
+}

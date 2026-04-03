@@ -1,0 +1,216 @@
+.class public Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;
+.super Lcom/coui/appcompat/panel/COUIPanelFragment;
+.source "SourceFile"
+
+
+# instance fields
+.field private mStepLessVibrationPanelFragment:Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Lcom/coui/appcompat/panel/COUIPanelFragment;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->mStepLessVibrationPanelFragment:Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+    return-void
+.end method
+
+.method public static synthetic b(Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;Landroid/view/MenuItem;)Z
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->lambda$initToolbar$0(Landroid/view/MenuItem;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method private initPreference()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->mStepLessVibrationPanelFragment:Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+    invoke-direct {v0}, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;-><init>()V
+
+    iput-object v0, p0, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->mStepLessVibrationPanelFragment:Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getChildFragmentManager()Landroidx/fragment/app/FragmentManager;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/fragment/app/FragmentManager;->beginTransaction()Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/panel/COUIPanelFragment;->getContentResId()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->mStepLessVibrationPanelFragment:Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationPanelFragment;
+
+    invoke-virtual {v0, v1, v2}, Landroidx/fragment/app/FragmentTransaction;->replace(ILandroidx/fragment/app/Fragment;)Landroidx/fragment/app/FragmentTransaction;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroidx/fragment/app/FragmentTransaction;->commit()I
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/panel/COUIPanelFragment;->getDraggableLinearLayout()Lcom/coui/appcompat/panel/COUIPanelContentLayout;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/panel/COUIPanelContentLayout;->getDragView()Landroid/widget/ImageView;
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method
+
+.method private initToolbar()V
+    .locals 2
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/panel/COUIPanelFragment;->getToolbar()Lcom/coui/appcompat/toolbar/COUIToolbar;
+
+    move-result-object v0
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
+
+    sget v1, Lcom/android/settings/R$string;->string_vibration_intensity:I
+
+    invoke-virtual {v0, v1}, Lcom/coui/appcompat/toolbar/COUIToolbar;->setTitle(I)V
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Lcom/coui/appcompat/toolbar/COUIToolbar;->setIsTitleCenterStyle(Z)V
+
+    sget v1, Lcom/android/settings/R$menu;->menu_panel_cancel:I
+
+    invoke-virtual {v0, v1}, Lcom/coui/appcompat/toolbar/COUIToolbar;->inflateMenu(I)V
+
+    invoke-virtual {v0}, Lcom/coui/appcompat/toolbar/COUIToolbar;->getMenu()Landroid/view/Menu;
+
+    move-result-object v0
+
+    sget v1, Lcom/android/settings/R$id;->cancel:I
+
+    invoke-interface {v0, v1}, Landroid/view/Menu;->findItem(I)Landroid/view/MenuItem;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/oplus/settings/feature/sound/stepless/b;
+
+    invoke-direct {v1, p0}, Lcom/oplus/settings/feature/sound/stepless/b;-><init>(Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;)V
+
+    invoke-interface {v0, v1}, Landroid/view/MenuItem;->setOnMenuItemClickListener(Landroid/view/MenuItem$OnMenuItemClickListener;)Landroid/view/MenuItem;
+
+    return-void
+.end method
+
+.method private synthetic lambda$initToolbar$0(Landroid/view/MenuItem;)Z
+    .locals 0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object p1
+
+    instance-of p1, p1, Lcom/coui/appcompat/panel/COUIBottomSheetDialogFragment;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/coui/appcompat/panel/COUIBottomSheetDialogFragment;
+
+    invoke-virtual {p0}, Lcom/coui/appcompat/panel/COUIBottomSheetDialogFragment;->dismiss()V
+
+    :cond_0
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public initView(Landroid/view/View;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->initToolbar()V
+
+    invoke-direct {p0}, Lcom/oplus/settings/feature/sound/stepless/StepLessVibrationFragment;->initPreference()V
+
+    return-void
+.end method
+
+.method public onCreate(Landroid/os/Bundle;)V
+    .locals 1
+    .param p1    # Landroid/os/Bundle;
+        .annotation build Landroidx/annotation/Nullable;
+        .end annotation
+    .end param
+
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Landroidx/fragment/app/Fragment;->setRetainInstance(Z)V
+
+    invoke-super {p0, p1}, Landroidx/fragment/app/Fragment;->onCreate(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public onShow(Ljava/lang/Boolean;)V
+    .locals 1
+
+    invoke-super {p0, p1}, Lcom/coui/appcompat/panel/COUIPanelFragment;->onShow(Ljava/lang/Boolean;)V
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object p1
+
+    instance-of p1, p1, Lcom/coui/appcompat/panel/COUIBottomSheetDialogFragment;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getParentFragment()Landroidx/fragment/app/Fragment;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/coui/appcompat/panel/COUIBottomSheetDialogFragment;
+
+    invoke-virtual {p1}, Landroidx/fragment/app/DialogFragment;->getDialog()Landroid/app/Dialog;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/coui/appcompat/panel/COUIBottomSheetDialog;
+
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
+
+    move-result-object p0
+
+    sget v0, Lcom/support/appcompat/R$attr;->couiColorSurfaceWithCard:I
+
+    invoke-static {p0, v0}, Lcom/coui/appcompat/contextutil/COUIContextUtil;->getAttrColor(Landroid/content/Context;I)I
+
+    move-result p0
+
+    invoke-virtual {p1, p0}, Lcom/coui/appcompat/panel/COUIBottomSheetDialog;->setPanelBackgroundTintColor(I)V
+
+    :cond_0
+    return-void
+.end method

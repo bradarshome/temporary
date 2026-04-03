@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/entity_header" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_horizontal" android:id="@id/app_snippet" android:paddingTop="@dimen/dimen_24" android:paddingBottom="@dimen/dimen_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/toolbar_margin" android:paddingEnd="@dimen/toolbar_margin">
+        <ImageView android:id="@id/entity_header_icon" android:layout_width="@dimen/settings_entity_header_icon_size" android:layout_height="@dimen/settings_entity_header_icon_size" android:antialias="true" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/entity_header_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_below="@id/entity_header_icon" android:layout_centerHorizontal="true" android:paddingStart="@dimen/dimen_24" android:paddingEnd="@dimen/dimen_24">
+            <TextView android:textAppearance="?couiTextAppearanceHeadline4" android:textColor="@color/coui_preference_title_color" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/entity_header_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="false" android:textDirection="locale" />
+            <TextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="@color/coui_preference_title_color" android:ellipsize="marquee" android:gravity="center_horizontal" android:id="@id/entity_header_summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_4" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

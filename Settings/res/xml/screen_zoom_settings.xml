@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/screen_zoom_title" settings:keywords="@string/screen_zoom_out_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="screen_zoom_category">
+        <com.oplus.settings.feature.display.zoom.ScreenZoomPreviewPreference android:persistent="false" android:selectable="false" android:key="screen_zoom_preview" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_title_larger" android:key="screen_zoom_larger" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_title_default" android:key="screen_zoom_default" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_title_smaller" android:key="screen_zoom_smaller" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/dimen_16" />
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:selectable="false" android:key="screen_zoom_footer" android:summary="@string/screen_zoom_description" settings:withExtraMarginBottom="false" />
+</PreferenceScreen>

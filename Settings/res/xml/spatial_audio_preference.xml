@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/spatial_audio" android:key="spatial_audio_root_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="spatial_audio_top_tip_category" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.spatial.view.SpatialAudioTopTipView android:persistent="false" android:selectable="false" android:key="spatial_audio_top_tip_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="spatial_audio_current_device_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/spatial_audio_playing_device" android:selectable="false" android:key="spatial_audio_current_device_preference" settings:couiClickStyle="unclick" settings:coui_jump_mark="@null" settings:showStatusText="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:persistent="false" android:selectable="false" android:key="spatial_audio_mode_category">
+        <com.oplus.settings.feature.spatial.view.SpatialAudioModePreference android:persistent="false" android:selectable="false" android:key="spatial_audio_mode_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:key="spatial_audio_function_description_preference" android:summary="@string/spatial_audio_function_description" />
+</PreferenceScreen>

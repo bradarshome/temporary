@@ -1,0 +1,431 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000849",
+      "key": "com.android.settings.open_ring_switch",
+      "name": "打开响铃",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "打开响铃"
+      ],
+      "description": "打开响铃属于开关类设置项，主要功能是调整手机的声音模式为响铃。打开响铃是打开响铃设置项的一个具体操作指令，主要用于【开启手机的响铃模式】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_ring_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000947",
+      "key": "com.android.settings.close_ring_switch",
+      "name": "关闭响铃",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "关闭响铃"
+      ],
+      "description": "关闭响铃属于开关类设置项，主要功能是调整手机的声音模式为响铃。关闭响铃是关闭响铃设置项的一个具体操作指令，主要用于【关闭手机的响铃模式】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_ring_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000953",
+      "key": "com.android.settings.open_notification_ringtone_page",
+      "name": "跳转至通知铃声设置页",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "通知铃声"
+      ],
+      "description": "通知铃声属于页面类设置项，主要功能是【设置通知铃声样式，自定义铃声】。跳转至通知铃声设置页是通知铃声设置项的一个具体操作指令，主要用于【跳转至通知铃声的设置入口页面】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_notification_ringtone_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000955",
+      "key": "com.android.settings.set_call_alarm_vibration_adjustment",
+      "name": "调整来电与闹钟振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "来电与闹钟振动调节"
+      ],
+      "description": "来电与闹钟振动调节属于连续数值调节类设置项，主要功能是【调节手机内来电与闹钟的振动强度】。调整来电与闹钟振动强度是来电与闹钟振动调节设置项的一个具体操作指令，主要用于【调整来电和闹钟的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "call_alarm_vibration_adjustment"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "来电与闹钟振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000956",
+      "key": "com.android.settings.set_Information_notification_vibration_adjustment",
+      "name": "调整信息与通知振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "信息与通知振动调节"
+      ],
+      "description": "信息与通知振动调节属于连续数值调节类设置项，主要功能是【调节手机内信息与通知的振动强度】。调整信息与通知振动强度是信息与通知振动调节设置项的一个具体操作指令，主要用于【调整信息与振动的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "Information_notification_adjustment"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "信息与通知振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000984",
+      "key": "com.android.settings.open_accessibility_hearing_page",
+      "name": "设置无障碍听觉功能",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉"
+      ],
+      "description": "听觉属于页面类设置项，主要功能是展示听觉功能辅助听障用户用机。设置无障碍听觉功能是听觉设置项的一个具体操作指令，主要用于将听觉辅助功能集合展示。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_hearing_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000985",
+      "key": "com.android.settings.open_audio_tools_page",
+      "name": "使用音频工具",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "音频工具"
+      ],
+      "description": "音频工具属于页面类设置项，主要功能是展示音频工具辅助视障用户用机。使用音频工具是音频工具设置项的一个具体操作指令，主要用于将音频工具的功能集合展示。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_audio_tools_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000988",
+      "key": "com.android.settings.open_accessibility_interactive_page",
+      "name": "打开无障碍互动设置页",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "无障碍互动"
+      ],
+      "description": "无障碍互动属于页面类设置项，主要功能是【展示互动功能辅助用户用机】。打开无障碍互动设置页是无障碍互动设置项的一个具体操作指令，主要用于【操作反馈调整、输入设备调整，并支持用户进行设置项设定】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_interactive_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000989",
+      "key": "com.android.settings.open_user_account_page",
+      "name": "跳转至用户设置",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "用户与账号",
+        "用户"
+      ],
+      "description": "用户属于页面类设置项，主要功能是【设置多用户使用手机】。跳转至用户设置是用户设置项的一个具体操作指令，主要用于【跳转至用户与账号设置页面】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_user_account_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000990",
+      "key": "com.android.settings.open_mono_audio",
+      "name": "开启单声道音频",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "开启单声道音频"
+      ],
+      "description": "开启单声道音频属于开关类设置项，主要功能是播放音频时合并声道。开启单声道音频是开启单声道音频设置项的一个具体操作指令，主要用于开启单声道音频功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_mono_audio"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000991",
+      "key": "com.android.settings.close_mono_audio",
+      "name": "关闭单声道音频",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍",
+        "听觉",
+        "关闭单声道音频"
+      ],
+      "description": "关闭单声道音频属于开关类设置项，主要功能是播放音频时合并声道。关闭单声道音频是关闭单声道音频设置项的一个具体操作指令，主要用于关闭单声道音频功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_mono_audio"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001610",
+      "key": "com.android.settings.decrease_call_alarm_vibration",
+      "name": "调小来电与闹钟振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "来电与闹钟振动调节"
+      ],
+      "description": "来电与闹钟振动调节属于连续数值调节类设置项，主要功能是【调节手机内来电与闹钟的振动强度】。调小来电与闹钟振动强度是来电与闹钟振动调节设置项的一个具体操作指令，主要用于【调整来电和闹钟的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "decrease_call_alarm_vibration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "change_vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "来电与闹钟振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "降低的振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001611",
+      "key": "com.android.settings.increase_call_alarm_vibration",
+      "name": "调大来电与闹钟振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "来电与闹钟振动调节"
+      ],
+      "description": "来电与闹钟振动调节属于连续数值调节类设置项，主要功能是【调节手机内来电与闹钟的振动强度】。调大来电与闹钟振动强度是来电与闹钟振动调节设置项的一个具体操作指令，主要用于【调整来电和闹钟的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "increase_call_alarm_vibration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "change_vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "来电与闹钟振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "增加的振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001612",
+      "key": "com.android.settings.increase_Information_notification_vibration",
+      "name": "调大信息与通知振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "信息与通知振动调节"
+      ],
+      "description": "信息与通知振动调节属于连续数值调节类设置项，主要功能是【调节手机内信息与通知的振动强度】。调大信息与通知振动强度是信息与通知振动调节设置项的一个具体操作指令，主要用于【调大信息与振动的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "increase_information_notification_vibration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "change_vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "信息与通知振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "增加的振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001613",
+      "key": "com.android.settings.decrease_information_notification_vibration",
+      "name": "调小信息与通知振动强度",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "设置",
+        "声音与振动",
+        "信息与通知振动调节"
+      ],
+      "description": "信息与通知振动调节属于连续数值调节类设置项，主要功能是【调节手机内信息与通知的振动强度】。调小信息与通知振动强度是信息与通知振动调节设置项的一个具体操作指令，主要用于【调小信息与振动的振动强度】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "decrease_information_notification_vibration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "change_vibration_value",
+            "type": "int32",
+            "required": false,
+            "description": "信息与通知振动调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "降低的振动强度",
+            "askAnswer": ""
+          }
+        ]
+      }
+    }
+  ]
+}

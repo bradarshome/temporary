@@ -1,0 +1,74 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000352",
+      "key": "com.android.settings.set_default_usb_configuration",
+      "name": "默认USB配置",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "开发者选项",
+        "默认USB配置",
+        "默认USB配置"
+      ],
+      "description": "\u003c默认USB配置\u003e属于\u003c选择\u003e类设置项，\u003c默认USB配置\u003e是\u003c默认USB配置\u003e设置项的一个具体操作指令，主要用于可以选择系统的默认usb配置，每次拔插手机时，都会以默认配置进行链接",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "default_usb_configuration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "usb_default_type",
+            "type": "string",
+            "required": false,
+            "description": "默认USB配置类型，取值限定值为[充电,文件传输,MIDI,PTP,RNDIS]，可缺失",
+            "name": "默认usb配置类型"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000353",
+      "key": "com.android.settings.set_select_usb_configuration",
+      "name": "选择USB配置",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "开发者选项",
+        "选择USB配置",
+        "选择USB配置"
+      ],
+      "description": "\u003c选择USB配置\u003e属于\u003c选择\u003e类设置项，\u003c选择USB配置\u003e是\u003c选择USB配置\u003e设置项的一个具体操作指令，主要用于可以切换当前usb配置的选择项",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "select_usb_configuration"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "usb_type",
+            "type": "string",
+            "required": false,
+            "description": "选择USB配置类型，取值限定值为[充电,MTP,PTP,RNDIS,MIDI]，可缺失",
+            "name": "usb配置类型"
+          }
+        ]
+      }
+    }
+  ]
+}

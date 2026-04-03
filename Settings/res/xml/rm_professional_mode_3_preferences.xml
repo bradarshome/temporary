@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/color_mode3_more" android:key="color_space_professional_mode" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.ScreenColorModeViewpagerPreference android:selectable="false" android:key="screen_color_mode_viewpager_preference" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/color_mode3_more_gamut_tip" android:key="color_space_professional_rgb">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/p_three_color_space_title" android:key="professional_mode_p3_management3_subject" android:summary="@string/color_mode3_p_three_summary" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/srgb_color_space_title" android:key="professional_mode_sRgb_3colorful" android:summary="@string/color_mode3_s_rgb_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/color_mode3_more_color_tip" android:key="color_space_professional_hsv">
+        <com.coui.appcompat.preference.COUIMarkWithDividerPreference android:persistent="false" android:title="@string/color_space_rgb_title" android:key="color_space_more" android:fragment="com.oplus.settings.feature.display.protecteyes.ColorSpaceProfessionalModeFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

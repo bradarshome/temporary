@@ -1,0 +1,54 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000213",
+      "key": "com.android.settings.open_darkmode_wallpaper_darken",
+      "name": "打开调暗壁纸",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "暗色模式设置",
+        "调暗壁纸"
+      ],
+      "description": "\u003c调暗壁纸\u003e属于\u003c开关\u003e类设置项，\u003c打开调暗壁纸\u003e是\u003c调暗壁纸\u003e设置项的一个具体操作指令，主要用于打开后，壁纸将会变得更暗",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_darkmode_wallpaper_darken"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000214",
+      "key": "com.android.settings.close_darkmode_wallpaper_darken",
+      "name": "关闭调暗壁纸",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "暗色模式设置",
+        "调暗壁纸"
+      ],
+      "description": "\u003c调暗壁纸\u003e属于\u003c开关\u003e类设置项，\u003c关闭调暗壁纸\u003e是\u003c调暗壁纸\u003e设置项的一个具体操作指令，主要用于关闭后，壁纸将会变得更亮",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_darkmode_wallpaper_darken"
+          }
+        }
+      }
+    }
+  ]
+}

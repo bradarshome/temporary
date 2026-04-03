@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <View android:background="@color/coui_preference_category_divider_color" android:visibility="visible" android:layout_width="0.6700001dp" android:layout_height="22.0dp" android:forceDarkAllowed="false" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/settings_button" android:background="?android:selectableItemBackground" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/menu_settings_icon_normal" android:scaleType="center" android:contentDescription="@string/settings_button" android:paddingStart="?android:listPreferredItemPaddingEnd" />
+    </LinearLayout>
+</merge>

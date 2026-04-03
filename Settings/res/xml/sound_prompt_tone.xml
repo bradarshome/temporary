@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/prompt_tone" android:key="sound_prompt_tone_screen" settings:keywords="@string/keywords_prompt_tone"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="sound_feedback_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_dial_sound_title" android:key="dtmf_tone" android:defaultValue="true" settings:keywords="@string/keywords_oplus_dial_sound_title" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lock_sounds_enable_title" android:key="screen_locking_sounds" settings:keywords="@string/keywords_lock_sounds_enable_title" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/screen_capture_sound" android:key="screen_capture_sound" android:defaultValue="true" settings:keywords="@string/keywords_screen_capture_sound" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/global_delete_sound" android:key="global_delete_sound" android:defaultValue="true" settings:keywords="@string/keywords_global_delete_sound" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/front_finger_sound" android:key="front_finger_sound" android:defaultValue="true" settings:keywords="@string/keywords_front_finger_sound" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/touch_sounds_title" android:key="touch_sounds" settings:keywords="@string/touch_sounds_title" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/charge_sound" android:key="charge_sounds" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

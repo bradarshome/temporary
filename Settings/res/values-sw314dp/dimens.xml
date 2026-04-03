@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="holo_audio_play_view_size">288.0dp</dimen>
+</resources>

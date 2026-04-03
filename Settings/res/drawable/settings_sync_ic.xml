@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<bitmap android:src="@drawable/settings_synchronization_ic" android:tint="@color/coui_color_primary_neutral"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

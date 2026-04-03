@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/change_wifi_state_title" android:key="change_wifi_state"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.android.settings.widget.FilterTouchesSwitchPreference android:title="@string/change_wifi_state_app_detail_switch" android:key="app_ops_settings_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <Preference android:layout="@layout/special_access_description_preference_oplus" android:selectable="false" android:key="app_ops_settings_preference" android:summary="@string/change_wifi_state_app_detail_summary" />
+</PreferenceScreen>

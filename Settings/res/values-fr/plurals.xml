@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">Il y a %d jour</item>
+        <item quantity="many">%d days ago</item>
+        <item quantity="other">Il y a %d jours</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">Il y a %d minute</item>
+        <item quantity="many">%d min ago</item>
+        <item quantity="other">Il y a %d minutes</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">Il y a %d an</item>
+        <item quantity="many">%d yr ago</item>
+        <item quantity="other">Il y a %d ans</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Puce de sécurité</item>
+        <item quantity="many">Puces de sécurité</item>
+        <item quantity="other">Puces de sécurité</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Protection de la vie privée à protégé vos informations %1$d fois.</item>
+        <item quantity="many">Protection de la vie privée à protégé vos informations %1$d fois.</item>
+        <item quantity="other">Protection de la vie privée à protégé vos informations %1$d fois.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d fois</item>
+        <item quantity="many">%1$d fois</item>
+        <item quantity="other">%1$d fois</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d sélectionné(e)</item>
+        <item quantity="many">%d sélectionnés</item>
+        <item quantity="other">%d sélectionné(e)s</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">"Le système va capturer l'écran contenant le relevé d'erreur dans %1$d seconde."</item>
+        <item quantity="many">"Le système va faire une capture de l'écran contenant le rapport d'erreur dans %1$d secondes."</item>
+        <item quantity="other">"Le système va capturer l'écran contenant le relevé d'erreur dans %1$d secondes."</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">"%d paire nom d'utilisateur et mot de passe est sauvegardée dans Mots de passe."</item>
+        <item quantity="many">"%d paires de nom d'utilisateur et mot de passe sont enregistrés dans « Mots de passe »."</item>
+        <item quantity="other">"%d paires nom d'utilisateur et mot de passe sont sauvegardées dans Mots de passe."</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Page %1$d sur %2$d</item>
+        <item quantity="many">Page %1$d sur %2$d</item>
+        <item quantity="other">Page %1$d sur %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Réessayer dans %d seconde</item>
+        <item quantity="many">À nouveau disponible après %d secondes</item>
+        <item quantity="other">Réessayer dans %d secondes</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 fois</item>
+        <item quantity="many">%s fois</item>
+        <item quantity="other">%s fois</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 h</item>
+        <item quantity="many">%s h</item>
+        <item quantity="other">%s h</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 min</item>
+        <item quantity="many">%s min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 s</item>
+        <item quantity="many">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d autorisation accordée</item>
+        <item quantity="many">%1$d autorisations accordées</item>
+        <item quantity="other">%1$d autorisations accordées</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s fois</item>
+        <item quantity="many">%s fois</item>
+        <item quantity="other">%s fois</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s appli</item>
+        <item quantity="many">%s applis</item>
+        <item quantity="other">%s applis</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 min</item>
+        <item quantity="many">%s min</item>
+        <item quantity="other">%s min</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s s</item>
+        <item quantity="many">%s s</item>
+        <item quantity="other">%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">"L'ancien mot de passe ne peut pas être utilisé pour la réinitialisation après %1$d tentative incorrecte."</item>
+        <item quantity="many">"L'ancien mot de passe ne peut pas être utilisé pour la réinitialisation après %d tentatives incorrectes."</item>
+        <item quantity="other">"L'ancien mot de passe ne peut pas être utilisé pour la réinitialisation après %d tentatives incorrectes."</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s, %2$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">%d agent de confiance actif</item>
+        <item quantity="many">%d agents fiables actifs</item>
+        <item quantity="other">%d agents de confiance actifs</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 appli a utilisé de la mémoire dans les derniers %2$s</item>
+        <item quantity="many">%1$d applis ont utilisé la mémoire dans les derniers %2$s</item>
+        <item quantity="other">%1$d applis ont utilisé de la mémoire dans les derniers %2$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Si vous saisissez votre nouveau mot de passe incorrectement 5 fois, vous pourrez toujours utiliser votre ancien mot de passe pour le réinitialiser pendant %1$d h %2$d min.</item>
+        <item quantity="many">Si vous saisissez votre nouveau mot de passe incorrectement 5 fois, vous pourrez toujours utiliser votre ancien mot de passe pour le réinitialiser pendant %1$d h %2$d min.</item>
+        <item quantity="other">Si vous saisissez votre nouveau mot de passe incorrectement 5 fois, vous pourrez toujours utiliser votre ancien mot de passe pour le réinitialiser pendant %1$d h %2$d min.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Mot de passe incorrect. %1$d tentative restante.</item>
+        <item quantity="many">Mot de passe incorrect. %d tentatives restantes.</item>
+        <item quantity="other">Mot de passe incorrect. %d tentatives restantes.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d élément peut être optimisé</item>
+        <item quantity="many">%1$d éléments peuvent être optimisés</item>
+        <item quantity="other">%1$d éléments peuvent être optimisés</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d appli a des autorisations inutiles.</item>
+        <item quantity="many">%1$d applis ont des autorisations inutiles.</item>
+        <item quantity="other">%1$d applis ont des autorisations inutiles.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Mauvaise réponse. %1$d tentative restante.</item>
+        <item quantity="many">Mauvaise réponse. %1$d tentatives restantes.</item>
+        <item quantity="other">Mauvaise réponse. %1$d tentatives restantes.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Réessayez dans %d minute.</item>
+        <item quantity="many">Réessayez dans %d minutes.</item>
+        <item quantity="other">Réessayez dans %d minutes.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Réessayer dans %d seconde</item>
+        <item quantity="many">Réessayer dans %d secondes</item>
+        <item quantity="other">Réessayer dans %d secondes</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d nouvelle notification</item>
+        <item quantity="many">%d nouvelles notifications</item>
+        <item quantity="other">%d nouvelles notifications</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Réessayer dans %d s</item>
+        <item quantity="many">Réessayez dans %d s</item>
+        <item quantity="other">Réessayer dans %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d appli femée, %2$.2f Mo libérés</item>
+        <item quantity="many">%1$d applis fermées, %2$.2f Mo libérés</item>
+        <item quantity="other">%1$d applis fermées, %2$.2f Mo libérés</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d appli verrouillée</item>
+        <item quantity="other">%1$d applis verrouillées</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Bloqué %1$d fois</item>
+        <item quantity="other">Bloqué %1$d fois</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d Appel</item>
+        <item quantity="other">%1$d appels</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d SMS</item>
+        <item quantity="other">%1$d SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">%1$d numéro identifié</item>
+        <item quantity="other">%1$d numéros identifiés</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">%1$d opération de paiement protégée</item>
+        <item quantity="other">%1$d opérations de paiement protégées</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Bloqué %1$d fois</item>
+        <item quantity="other">Bloqué %1$d fois</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">"%1$d élément d'informations personnelles protégé"</item>
+        <item quantity="other">"%1$d éléments d'informations personnelles protégés"</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">"%1$d fausse borne d'accès bloquée"</item>
+        <item quantity="other">"%1$d fausses bornes d'accès bloquées"</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d élément peut être optimisé</item>
+        <item quantity="many">%1$d éléments peuvent être optimisés</item>
+        <item quantity="other">%1$d éléments peuvent être optimisés</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Autorisation accordée à %1$d appli</item>
+        <item quantity="many">Autorisation accordée à %1$d applis</item>
+        <item quantity="other">Autorisation accordée à %1$d applis</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d application activée</item>
+        <item quantity="many">%1$d applis activées</item>
+        <item quantity="other">%1$d applications activées</item>
+    </plurals>
+</resources>

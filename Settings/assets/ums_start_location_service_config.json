@@ -1,0 +1,13 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877200",
+    "id": "536877200",
+    "type": "apk",
+    "name": "capabilities_start_location_service",
+    "version": "1.0.0",
+    "versionCode": 1000000
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_start_location_service.json"
+  }
+}

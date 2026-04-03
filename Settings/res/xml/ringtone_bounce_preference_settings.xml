@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:background="@drawable/breathing_light_multi_led_panel_background" android:key="ringtone_category_preference_screen" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.display.breathinglight.multiled.ringtonebounce.SettingsBouncePrefereceCategory android:radius="@dimen/coui_preference_card_radius" android:title="@string/customize_ringtone" android:key="ringtone_custom_category_key" settings:isFirstCategory="false">
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/preference_material_bounce" android:title="@string/local_ringtone" android:key="from_filemanager" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/preference_material_bounce" android:title="@string/ringtone_from_network" android:key="from_network" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/preference_material_bounce" android:title="@string/video_ringtone" android:key="video_ringtone" />
+    </com.oplus.settings.feature.display.breathinglight.multiled.ringtonebounce.SettingsBouncePrefereceCategory>
+    <com.oplus.settings.feature.display.breathinglight.multiled.ringtonebounce.SettingsBouncePrefereceCategory android:title="@string/oplus_ringtone_duration_tips" android:key="ringtone_duration_tips_key" settings:isFirstCategory="true" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+</androidx.preference.PreferenceScreen>

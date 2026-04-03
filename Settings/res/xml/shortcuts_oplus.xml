@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:icon="@drawable/ic_shortcut_search" android:shortcutId="manifest-shortcut-search" android:shortcutShortLabel="@string/desktop_search">
+        <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.SHORTCUT_SEARCH" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_wifi" android:shortcutId="ic_shortcut_wifi" android:shortcutShortLabel="@string/wifi_settings_title">
+        <intent android:targetPackage="com.oplus.wirelesssettings" android:action="android.settings.WIFI_SETTINGS" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_bluetooth" android:shortcutId="ic_shortcut_bluetooth" android:shortcutShortLabel="@string/bluetooth_settings_title">
+        <intent android:targetPackage="com.oplus.wirelesssettings" android:action="android.settings.BLUETOOTH_SETTINGS" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_network" android:shortcutId="ic_shortcut_network" android:shortcutShortLabel="@string/mobile_network">
+        <intent android:targetPackage="com.android.phone" android:action="android.intent.action.MAIN" android:targetClass="com.android.simsettings.activity.OplusSimSettingsActivity" />
+    </shortcut>
+    <shortcut android:icon="@drawable/ic_shortcut_battery" android:shortcutId="ic_shortcut_battery" android:shortcutShortLabel="@string/oplus_battery_label">
+        <intent android:targetPackage="com.oplus.battery" android:action="com.oplus.action.powermanager" />
+    </shortcut>
+</shortcuts>

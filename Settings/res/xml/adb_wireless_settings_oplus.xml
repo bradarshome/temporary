@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/adb_wireless_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:layout="@layout/coui_preference" android:title="@string/switch_on_text" android:key="wireless_debug_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:layout="@layout/preference_category_no_label">
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/my_device_info_device_name_preference_title" android:selectable="true" android:key="adb_device_name_pref" android:summary="@string/summary_placeholder" settings:controller="com.android.settings.development.AdbDeviceNamePreferenceController" settings:enableCopying="true" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/adb_wireless_ip_addr_preference_title" android:selectable="true" android:key="adb_ip_addr_pref" android:summary="@string/summary_placeholder" settings:enableCopying="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:layout="@layout/preference_category_no_label" android:key="adb_pairing_methods_category" settings:allowDividerAbove="true">
+        <com.coui.appcompat.preference.COUIPreference android:icon="@drawable/ic_scan_24dp" android:title="@string/adb_pair_method_qrcode_title" android:key="adb_pair_method_qrcode_pref" android:summary="@string/adb_pair_method_qrcode_summary" settings:controller="com.android.settings.development.AdbQrCodePreferenceController" />
+        <com.coui.appcompat.preference.COUIPreference android:icon="@drawable/ic_password" android:title="@string/adb_pair_method_code_title" android:key="adb_pair_method_code_pref" android:summary="@string/adb_pair_method_code_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/adb_paired_devices_title" android:key="adb_paired_devices_category" settings:allowDividerAbove="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:layout="@layout/preference_category_no_label" android:key="adb_wireless_footer_category" settings:allowDividerAbove="false" />
+</androidx.preference.PreferenceScreen>

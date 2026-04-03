@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/android/settingslib/media/i0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public final synthetic a:Ljava/util/HashMap;
+
+
+# direct methods
+.method public synthetic constructor <init>(Ljava/util/HashMap;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/settingslib/media/i0;->a:Ljava/util/HashMap;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settingslib/media/i0;->a:Ljava/util/HashMap;
+
+    check-cast p1, Landroid/media/MediaRoute2Info;
+
+    invoke-static {p0, p1}, Lcom/android/settingslib/media/RouterInfoMediaManager;->d(Ljava/util/HashMap;Landroid/media/MediaRoute2Info;)V
+
+    return-void
+.end method

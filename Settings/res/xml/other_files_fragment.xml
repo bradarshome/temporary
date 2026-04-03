@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/storage_sub_category_other_files"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.preference.COUIPreference android:key="total_summary" />
+    <PreferenceCategory android:key="items_category" />
+</PreferenceScreen>

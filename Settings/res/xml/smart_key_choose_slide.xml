@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/smart_key_slide_power" android:key="parent_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/smart_key_choose" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/smart_key_switch_app" android:key="smart_key_slide_app" android:summary="@string/smart_key_switch_app_summary" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/smart_key_switch_nav" android:key="smart_key_slide_status_bar" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/smart_key_switch_sound" android:key="smart_key_slide_volume" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/smart_key_switch_music" android:key="smart_key_slide_song" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/smart_key_switch_screen" android:key="smart_key_slide_screen" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/smart_key_switch_hint_new" settings:isFirstCategory="true" />
+</PreferenceScreen>

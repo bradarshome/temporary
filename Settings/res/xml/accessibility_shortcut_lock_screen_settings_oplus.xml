@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_shortcut_on_lock_screen_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.EffectiveAnimationViewPreference android:persistent="false" android:selectable="false" android:key="accessibility_lock_screen_preview" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/accessibility_shortcut_on_lock_screen_title" android:key="accessibility_shortcut_preference" settings:keywords="@string/keywords_accessibility_shortcut_on_lock_screen_title" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <Preference android:persistent="false" android:layout="@layout/accessibility_shortcut_lock_screen_preference_footer_text_oplus" android:selectable="false" android:summary="@string/accessibility_screen_lock_enabled_description" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

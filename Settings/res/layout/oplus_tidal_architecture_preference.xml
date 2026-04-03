@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.DeviceInfoSmallCardListSelectedItemLayout android:gravity="start" android:orientation="vertical" android:id="@id/coui_preference" android:layout_width="match_parent" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+        <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="2.0dp" android:drawableEnd="@drawable/device_small_arrow" style="@style/COUIPreferenceSummaryStyle" />
+    </LinearLayout>
+    <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginBottom="12.0dp" style="@style/COUIPreferenceTitleStyle" />
+</com.oplus.settings.widget.DeviceInfoSmallCardListSelectedItemLayout>

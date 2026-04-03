@@ -1,0 +1,61 @@
+.class public Lcom/android/settings/AirplaneModeVoiceActivity;
+.super Lcom/android/settings/utils/VoiceSettingsActivity;
+.source "SourceFile"
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "AirplaneModeVoiceActivity"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/settings/utils/VoiceSettingsActivity;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onVoiceSettingInteraction(Landroid/content/Intent;)Z
+    .locals 2
+
+    const-string v0, "airplane_mode_enabled"
+
+    invoke-virtual {p1, v0}, Landroid/content/Intent;->hasExtra(Ljava/lang/String;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    const-string v1, "connectivity"
+
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Landroid/net/ConnectivityManager;
+
+    const/4 v1, 0x0
+
+    invoke-static {p1, v0, v1}, Lcom/oplus/settings/utils/IntentUtils;->getBooleanExtra(Landroid/content/Intent;Ljava/lang/String;Z)Z
+
+    move-result p1
+
+    invoke-virtual {p0, p1}, Landroid/net/ConnectivityManager;->setAirplaneMode(Z)V
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "AirplaneModeVoiceActivity"
+
+    const-string p1, "Missing airplane mode extra"
+
+    invoke-static {p0, p1}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
+
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+.end method

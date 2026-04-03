@@ -1,0 +1,233 @@
+.class public final Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;
+.super Lcom/android/settings/applications/managedomainurls/DomainAppPreference;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/recyclerview/widget/COUIRecyclerView$ICOUIDividerDecorationInterface;
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/internal/StabilityInferred;
+    parameters = 0x0
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000>\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u000b\n\u0002\u0008\u0004\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\u0008\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0015\u0012\u0006\u0010\u0003\u001a\u00020\u0004\u0012\u0006\u0010\u0005\u001a\u00020\u0006\u00a2\u0006\u0002\u0010\u0007J\u0008\u0010\r\u001a\u00020\u000eH\u0016J\u0008\u0010\u000f\u001a\u00020\tH\u0016J\n\u0010\u0010\u001a\u0004\u0018\u00010\u000bH\u0016J\u0008\u0010\u0011\u001a\u00020\tH\u0016J\u0010\u0010\u0012\u001a\u00020\u00132\u0006\u0010\u0014\u001a\u00020\u0015H\u0016R\u000e\u0010\u0008\u001a\u00020\tX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u0010\u0010\n\u001a\u0004\u0018\u00010\u000bX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u0010\u0010\u000c\u001a\u0004\u0018\u00010\u000bX\u0082\u000e\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u0016"
+    }
+    d2 = {
+        "Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;",
+        "Lcom/android/settings/applications/managedomainurls/DomainAppPreference;",
+        "Landroidx/recyclerview/widget/COUIRecyclerView$ICOUIDividerDecorationInterface;",
+        "context",
+        "Landroid/content/Context;",
+        "entry",
+        "Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;",
+        "(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;)V",
+        "mDividerDefaultHorizontalPadding",
+        "",
+        "mItemView",
+        "Landroid/view/View;",
+        "mTitleView",
+        "drawDivider",
+        "",
+        "getDividerEndInset",
+        "getDividerStartAlignView",
+        "getDividerStartInset",
+        "onBindViewHolder",
+        "",
+        "view",
+        "Landroidx/preference/PreferenceViewHolder;",
+        "Settings_oppoPhoneDomesticAallRelease"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final $stable:I = 0x8
+
+
+# instance fields
+.field private mDividerDefaultHorizontalPadding:I
+
+.field private mItemView:Landroid/view/View;
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+.field private mTitleView:Landroid/view/View;
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;)V
+    .locals 1
+    .param p1    # Landroid/content/Context;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string v0, "context"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "entry"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {p0, p1, p2}, Lcom/android/settings/applications/managedomainurls/DomainAppPreference;-><init>(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;)V
+
+    sget p2, Lcom/android/settings/R$layout;->preference_divider_ex_icon:I
+
+    invoke-virtual {p0, p2}, Landroidx/preference/Preference;->setLayoutResource(I)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    sget p2, Lcom/support/preference/R$dimen;->coui_preference_divider_default_horizontal_padding:I
+
+    invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result p1
+
+    iput p1, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mDividerDefaultHorizontalPadding:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public drawDivider()Z
+    .locals 3
+
+    iget-object v0, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mItemView:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    instance-of v0, v0, Lcom/coui/appcompat/cardlist/COUICardListSelectedItemLayout;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {p0}, Lcom/coui/appcompat/cardlist/COUICardListHelper;->getPositionInGroup(Landroidx/preference/Preference;)I
+
+    move-result p0
+
+    const/4 v0, 0x1
+
+    if-eq p0, v0, :cond_0
+
+    const/4 v2, 0x2
+
+    if-ne p0, v2, :cond_1
+
+    :cond_0
+    move v1, v0
+
+    :cond_1
+    return v1
+.end method
+
+.method public getDividerEndInset()I
+    .locals 0
+
+    iget p0, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mDividerDefaultHorizontalPadding:I
+
+    return p0
+.end method
+
+.method public getDividerStartAlignView()Landroid/view/View;
+    .locals 0
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    iget-object p0, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mTitleView:Landroid/view/View;
+
+    return-object p0
+.end method
+
+.method public getDividerStartInset()I
+    .locals 0
+
+    iget p0, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mDividerDefaultHorizontalPadding:I
+
+    return p0
+.end method
+
+.method public onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
+    .locals 3
+    .param p1    # Landroidx/preference/PreferenceViewHolder;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    const-string/jumbo v0, "view"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-super {p0, p1}, Lcom/android/settings/applications/managedomainurls/DomainAppPreference;->onBindViewHolder(Landroidx/preference/PreferenceViewHolder;)V
+
+    iget-object v0, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    iput-object v0, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mItemView:Landroid/view/View;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    sget v2, Lcom/android/settings/R$id;->color_preference:I
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/widget/LinearLayout;
+
+    goto :goto_0
+
+    :cond_0
+    move-object v0, v1
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    const v1, 0x1020016
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    :cond_1
+    iput-object v1, p0, Lcom/oplus/settings/widget/preference/OplusDomainAppPreference;->mTitleView:Landroid/view/View;
+
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView$ViewHolder;->itemView:Landroid/view/View;
+
+    invoke-static {p0}, Lcom/coui/appcompat/cardlist/COUICardListHelper;->getPositionInGroup(Landroidx/preference/Preference;)I
+
+    move-result p0
+
+    invoke-static {p1, p0}, Lcom/coui/appcompat/cardlist/COUICardListHelper;->setItemCardBackground(Landroid/view/View;I)V
+
+    return-void
+.end method

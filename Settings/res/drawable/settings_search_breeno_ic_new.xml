@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/dimen_16" android:width="@dimen/dimen_16" android:drawable="@drawable/settings_search_ai_background" />
+    <item android:height="@dimen/dimen_16" android:width="@dimen/dimen_16" android:drawable="@drawable/settings_search_ai_foreground" />
+</layer-list>

@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d hari lalu</item>
+        <item quantity="other">%d hari lalu</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d menit lalu</item>
+        <item quantity="other">%d menit lalu</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d tahun lalu</item>
+        <item quantity="other">%d tahun lalu</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Chip keamanan</item>
+        <item quantity="other">Chip keamanan</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Perlindungan privasi telah melindungi info Anda %1$d kali.</item>
+        <item quantity="other">Perlindungan privasi telah melindungi info Anda %1$d kali.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d kali</item>
+        <item quantity="other">%1$d kali</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d telah dipilih</item>
+        <item quantity="other">%d telah dipilih</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Sistem akan merekam layar yang berisi laporan eror dalam %1$d detik.</item>
+        <item quantity="other">Sistem akan merekam layar yang berisi laporan eror dalam %1$d detik.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d pasang nama pengguna dan kata sandi di simpan di Kata Sandi.</item>
+        <item quantity="other">%d pasang nama pengguna dan kata sandi disimpan dalam Kata Sandi.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Halaman %1$d dari %2$d</item>
+        <item quantity="other">Halaman %1$d dari %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Coba lagi dalam %d detik</item>
+        <item quantity="other">Coba lagi dalam %d detik</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 kali</item>
+        <item quantity="other">%s kali</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 j</item>
+        <item quantity="other">%s j</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 mnt</item>
+        <item quantity="other">%s mnt</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 d</item>
+        <item quantity="other">%s d</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d izin telah diberikan</item>
+        <item quantity="other">%1$d izin telah diberikan</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s kali</item>
+        <item quantity="other">%s kali</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s aplikasi</item>
+        <item quantity="other">%s aplikasi</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 mnt</item>
+        <item quantity="other">%s mnt</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s d</item>
+        <item quantity="other">%s d</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Kata sandi lama tidak dapat digunakan untuk mengatur ulang setelah %1$d percobaan yang salah.</item>
+        <item quantity="other">Kata sandi lama tidak dapat digunakan untuk mengatur ulang setelah %d percobaan yang salah.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 perangkat tepercaya aktif</item>
+        <item quantity="other">%d perangkat tepercaya aktif</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 apli menggunakan memori dalam %2$s terakhir</item>
+        <item quantity="other">%1$d apli menggunakan memori dalam %2$s terakhir</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Jika Anda salah memasukkan kata sandi baru sebanyak 5 kali, Anda masih dapat menggunakan kata sandi lama untuk mengatur ulang selama %1$d jam %2$d mnt berikutnya.</item>
+        <item quantity="other">Jika Anda salah memasukkan kata sandi baru sebanyak 5 kali, Anda masih dapat menggunakan kata sandi lama untuk mengatur ulang selama %1$d jam %2$d mnt berikutnya.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Kata sandi salah. %1$d upaya tersisa.</item>
+        <item quantity="other">Kata sandi salah. %d upaya tersisa.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d materi bisa dioptimalkan</item>
+        <item quantity="other">%1$d materi bisa dioptimalkan</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d aplikasi punya izin yang tidak perlu.</item>
+        <item quantity="other">%1$d aplikasi punya izin yang tidak perlu.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Jawaban salah. %1$d upaya tersisa.</item>
+        <item quantity="other">Jawaban salah. %1$d upaya tersisa.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Coba lagi dalam %d menit.</item>
+        <item quantity="other">Coba lagi dalam %d menit.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Coba lagi dalam %d detik</item>
+        <item quantity="other">Coba lagi dalam %d detik</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d notifikasi baru</item>
+        <item quantity="other">%d notifikasi baru</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Coba lagi dalam waktu %d dt</item>
+        <item quantity="other">Coba lagi dalam waktu %d dt</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d aplikasi ditutup, %2$.2f MB dikosongkan</item>
+        <item quantity="other">%1$d aplikasi ditutup, %2$.2f MB dikosongkan</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d apli terkunci</item>
+        <item quantity="other">%1$d apli terkunci</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Memblokir %1$d Kali</item>
+        <item quantity="other">Memblokir %1$d Kali</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d Call</item>
+        <item quantity="other">%1$d Panggilan</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d SMS</item>
+        <item quantity="other">%1$d SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">Mengenali %1$d Nomor</item>
+        <item quantity="other">Mengenali %1$d Nomor</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">Melindungi %1$d Operasi Pembayaran</item>
+        <item quantity="other">Melindungi %1$d Operasi Membayar</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Memblokir %1$d Kali</item>
+        <item quantity="other">Memblokir %1$d Kali</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">Melindungi %1$d butir Informasi Pribadi</item>
+        <item quantity="other">Melindungi %1$d butir Informasi Pribadi</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">Memblokir %1$d Sutet Palsu</item>
+        <item quantity="other">Mengenali %1$d Sutet Palsu</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d materi bisa dioptimalkan</item>
+        <item quantity="other">%1$d materi bisa dioptimalkan</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Tinggal %1$d langkah untuk menjadi developer.</item>
+        <item quantity="other">Tinggal %1$d langkah untuk menjadi developer.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Izin diberikan ke %1$d aplikasi</item>
+        <item quantity="other">Izin diberikan ke %1$d aplikasi</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d aplikasi aktif</item>
+        <item quantity="other">%1$d aplikasi aktif</item>
+    </plurals>
+</resources>

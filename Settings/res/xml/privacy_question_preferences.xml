@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="question_parent">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:key="question_set" />
+        <com.coui.appcompat.preference.COUIInputPreference android:singleLine="false" android:maxLength="@integer/max_answer_input" android:key="answer_input" settings:couiEnableInputCount="true" settings:couiHint="@string/privacy_question_hint" settings:couiInputMaxCount="20" settings:quickDelete="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="10.0dp" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/privacy_bind_title" android:key="other_parent" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/privacy_bind_email" android:key="bind_email" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/privacy_bind_account_new" android:key="bind_account" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

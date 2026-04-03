@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/title_activity_app_frozen_settings" android:key="parent_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:layout="@layout/app_frozen_header_preference" android:key="head_describe" />
+    <Preference android:layout="@layout/my_loading_container" android:key="apps_key_empty" />
+    <PreferenceCategory android:key="frozen_app_list" />
+</PreferenceScreen>

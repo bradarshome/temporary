@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877240",
+    "id": "536877240",
+    "type": "apk",
+    "name": "返回时震动",
+    "version": "1.0.3",
+    "versionCode": 1000003,
+    "description": "我是一个APK软件包，提供不可见的服务。包含用户希望使用返回时震动的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_nav_key_back.json"
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:splitMotionEvents="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:layout_gravity="center_horizontal" android:id="@id/main_content_layout" android:layout_width="match_parent" android:layout_height="match_parent" settings:gridNumber="@integer/grid_guide_column_preference" settings:paddingSize="small" settings:paddingType="cardListType" settings:underParent="true">
+            <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/apps_list" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" settings:fastScrollEnabled="false" settings:fastScrollHorizontalThumbDrawable="@drawable/thumb_drawable" settings:fastScrollHorizontalTrackDrawable="@drawable/line_drawable" settings:fastScrollVerticalThumbDrawable="@drawable/thumb_drawable" settings:fastScrollVerticalTrackDrawable="@drawable/line_drawable" />
+            <com.oplus.settings.feature.appmanager.search.SearchEmptyLayout android:gravity="center" android:id="@android:id/empty" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <FrameLayout android:id="@id/pinned_header" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" />
+        </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+        <FrameLayout android:id="@id/container_searchView_below_toolbar" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:id="@id/background_mask_searchView_below_toolbar" style="@style/BackgroundMaskStyle" />
+        </FrameLayout>
+        <include layout="@layout/manage_apps_search_result_panel" />
+        <include layout="@layout/loading_container_oplus" />
+    </FrameLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

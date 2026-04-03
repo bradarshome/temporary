@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.button.COUIButton android:textAppearance="@style/couiTextAppearanceButtonL" android:id="@id/question_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="88.0dp" android:text="@string/perm_dialog_confirm" style="@style/Widget.COUI.Button.Large.ButtonNew" />
+    <androidx.appcompat.widget.AppCompatTextView android:textColor="#0066ff" android:id="@id/btn_textview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/privacy_forget_password_protection_issues_answer_two" />
+</LinearLayout>

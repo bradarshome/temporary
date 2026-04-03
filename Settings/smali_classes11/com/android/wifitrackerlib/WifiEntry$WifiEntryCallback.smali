@@ -1,0 +1,21 @@
+.class public interface abstract Lcom/android/wifitrackerlib/WifiEntry$WifiEntryCallback;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/wifitrackerlib/WifiEntry;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "WifiEntryCallback"
+.end annotation
+
+
+# virtual methods
+.method public abstract onUpdated()V
+    .annotation build Landroidx/annotation/MainThread;
+    .end annotation
+.end method

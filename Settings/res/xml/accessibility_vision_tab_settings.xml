@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/vision_auxiliary" android:key="screen_reader_category" settings:isFirstCategory="true" settings:keywords="@string/keywords_accessibility_tab_sight_title">
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_talkback" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_select_to_speak" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_bao_yi_yue_ting" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_dian_ming" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_yong_de" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_jie_shuo_lite" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_tian_tan" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_xin_zhi" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/accessibility_view_talk_title" android:key="view_talk_preference" android:summary="@string/accessibility_talkback_picture_summary" settings:keywords="@string/keywords_accessibility_view_talk_title">
+            <intent android:targetPackage="com.oplus.viewtalk" android:action="oplus.intent.action.IMAGE_DETECT_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/accessibility_tts_title_new" android:key="tts_settings_preference" android:fragment="com.oplus.settings.feature.accessibility.OplusTextToSpeechSettings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/display_category_title" android:key="screen_display_category" settings:keywords="@string/keywords_display_category_title">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/accessibility_magnification_title" android:key="magnification_preference_screen" android:fragment="com.oplus.settings.feature.accessibility.OplusToggleScreenMagnificationPreferenceFragment" settings:keywords="@string/keywords_accessibility_magnification_title" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/vision_correction_title" android:key="vision_correction_preference" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/accessibility_display_daltonizer_preference_title" android:key="daltonizer_preference" android:fragment="com.oplus.settings.feature.accessibility.OplusToggleDaltonizerPreferenceFragment" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:persistent="false" android:title="@string/accessibility_display_inversion_preference_title" android:key="toggle_inversion_preference" android:fragment="com.oplus.settings.feature.accessibility.OplusToggleColorInversionPreferenceFragment" settings:keywords="@string/keywords_accessibility_display_daltonizer_preference_swich" settings:layoutCategory="no_icon" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/accessibility_toggle_high_text_contrast_preference_title" android:key="toggle_high_text_contrast_preference" settings:keywords="@string/keywords_accessibility_toggle_high_text_contrast_preference_title" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/reduce_white_point_title" android:key="reduce_white_point" android:summary="@string/reduce_white_point_summary" settings:keywords="@string/keywords_reduce_white_point_summary" />
+        <com.oplus.settings.feature.accessibility.ReduceWhitePointSeekBarPreference android:persistent="false" android:selectable="false" android:key="reduce_white_point_seekbar" settings:isPreferenceVisible="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/accessibility_disable_animation_title" android:key="toggle_disable_animations" android:summary="@string/accessibility_disable_animation_summary" settings:keywords="@string/keywords_accessibility_disable_animation_title" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

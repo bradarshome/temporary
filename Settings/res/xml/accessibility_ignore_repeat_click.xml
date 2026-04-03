@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_ignore_repeat_click"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/accessibility_ignore_repeat_click" android:key="accessibility_ignore_repeat_click_button" />
+        <com.oplus.settings.widget.preference.AccessibilityStepperPreference android:title="@string/accessibility_ignore_repeat_click_delay" android:selectable="false" android:key="accessibility_ignore_repeat_click_delay" settings:couiDefStep="100" settings:couiMaximum="4000" settings:couiMinimum="100" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="footer_description" settings:top_margin_type="small">
+        <Preference android:persistent="false" android:layout="@layout/text_description_preference_oplus" android:selectable="false" android:key="ignore_repeat_click_footer" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

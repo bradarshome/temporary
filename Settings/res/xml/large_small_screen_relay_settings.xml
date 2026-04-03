@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/large_and_small_screen_relay_title" android:key="large_and_small_screen_relay_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory settings:top_margin_type="small">
+        <com.oplus.settings.feature.othersettings.LargeAndSmallScreenRelay.LargeAndSmallScreenRelaySketchPreference android:layout="@layout/large_and_small_screen_relay_sketch" android:selectable="false" android:key="@string/large_and_small_preference_effective_key" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory settings:isFirstCategory="false">
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/multi_screen_keep_using_apps" android:key="@string/large_and_small_preference_continue_key" />
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/multi_screen_swipe_and_keep_using_apps" android:key="@string/large_and_small_preference_slide_up_key" />
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/multi_screen_need_lock_screen" android:key="@string/large_and_small_preference_screen_off_key" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877647",
+    "id": "536877647",
+    "type": "apk",
+    "name": "环境色自适应",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "我是一个APK软件包，提供不可见的服务。包含打开环境色自适应的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_temperature_regulation.json"
+  }
+}

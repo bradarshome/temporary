@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001947",
+      "key": "com.android.settings.query_system_touch_settings",
+      "packageName": "com.android.settings",
+      "name": "查看系统触感的相关设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "声音与振动",
+        "系统触感"
+      ],
+      "description": "系统触感属于查看类设置项，主要功能是 用于查看系统触感设置项的开关状态。查看系统触感的相关设置是系统触感设置项的一个具体操作指令，主要用于提供跳转至系统触感设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_system_touch"
+          }
+        }
+      }
+    }
+  ]
+}

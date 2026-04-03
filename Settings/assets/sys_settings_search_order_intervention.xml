@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<filter-conf>
+    <version>20241230</version>
+    <isOpen>1</isOpen>
+    <filter-name>sys_settings_search_order_intervention</filter-name>
+    <intervention>
+        <query>应用使用;应用使</query>
+        <top_level_keys>key_screen_time</top_level_keys>
+    </intervention>
+    <intervention>
+        <query>省电;省电模;省电模式</query>
+        <top_level_keys>power_save_mode_pref;super_power_save_mode_pref</top_level_keys>
+    </intervention>
+    <intervention>
+        <query>隐</query>
+        <top_level_keys>safecenter_app_protect_hide_list_page</top_level_keys>
+    </intervention>
+    <intervention>
+        <query>截;截屏</query>
+        <top_level_keys>pref_key_setting_parent</top_level_keys>
+    </intervention>
+    <intervention>
+        <query>恢复</query>
+        <top_level_keys>oplus_reset_key</top_level_keys>
+    </intervention>
+    <intervention>
+        <query>重置</query>
+        <top_level_keys>oplus_reset_key</top_level_keys>
+    </intervention>
+</filter-conf>

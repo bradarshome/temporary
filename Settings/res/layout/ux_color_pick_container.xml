@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/normal_bottom_sheet_toolbar" android:background="@null" android:layout_width="match_parent" android:layout_height="50.0dp" />
+    <com.oplus.settings.feature.display.breathinglight.multiled.BreathingLightColorPickRound android:layout_gravity="center" android:id="@id/ux_color_pick_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginVertical="11.0dp" />
+    <com.coui.appcompat.button.COUIButton android:id="@id/panel_confirm_btn" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/panel_confirm_btn_margin_top" android:text="@string/settings_dc_backlight_mode_dialog_ok" android:layout_marginHorizontal="@dimen/custom_panel_confirm_btn_margin_hor" style="?couiButtonColorfulDefaultStyle" />
+    <TextView android:textAppearance="@style/couiTextAppearanceButton" android:textColor="?couiColorPrimaryText" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/panel_cancel_btn" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/panel_cancel_txt_margin_top" android:layout_marginBottom="@dimen/panel_cancel_txt_margin_bot" android:minWidth="@dimen/panel_cancel_txt_min_width" android:minHeight="@dimen/panel_cancel_txt_min_height" android:text="@string/restore_cancel" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/touch_mode" android:key="smart_touch_preference"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="smart_touch_category" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_smart_touch_membrane" android:key="smart_touch_membrane" android:summary="@string/oplus_smart_touch_membrane_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_smart_touch_bag" android:key="smart_touch_bag" android:summary="@string/oplus_smart_touch_bag_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oplus_smart_touch_gloves" android:key="smart_touch_glove" android:summary="@string/oplus_smart_glove_mode_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

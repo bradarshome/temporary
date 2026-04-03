@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardview.COUICardView android:id="@id/video_layout" android:layout_width="match_parent" android:layout_height="164.0dp" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" app:cardBackgroundColor="@color/coui_transparence" app:cardCornerRadius="@dimen/coui_preference_card_radius">
+        <TextureView android:id="@id/textureView" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.0" />
+        <ImageView android:id="@id/image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </com.coui.appcompat.cardview.COUICardView>
+    <TextView android:textSize="12.0sp" android:textColor="@color/coui_preference_secondary_text_color" android:id="@id/textView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:paddingStart="32.0dp" android:paddingEnd="32.0dp" />
+</androidx.appcompat.widget.LinearLayoutCompat>

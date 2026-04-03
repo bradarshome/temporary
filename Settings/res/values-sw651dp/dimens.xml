@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="app_volume_guide_button_margin_top">28.0dp</dimen>
+    <dimen name="app_volume_guide_icon_large_screen_height">288.0dp</dimen>
+    <dimen name="preference_fragment_padding_side">32.0dp</dimen>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/sound_effects_title" android:key="spatial_audio_root_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="spatial_audio_current_device_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/spatial_audio_playing_device" android:selectable="false" android:key="spatial_audio_current_device_preference" settings:couiClickStyle="unclick" settings:coui_jump_mark="@null" settings:showStatusText="true" />
+        <com.oplus.settings.widget.preference.SettingsDisabledClickNoShadowMenuPreference android:title="@string/sound_effects" android:key="sound_effects_select_preference" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/oreality_audio_volume_boost" android:key="switch_volume_boost_pre" android:defaultValue="false" />
+        <com.oplus.settings.widget.preference.SettingsDisabledClickNoShadowPreference android:title="@string/sound_field_expansion_title" android:key="key_mss_spatial_render" android:fragment="com.oplus.settings.feature.sound.mssspatialrender.view.MssSpatialRenderFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:selectable="false" android:key="dolby_audio_mode_category">
+        <com.oplus.settings.feature.soundeffects.view.DolbyAudioModePreference android:selectable="false" android:key="dolby_audio_mode_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:persistent="false" android:selectable="false" android:key="oreality_audio_mode_category">
+        <com.oplus.settings.feature.soundeffects.view.ORealityAudioModePreference android:selectable="false" android:key="oreality_audio_mode_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:selectable="false" android:key="spatial_audio_mode_category">
+        <com.oplus.settings.feature.spatial.view.SpatialAudioModePreference android:selectable="false" android:key="spatial_audio_mode_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:key="spatial_audio_function_description_preference" android:summary="@string/spatial_audio_function_description" />
+</PreferenceScreen>

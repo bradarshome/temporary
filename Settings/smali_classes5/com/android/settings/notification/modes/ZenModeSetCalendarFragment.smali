@@ -1,0 +1,109 @@
+.class public Lcom/android/settings/notification/modes/ZenModeSetCalendarFragment;
+.super Lcom/android/settings/notification/modes/ZenModeFragmentBase;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/android/settings/notification/modes/ZenModeFragmentBase;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public createPreferenceControllers(Landroid/content/Context;)Ljava/util/List;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            ")",
+            "Ljava/util/List<",
+            "Lcom/android/settingslib/core/AbstractPreferenceController;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    new-instance v1, Lcom/android/settings/notification/modes/ZenModeSetCalendarPreferenceController;
+
+    const-string/jumbo v2, "zen_mode_event_category"
+
+    iget-object p0, p0, Lcom/android/settings/notification/modes/ZenModesFragmentBase;->mBackend:Lcom/android/settingslib/notification/modes/ZenModesBackend;
+
+    invoke-direct {v1, p1, v2, p0}, Lcom/android/settings/notification/modes/ZenModeSetCalendarPreferenceController;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/android/settingslib/notification/modes/ZenModesBackend;)V
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-object v0
+.end method
+
+.method public getMetricsCategory()I
+    .locals 0
+
+    const/16 p0, 0x92
+
+    return p0
+.end method
+
+.method public bridge synthetic getMode()Lcom/android/settingslib/notification/modes/ZenMode;
+    .locals 0
+    .annotation build Landroidx/annotation/Nullable;
+    .end annotation
+
+    invoke-super {p0}, Lcom/android/settings/notification/modes/ZenModeFragmentBase;->getMode()Lcom/android/settingslib/notification/modes/ZenMode;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getPreferenceScreenResId()I
+    .locals 0
+
+    sget p0, Lcom/android/settings/R$xml;->modes_set_calendar:I
+
+    return p0
+.end method
+
+.method public bridge synthetic onAttach(Landroid/content/Context;)V
+    .locals 0
+    .param p1    # Landroid/content/Context;
+        .annotation build Landroid/annotation/NonNull;
+        .end annotation
+    .end param
+
+    invoke-super {p0, p1}, Lcom/android/settings/notification/modes/ZenModesFragmentBase;->onAttach(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onCreate(Landroid/os/Bundle;)V
+    .locals 0
+
+    invoke-super {p0, p1}, Lcom/android/settings/notification/modes/ZenModeFragmentBase;->onCreate(Landroid/os/Bundle;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onStart()V
+    .locals 0
+
+    invoke-super {p0}, Lcom/android/settings/notification/modes/ZenModesFragmentBase;->onStart()V
+
+    return-void
+.end method
+
+.method public bridge synthetic onStop()V
+    .locals 0
+
+    invoke-super {p0}, Lcom/android/settings/notification/modes/ZenModesFragmentBase;->onStop()V
+
+    return-void
+.end method

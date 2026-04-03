@@ -1,0 +1,127 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001340",
+      "key": "com.android.settings.set_app_beauty_effects",
+      "name": "设置应用美颜效果程度",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "辅助功能",
+        "应用美颜效果调节"
+      ],
+      "description": "应用美颜效果调节属于连续数值调节类设置项，主要功能是针对三方视频通话美颜效果强度进行调节。设置应用美颜效果程度是应用美颜效果调节设置项的一个具体操作指令，主要用于对视频通话美颜效果进行调节。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_app_beauty_effects"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "target_value",
+            "type": "int32",
+            "required": false,
+            "description": "应用美颜效果调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "调节目标值",
+            "askAnswer": ""
+          },
+          {
+            "key": "app_name",
+            "type": "string",
+            "required": false,
+            "description": "应用美颜效果调节类型，取值范围不定，可能为[当前定义美颜效果可调节范围为\"0到100\"用户可以自行调整期望的美颜效果程度;【微信】为一个参数值,这个参数值的名字是【应用名称】,【应用名称】需要从用户的Query中提取,提取后需要与系统内的应用名称匹配,以精准控制对应应用的视频通话美颜效果设置。]，可缺失",
+            "name": "应用名称",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001342",
+      "key": "com.android.settings.increase_app_beauty_effects",
+      "name": "调高应用美颜效果程度",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "辅助功能",
+        "应用美颜效果调节"
+      ],
+      "description": "应用美颜效果调节属于连续数值调节类设置项，主要功能是针对三方视频通话美颜效果强度进行调节。调高应用美颜效果程度是应用美颜效果调节设置项的一个具体操作指令，主要用于增加应用视频美颜效果程度。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "increase_app_beauty_effects"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "adjust_value",
+            "type": "int32",
+            "required": false,
+            "description": "应用美颜效果调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "调高增长值",
+            "askAnswer": ""
+          },
+          {
+            "key": "app_name",
+            "type": "string",
+            "required": false,
+            "description": "应用美颜效果调节类型，取值范围不定，可能为[当前定义美颜效果可调节范围为\"0到100\"用户可以自行调整期望的美颜效果程度;【微信】为一个参数值,这个参数值的名字是【应用名称】,【应用名称】需要从用户的Query中提取,提取后需要与系统内的应用名称匹配,以精准控制对应应用的视频通话美颜效果设置。]，可缺失",
+            "name": "应用名称",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001343",
+      "key": "com.android.settings.decrease_app_beauty_effects",
+      "name": "调低应用美颜效果程度",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "辅助功能",
+        "应用美颜效果调节"
+      ],
+      "description": "应用美颜效果调节属于连续数值调节类设置项，主要功能是针对三方视频通话美颜效果强度进行调节。调低应用美颜效果程度是应用美颜效果调节设置项的一个具体操作指令，主要用于减少应用视频美颜效果程度。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "decrease_app_beauty_effects"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "adjust_value",
+            "type": "int32",
+            "required": false,
+            "description": "应用美颜效果调节数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "调低减少值",
+            "askAnswer": ""
+          },
+          {
+            "key": "app_name",
+            "type": "string",
+            "required": false,
+            "description": "应用美颜效果调节类型，取值范围不定，可能为[当前定义美颜效果可调节范围为\"0到100\"用户可以自行调整期望的美颜效果程度;【微信】为一个参数值,这个参数值的名字是【应用名称】,【应用名称】需要从用户的Query中提取,提取后需要与系统内的应用名称匹配,以精准控制对应应用的视频通话美颜效果设置。]，可缺失",
+            "name": "应用名称",
+            "askAnswer": ""
+          }
+        ]
+      }
+    }
+  ]
+}

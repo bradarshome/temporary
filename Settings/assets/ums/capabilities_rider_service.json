@@ -1,0 +1,64 @@
+{
+  "invokeCaps": [
+    {
+      "id": "10074",
+      "key": "com.android.settings.enable_auto_brightness_adjustment",
+      "packageName": "com.android.settings",
+      "name": "开启自动亮度调节",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "自动亮度调节"
+      ],
+      "description": "打开自动亮度调节",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_light_adjust"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "10022",
+      "key": "com.android.settings.set_auto_screen_off_timeout",
+      "packageName": "com.android.settings",
+      "name": "调节息屏时间",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "自动息屏"
+      ],
+      "description": "主动设置手机屏幕自动息屏时间",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_auto_screen_off_time"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "time_value",
+            "type": "string",
+            "required": false,
+            "description": "自动息屏类型，取值限定值为[15 秒,30 秒,1 分钟,2 分钟,5 分钟,10 分钟,30 分钟]，可缺失。",
+            "name": "息屏时间",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    }
+  ]
+}

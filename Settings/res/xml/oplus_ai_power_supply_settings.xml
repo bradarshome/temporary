@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/ai_power_supply_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="0" settings:isFirstCategory="true">
+        <com.android.settingslib.widget.LayoutPreference android:persistent="false" android:layout="@layout/oplus_ai_power_header" android:selectable="false" android:key="key_animal_view" settings:allowDividerBelow="false" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="100">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/ai_power_supply_check_one" android:key="long_press_power" settings:persistent="true" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:title="@string/ai_power_supply_check_two" android:key="press_power_and_voice_btn" settings:persistent="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d дн. назад</item>
+        <item quantity="few">%d дн. назад</item>
+        <item quantity="many">%d дн. назад</item>
+        <item quantity="other">%d дн. назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d мин. назад</item>
+        <item quantity="few">%d мин. назад</item>
+        <item quantity="many">%d мин. назад</item>
+        <item quantity="other">%d мин. назад</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d г. назад</item>
+        <item quantity="few">%d г. назад</item>
+        <item quantity="many">%d лет назад</item>
+        <item quantity="other">%d г. назад</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Чип безопасности</item>
+        <item quantity="few">Чипы безопасности</item>
+        <item quantity="many">Чипы безопасности</item>
+        <item quantity="other">Чипы безопасности</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Функция защиты конфиденциальности сработала %1$d раз</item>
+        <item quantity="few">Функция защиты конфиденциальности сработала %1$d раза</item>
+        <item quantity="many">Функция защиты конфиденциальности сработала %1$d раза</item>
+        <item quantity="other">Функция защиты конфиденциальности сработала %1$d раза</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d раз</item>
+        <item quantity="few">%1$d раза</item>
+        <item quantity="many">%1$d раз</item>
+        <item quantity="other">%1$d раз</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">Выбрано: %d</item>
+        <item quantity="few">Выбрано %d элемента</item>
+        <item quantity="many">Выбрано %d элементов</item>
+        <item quantity="other">Выбрано: %d</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Система сделает снимок экрана с отчетом об ошибке через %1$d сек.</item>
+        <item quantity="few">Система сделает снимок экрана с отчетом об ошибке через %1$d с.</item>
+        <item quantity="many">Система сделает снимок экрана с отчетом об ошибке через %1$d с.</item>
+        <item quantity="other">Система сделает снимок экрана с отчетом об ошибке через %1$d сек.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">Имя пользователя и пароль для %d сохранены в разделе \"Пароли\".</item>
+        <item quantity="few">Имена пользователя и пароли для %d сохранены в разделе \"Пароли\".</item>
+        <item quantity="many">%d пары имен пользователей и паролей сохранены в разделе \"Пароли\".</item>
+        <item quantity="other">Имена пользователя и пароли для %d сохранены в разделе \"Пароли\".</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Стр. %1$d из %2$d</item>
+        <item quantity="few">Стр. %1$d из %2$d</item>
+        <item quantity="many">Стр. %1$d из %2$d</item>
+        <item quantity="other">Стр. %1$d из %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Доступно снова через %d с</item>
+        <item quantity="many">Доступно снова через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 раз</item>
+        <item quantity="few">%s раза</item>
+        <item quantity="many">%s раз</item>
+        <item quantity="other">%s раза</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 ч</item>
+        <item quantity="few">%s ч</item>
+        <item quantity="many">%s ч</item>
+        <item quantity="other">%s ч</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 мин</item>
+        <item quantity="few">%s мин</item>
+        <item quantity="many">%s мин</item>
+        <item quantity="other">%s мин</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 с</item>
+        <item quantity="few">%s с</item>
+        <item quantity="many">%s с</item>
+        <item quantity="other">%s с</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">Предоставлено %1$d разрешение</item>
+        <item quantity="few">Предоставлено %1$d разрешения</item>
+        <item quantity="many">Предоставлено %1$d разрешений</item>
+        <item quantity="other">Предоставлено %1$d разрешения(-ий)</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s раз</item>
+        <item quantity="few">%s раза</item>
+        <item quantity="many">%s раз</item>
+        <item quantity="other">%s раз</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s приложение</item>
+        <item quantity="few">%s приложения</item>
+        <item quantity="many">%s приложений</item>
+        <item quantity="other">%s приложения(-ий)</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 мин</item>
+        <item quantity="few">%s мин</item>
+        <item quantity="many">%s мин</item>
+        <item quantity="other">%s мин</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s с</item>
+        <item quantity="few">%s с</item>
+        <item quantity="many">%s с</item>
+        <item quantity="other">%s с</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Старый пароль невозможно использован для изменения пароля после %1$d неправильной попытки.</item>
+        <item quantity="few">Старый пароль невозможно использовать для изменения пароля после %d неправильных попыток.</item>
+        <item quantity="many">Старый пароль невозможно использовать для изменения пароля после %d неправильных попыток.</item>
+        <item quantity="other">Старый пароль невозможно использовать для изменения пароля после %d неправильных попыток.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s, %2$s</item>
+        <item quantity="few">%1$s, %2$s</item>
+        <item quantity="many">%1$s, %2$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">%d активный агент доверия</item>
+        <item quantity="few">%d активных доверенных агента</item>
+        <item quantity="many">%d активных доверенных агента</item>
+        <item quantity="other">%d активного агента доверия</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 приложение использовало память в последние %2$s</item>
+        <item quantity="few">%1$d приложения использовали память за последние %2$s</item>
+        <item quantity="many">%1$d приложения использовали память за последние %2$s</item>
+        <item quantity="other">%1$d приложений использовали память в последние %2$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">%d нового уведомления</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Если вы неправильно введете новый пароль 5 раз, вы все равно сможете использовать старый пароль для его изменения в течение %1$d ч %2$d мин.</item>
+        <item quantity="few">Если вы неправильно введете новый пароль 5 раз, вы все равно сможете использовать старый пароль для его изменения в течение %1$d ч %2$d мин.</item>
+        <item quantity="many">Если вы неправильно введете новый пароль 5 раз, вы все равно сможете использовать старый пароль для его изменения в течение %1$d ч %2$d мин.</item>
+        <item quantity="other">Если вы неправильно введете новый пароль 5 раз, вы все равно сможете использовать старый пароль для его изменения в течение %1$d ч %2$d мин.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Неверный пароль. Осталась %1$d попытка.</item>
+        <item quantity="few">Неверный пароль. Осталось попыток: %d.</item>
+        <item quantity="many">Неверный пароль. Осталось попыток: %d.</item>
+        <item quantity="other">Неверный пароль. Осталось попыток: %d.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">Можно оптимизировать %1$d объект</item>
+        <item quantity="few">Можно оптимизировать %1$d элемента</item>
+        <item quantity="many">Можно оптимизировать %1$d элемента</item>
+        <item quantity="other">Можно оптимизировать объектов: %1$d</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d приложению предоставлены ненужные разрешения.</item>
+        <item quantity="few">%1$d приложениям предоставлены ненужные разрешения.</item>
+        <item quantity="many">%1$d приложениям предоставлены ненужные разрешения.</item>
+        <item quantity="other">%1$d приложениям предоставлены ненужные разрешения.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Неверный ответ. Осталась %1$d попытка.</item>
+        <item quantity="few">Неверный ответ. Осталось попыток: %1$d.</item>
+        <item quantity="many">Неверный ответ. Осталось попыток: %1$d.</item>
+        <item quantity="other">Неверный ответ. Осталось попыток: %1$d.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Повторите попытку через %d минуту.</item>
+        <item quantity="few">Повторите попытку через %d минут.</item>
+        <item quantity="many">Повторите попытку через %d минут.</item>
+        <item quantity="other">Повторите попытку через %d минут.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Повторите попытку через %d с</item>
+        <item quantity="many">Повторите попытку через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d новое уведомление</item>
+        <item quantity="few">%d новых уведомления</item>
+        <item quantity="many">%d новых уведомлений</item>
+        <item quantity="other">Новых уведомлений: %d</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Повторите попытку через %d с</item>
+        <item quantity="few">Повторите попытку через %d с</item>
+        <item quantity="many">Повторите попытку через %d с</item>
+        <item quantity="other">Повторите попытку через %d с</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d приложение закрыто, освобождено %2$.2f Мб</item>
+        <item quantity="few">Закрыто %1$d приложения, освобождено в памяти %2$.2f Мб</item>
+        <item quantity="many">Закрыто %1$d приложения, освобождено в памяти %2$.2f Мб</item>
+        <item quantity="other">%1$d приложения(-ия) закрыто, освобождено %2$.2f Мб</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d прил. блок.</item>
+        <item quantity="other">%1$d прил. блок.</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Заблокировано %1$d раз(а)</item>
+        <item quantity="other">Заблокировано %1$d раз</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">вызовов %1$d</item>
+        <item quantity="other">" вызовов: %1$d"</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">SMS-сообщений: %1$d</item>
+        <item quantity="other">SMS-сообщений: %1$d</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">Идентифицировано номеров: %1$d</item>
+        <item quantity="other">Идентифицировано номеров: %1$d</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">Защищен %1$d платеж</item>
+        <item quantity="other">Защищен %1$d платежа(-ей)</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Заблокировано %1$d раз(а)</item>
+        <item quantity="other">Заблокировано %1$d раз</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">Защищено объектов с персональной информацией: %1$d</item>
+        <item quantity="other">Защищено объектов с персональной информацией: %1$d</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">Заблокировано фальшивых базовых станций: %1$d</item>
+        <item quantity="other">Заблокировано фальшивых базовых станций: %1$d</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">Можно оптимизировать %1$d объект</item>
+        <item quantity="few">Можно оптимизировать %1$d элемента</item>
+        <item quantity="many">Можно оптимизировать %1$d элемента</item>
+        <item quantity="other">Можно оптимизировать объектов: %1$d</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Разрешение предоставлено %1$d приложению</item>
+        <item quantity="few">Разрешение предоставлено %1$d приложениям</item>
+        <item quantity="many">Разрешение предоставлено %1$d приложениям</item>
+        <item quantity="other">Разрешение предоставлено %1$d приложениям</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d приложение вкл.</item>
+        <item quantity="few">%1$d приложения вкл.</item>
+        <item quantity="many">%1$d приложений вкл.</item>
+        <item quantity="other">%1$d приложения(-ий) вкл.</item>
+    </plurals>
+</resources>

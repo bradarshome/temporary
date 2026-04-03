@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.DividerAppBarLayout android:id="@id/abl" android:background="@drawable/coui_toolbar_bg" android:layout_width="match_parent" android:layout_height="wrap_content" settings:elevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:background="@android:color/transparent" android:paddingTop="@dimen/toolbar_margin_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_min_height" settings:supportTitleTextAppearance="@style/textAppearanceSecondTitle" />
+</com.oplus.settings.widget.DividerAppBarLayout>

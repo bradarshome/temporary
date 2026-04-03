@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/fold_device_screen_features" android:key="large_screen_feature_key" settings:keywords="@string/keywords_fold_device_screen_features"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="large_screen_feature_display_key" android:order="0" settings:isFirstCategory="true" settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/compatible_mode" android:key="key_compatible_mode" android:summary="@string/compatible_mode_summary" android:order="50" android:fragment="com.oplus.settings.feature.display.compatible.CompatibleFragment" settings:activity="com.oplus.settings.OplusSubSettings" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/keywords_parallel_window" android:key="key_parallel_window" android:summary="@string/parallel_window_summary" android:order="250" android:fragment="com.oplus.settings.feature.display.parallel.ParallelWorldFragment" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/keywords_auto_layout" android:key="key_auto_layout" android:summary="@string/auto_layout_summary" android:order="450" android:fragment="com.oplus.settings.feature.display.autolayout.AutoLayoutFragment" settings:activity="com.oplus.settings.OplusSubSettings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="large_screen_feature_folding_function_key" android:order="1">
+        <com.oplus.settings.widget.preference.SettingsWithAssignmentJumpPreference android:persistent="false" android:title="@string/large_and_small_screen_relay_title" android:key="large_and_small_screens_relay_key" android:summary="@string/large_and_small_screen_relay_summary" android:order="850" android:fragment="com.oplus.settings.feature.othersettings.LargeAndSmallScreenRelay.LargeAndSmallScreenRelayFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:order="4000" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="large_screen_feature_bottom_recommended_key" android:order="4001" />
+</PreferenceScreen>

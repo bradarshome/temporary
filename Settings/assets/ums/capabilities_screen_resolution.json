@@ -1,0 +1,112 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000588",
+      "key": "com.android.settings.open_screen_resolution_page",
+      "name": "打开屏幕分辨率页面",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "屏幕分辨率"
+      ],
+      "description": "屏幕分辨率属于页面类设置项，主要功能是用户根据不同场景，进行调节屏幕分辨率。打开屏幕分辨率页面是屏幕分辨率设置项的一个具体操作指令，主要用于打开屏幕分辨率页面。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_screen_resolution_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000698",
+      "key": "com.android.settings.open_screen_adaptive_detail",
+      "name": "打开屏幕自适应细节增强",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "屏幕分辨率",
+        "自适应细节增强"
+      ],
+      "description": "自适应细节增强属于开关类设置项，主要功能是在视频、阅读等应用内获得更加清晰锐利的细节呈现。打开屏幕自适应细节增强是自适应细节增强设置项的一个具体操作指令，主要用于开启时智能识别场景，在视频、阅读等应用内获得更加清晰锐利的细节呈现。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_adaptive_detail"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000699",
+      "key": "com.android.settings.close_screen_adaptive_detail",
+      "name": "关闭屏幕自适应细节增强",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "屏幕分辨率",
+        "自适应细节增强"
+      ],
+      "description": "自适应细节增强属于开关类设置项，主要功能是在视频、阅读等应用内获得更加清晰锐利的细节呈现。关闭屏幕自适应细节增强是自适应细节增强设置项的一个具体操作指令，主要用于关闭时智能识别场景，在视频、阅读等应用内不会获得更加清晰锐利的细节呈现。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_adaptive_detail"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001721",
+      "key": "com.android.settings.set_screen_resolution_type",
+      "name": "设置屏幕分辨率",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "屏幕分辨率"
+      ],
+      "description": "屏幕分辨率属于选择类设置项，主要功能是用户根据不同场景，进行调节屏幕分辨率。设置屏幕分辨率是屏幕分辨率设置项的一个具体操作指令，主要用于用户需要调整屏幕分辨率。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_screen_resolution"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "screen_resolution_type",
+            "type": "string",
+            "required": false,
+            "description": "屏幕分辨率类型，取值限定值为[智能切换,高清画质,超清画质]，可缺失",
+            "name": "分辨率类型",
+            "askAnswer": ""
+          }
+        ]
+      }
+    }
+  ]
+}

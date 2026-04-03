@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/video_beauty_empty_item_top_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/empty_list_image_indicator" android:layout_width="@dimen/video_beauty_empty_content_img_width" android:layout_height="@dimen/video_beauty_empty_content_img_height" android:src="@drawable/apps_no_content" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/recommended_preference_list_item_content_text_size" android:id="@id/empty_list_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cutout_no_applications_v2" android:layout_below="@id/empty_list_image_indicator" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/recommended_preference_list_item_text_size" android:textColor="#2d40e9" android:id="@id/install_apps_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/empty_list_install_apps_button_margin_top" android:text="@string/install_app_tips" android:layout_below="@id/empty_list_text" android:layout_centerHorizontal="true" android:fontFamily="sans-serif-medium" />
+</RelativeLayout>

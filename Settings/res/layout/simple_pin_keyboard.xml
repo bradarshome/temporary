@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.lockview.COUINumericKeyboard android:id="@id/keyboard_num" android:layout_marginTop="@dimen/number_keyboard_margin_top" android:layout_centerHorizontal="true" style="@style/SettingsNumericKeyboardStyle" />
+</merge>

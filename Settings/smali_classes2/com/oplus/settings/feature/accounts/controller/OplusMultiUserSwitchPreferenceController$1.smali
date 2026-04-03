@@ -1,0 +1,53 @@
+.class Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/preference/Preference$OnPreferenceChangeListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController;->onStart()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController;
+
+
+# direct methods
+.method public constructor <init>(Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController$1;->this$0:Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onPreferenceChange(Landroidx/preference/Preference;Ljava/lang/Object;)Z
+    .locals 0
+
+    check-cast p2, Ljava/lang/Boolean;
+
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    iget-object p0, p0, Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController$1;->this$0:Lcom/oplus/settings/feature/accounts/controller/OplusMultiUserSwitchPreferenceController;
+
+    invoke-virtual {p0, p1}, Lcom/android/settings/users/MultiUserSwitchBarController;->onSwitchToggled(Z)Z
+
+    move-result p0
+
+    return p0
+.end method

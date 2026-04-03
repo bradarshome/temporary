@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_oman_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/regulatory_image_oman_top" android:layout_centerHorizontal="true" />
+    <View android:id="@id/line" android:background="#000000" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginTop="25.0dp" android:layout_marginBottom="23.0dp" android:layout_below="@id/img_oman_top" android:layout_marginStart="@dimen/regulatory_item_padding" android:layout_marginEnd="@dimen/regulatory_item_padding" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/line" android:layoutDirection="ltr" android:layout_marginStart="@dimen/regulatory_item_padding" android:layout_marginEnd="@dimen/regulatory_item_padding">
+        <ImageView android:id="@id/img_oman_left_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/regulatory_image_oman_bottom_left" android:layout_centerVertical="true" android:paddingStart="20.5dp" android:layout_marginStart="@dimen/regulatory_item_padding" />
+        <LinearLayout android:orientation="vertical" android:background="@drawable/regulatory_image_oman_bg" android:layout_width="132.0dp" android:layout_height="28.0dp" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/img_oman_left_bottom">
+            <com.coui.appcompat.textview.COUITextView android:textSize="10.0sp" android:textColor="#000000" android:layout_gravity="center_horizontal" android:id="@id/txt_oman_tra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TRA" />
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.coui.appcompat.textview.COUITextView android:textSize="8.599976sp" android:textColor="#000000" android:id="@id/txt_oman_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TRA/TA-G/" />
+                <com.coui.appcompat.textview.COUITextView android:textSize="8.599976sp" android:textColor="#000000" android:id="@id/txt_oman_number" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

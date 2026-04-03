@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/android/settings/deviceinfo/simstatus/p;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Consumer;
+
+
+# instance fields
+.field public final synthetic a:Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/android/settings/deviceinfo/simstatus/p;->a:Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final accept(Ljava/lang/Object;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/deviceinfo/simstatus/p;->a:Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;
+
+    check-cast p1, Landroid/telephony/SubscriptionInfo;
+
+    invoke-static {p0, p1}, Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;->a(Lcom/android/settings/deviceinfo/simstatus/SlotSimStatus;Landroid/telephony/SubscriptionInfo;)V
+
+    return-void
+.end method

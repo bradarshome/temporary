@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/oplus_font_size_12" android:textColor="@color/coui_preference_title_color" android:ellipsize="end" android:gravity="center_vertical" android:background="@drawable/coui_preference_bg_selector" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="?android:listPreferredItemHeightSmall" android:singleLine="false" android:textDirection="locale" android:paddingStart="@dimen/list_item_divider_left_margin" android:paddingEnd="@dimen/list_item_divider_right_margin" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

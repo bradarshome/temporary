@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="horizontal" android:id="@id/coui_preference" android:background="@drawable/coui_preference_bg_selector" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16.0dp" android:layout_marginVertical="12.0dp" style="@style/COUIPreferenceTitleStyle" />
+    <LinearLayout android:gravity="end|center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/linear" android:paddingTop="@dimen/dimen_12" android:paddingBottom="@dimen/dimen_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_gravity="end|center" android:id="@id/text_wired_charging" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textEnd" style="@style/TextAppearance.COUI.List.Assignment.End" />
+        <TextView android:layout_gravity="end|center" android:id="@id/text_wireless_charging" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textEnd" style="@style/TextAppearance.COUI.List.Assignment.End" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

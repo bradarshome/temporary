@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dp" android:width="64.0dp" android:viewportWidth="64.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#00000000" android:pathData="M7.94,0.6L56.06,0.6A3.34,3.34 0,0 1,59.4 3.94L59.4,36.06A3.34,3.34 0,0 1,56.06 39.4L7.94,39.4A3.34,3.34 0,0 1,4.6 36.06L4.6,3.94A3.34,3.34 0,0 1,7.94 0.6z" android:strokeColor="#666666" android:strokeWidth="0.8" />
+    <path android:fillColor="#404040" android:pathData="M7.94,1L56.06,1A2.94,2.94 0,0 1,59 3.94L59,36.06A2.94,2.94 0,0 1,56.06 39L7.94,39A2.94,2.94 0,0 1,5 36.06L5,3.94A2.94,2.94 0,0 1,7.94 1z" />
+    <path android:fillColor="#666666" android:pathData="M13,9L15,9A1,1 0,0 1,16 10L16,12A1,1 0,0 1,15 13L13,13A1,1 0,0 1,12 12L12,10A1,1 0,0 1,13 9z" />
+    <path android:fillColor="#666666" android:pathData="M17.5,9L52.5,9A0.5,0.5 0,0 1,53 9.5L53,9.5A0.5,0.5 0,0 1,52.5 10L17.5,10A0.5,0.5 0,0 1,17 9.5L17,9.5A0.5,0.5 0,0 1,17.5 9z" />
+    <path android:fillColor="#666666" android:pathData="M17.5,11.4L52.5,11.4A0.5,0.5 0,0 1,53 11.9L53,11.9A0.5,0.5 0,0 1,52.5 12.4L17.5,12.4A0.5,0.5 0,0 1,17 11.9L17,11.9A0.5,0.5 0,0 1,17.5 11.4z" />
+    <path android:fillColor="#666666" android:pathData="M13,15L15,15A1,1 0,0 1,16 16L16,18A1,1 0,0 1,15 19L13,19A1,1 0,0 1,12 18L12,16A1,1 0,0 1,13 15z" />
+    <path android:fillColor="#666666" android:pathData="M17.5,15L52.5,15A0.5,0.5 0,0 1,53 15.5L53,15.5A0.5,0.5 0,0 1,52.5 16L17.5,16A0.5,0.5 0,0 1,17 15.5L17,15.5A0.5,0.5 0,0 1,17.5 15z" />
+    <path android:fillColor="#666666" android:pathData="M17.5,17.4L52.5,17.4A0.5,0.5 0,0 1,53 17.9L53,17.9A0.5,0.5 0,0 1,52.5 18.4L17.5,18.4A0.5,0.5 0,0 1,17 17.9L17,17.9A0.5,0.5 0,0 1,17.5 17.4z" />
+    <path android:fillColor="#666666" android:pathData="M12.031,22.715L52.912,22.715A1.5,1.5 0,0 1,54.412 24.215L54.412,33.429A1.5,1.5 0,0 1,52.912 34.929L12.031,34.929A1.5,1.5 0,0 1,10.531 33.429L10.531,24.215A1.5,1.5 0,0 1,12.031 22.715z" />
+</vector>

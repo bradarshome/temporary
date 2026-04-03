@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="GuidePanelConstraintLayoutStyle">
+        <item name="android:background">@drawable/coui_panel_bg_with_corner</item>
+        <item name="android:backgroundTint">@color/flexible_guide_layout_bg_color</item>
+    </style>
+    <style name="GuidePanelConstraintLayoutTabletPsStyle">
+        <item name="android:background">@drawable/coui_panel_bg_with_corner</item>
+        <item name="android:backgroundTint">?couiColorBackgroundElevated</item>
+    </style>
+</resources>

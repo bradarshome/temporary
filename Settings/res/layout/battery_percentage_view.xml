@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/status_battery_percentage_text_size" android:textColor="?couiColorPrimaryNeutral" android:gravity="start|center" android:layout_gravity="center_vertical" android:id="@id/battery_percentage_view" android:paddingBottom="@dimen/status_battery_percentage_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/dimen_32" android:text="100%" android:singleLine="true" android:alpha="0.85" android:fontFamily="SysSans-No-Regular" android:textFontWeight="400"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/ll_music_preview" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="12.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_vertical" android:id="@id/lottie_music_preview" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/spatial_audio_preview_icon" android:scaleType="centerCrop" app:lottie_autoPlay="true" app:lottie_loop="true" />
+    <TextView android:textColor="?couiColorPrimaryNeutral" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_music_preview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/spatial_audio_music_preview_on" android:maxLines="1" android:layout_marginStart="4.0dp" style="@style/couiTextAppearanceButton" />
+</LinearLayout>

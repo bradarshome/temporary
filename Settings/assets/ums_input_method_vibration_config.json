@@ -1,0 +1,20 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877215",
+    "id": "536877215",
+    "type": "apk",
+    "name": "open_input_method_key_vibration",
+    "icons": "",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "我是一个APK软件包，提供用户不可见的服务。包含打开打开输入法按键触感的能力，适用于语音类的入口。"
+  },
+  "intent": {
+  },
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_input_method_vibration.json"
+  }
+}

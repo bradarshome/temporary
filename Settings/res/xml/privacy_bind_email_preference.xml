@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/privacy_bind_email"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.android.settings.applications.SpacePreference android:layout_height="33.0dp" android:key="bind_email_space" />
+    <com.oplus.settings.widget.preference.EmailInputPreferenceCategory android:key="email_input" />
+</PreferenceScreen>

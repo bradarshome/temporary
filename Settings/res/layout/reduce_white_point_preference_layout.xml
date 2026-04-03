@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/content_volume" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.textview.COUITextView android:textSize="14.0sp" android:gravity="end" android:id="@id/point_percentage" android:layout_width="30.0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" style="@style/TextAppearance.COUI.Preference.Summary" />
+        <com.oplus.settings.widget.SettingsSeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:hapticFeedbackEnabled="false" android:layout_toStartOf="@id/point_percentage" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

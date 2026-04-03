@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/compatible_mode" android:key="compatible_mode_page_title" app:keywords="@string/compatible_mode"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.display.compatible.CompatibleLottiePreference android:layout="@layout/compatible_preference_layout" android:selectable="false" android:key="compatible_mode_guide_pic" app:isPreferenceVisible="true" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/preference_category_title_display_ratio_list" android:key="compatible_mode_support_app_list" app:isFirstCategory="false" />
+    <Preference android:layout="@layout/my_loading_container" android:selectable="false" android:key="compatible_mode_loading_container" app:isPreferenceVisible="true" />
+</PreferenceScreen>

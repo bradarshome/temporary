@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/folded_lock_mode_title" android:key="parallel_world_page_title" app:keywords="@string/folded_lock_mode_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:layout="@layout/folded_detail_preference_title_layout" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="folded_detail_app_list" />
+</PreferenceScreen>

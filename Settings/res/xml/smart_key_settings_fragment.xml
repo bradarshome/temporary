@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/smart_key_title_master"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.smartkey.SmartKeyAnimationPreference android:selectable="false" android:key="smart_key_animation" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/smart_key_title_master" android:key="smart_key_master" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/smart_key_operate" android:key="smart_key_category">
+        <com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference android:layout="@layout/coui_switch_with_divider_preference" android:title="@string/smart_key_touch_power" android:key="smart_touch_power_key" android:fragment="com.oplus.settings.feature.smartkey.SmartKeyChooseFragment">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.SMART_KEY_TOUCH" />
+        </com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference>
+        <com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference android:layout="@layout/coui_switch_with_divider_preference" android:title="@string/smart_key_press_power" android:key="smart_press_power_key" android:fragment="com.oplus.settings.feature.smartkey.SmartKeyChooseFragment">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.SMART_KEY_PRESS" />
+        </com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference>
+        <com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference android:layout="@layout/coui_switch_with_divider_preference" android:title="@string/smart_key_slide_power" android:key="smart_slide_power_key" android:fragment="com.oplus.settings.feature.smartkey.SmartKeySlideFragment">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.SMART_KEY_SLIDE" />
+        </com.oplus.settings.feature.smartkey.SmartKeySwitchWithDividerPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/long_press_power_button" android:key="long_press_power_button" android:order="20" android:fragment="com.oplus.settings.feature.convenient.LongPressPowerButtonSettingsFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

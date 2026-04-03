@@ -1,0 +1,156 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000511",
+      "key": "com.android.settings.set_use_button_or_gesture",
+      "name": "使用按钮或手势",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍按钮",
+        "使用按钮或手势"
+      ],
+      "description": "\u003c使用按钮或手势\u003e属于\u003c枚举调节\u003e类设置项，\u003c使用按钮或手势\u003e是\u003c使用按钮或手势\u003e设置项的一个具体操作指令，主要用于该功能打开后，可自定义快捷启用按钮或手势",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "use_button_or_gesture"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "button_or_gesture_type",
+            "type": "string",
+            "required": false,
+            "description": "使用按钮或手势类型，取值限定值为[button,gesture]，可缺失",
+            "name": "使用按钮或手势"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000512",
+      "key": "com.android.settings.set_accessibility_button_size",
+      "name": "设置无障碍按钮大小",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍按钮",
+        "大小"
+      ],
+      "description": "\u003c大小\u003e属于\u003c枚举调节\u003e类设置项，\u003c设置无障碍按钮大小\u003e是\u003c大小\u003e设置项的一个具体操作指令，主要用于该功能打开后，可自定义快捷启用按钮大小",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_accessibility_button_size"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "button_size_type",
+            "type": "string",
+            "required": false,
+            "description": "大小类型，取值限定值为[大,小]，可缺失",
+            "name": "无障碍按钮大小"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000514",
+      "key": "com.android.settings.open_fade_when_not_use",
+      "name": "开启未使用时淡化",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍按钮",
+        "未使用时淡化"
+      ],
+      "description": "\u003c未使用时淡化\u003e属于\u003c开关\u003e类设置项，\u003c开启未使用时淡化\u003e是\u003c未使用时淡化\u003e设置项的一个具体操作指令，主要用于该功能打开后，可自定义快捷启用按钮在未使用时淡化",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_fade_when_not_use"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000515",
+      "key": "com.android.settings.close_fade_when_not_use",
+      "name": "关闭未使用时淡化",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍按钮",
+        "未使用时淡化"
+      ],
+      "description": "\u003c未使用时淡化\u003e属于\u003c开关\u003e类设置项，\u003c关闭未使用时淡化\u003e是\u003c未使用时淡化\u003e设置项的一个具体操作指令，主要用于该功能关闭后，可自定义快捷启用按钮在未使用时无法淡化",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_fade_when_not_use"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000516",
+      "key": "com.android.settings.set_transparency_when_not_use",
+      "name": "设置未使用时的透明度",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "无障碍按钮",
+        "未使用时的透明度"
+      ],
+      "description": "\u003c未使用时的透明度\u003e属于\u003c连续数值调节\u003e类设置项，\u003c设置未使用时的透明度\u003e是\u003c未使用时的透明度\u003e设置项的一个具体操作指令，主要用于该功能打开后，可自定义快捷启用按钮在未使用时，淡化程度",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "transparency_when_not_use"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "transparency_per_value",
+            "type": "int32",
+            "required": false,
+            "description": "未使用时的透明度数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "透明度百分比"
+          }
+        ]
+      }
+    }
+  ]
+}

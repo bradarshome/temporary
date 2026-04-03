@@ -1,0 +1,88 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000556",
+      "key": "com.android.settings.open_dual_clock",
+      "name": "打开双时钟",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "日期和时间",
+        "双时钟"
+      ],
+      "description": "\u003c双时钟\u003e属于\u003c开关\u003e类设置项，\u003c打开双时钟\u003e是\u003c双时钟\u003e设置项的一个具体操作指令，主要用于在时钟插件上展示双城时间天气信息",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_dual_clock"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000557",
+      "key": "com.android.settings.close_dual_clock",
+      "name": "关闭双时钟",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "日期和时间",
+        "双时钟"
+      ],
+      "description": "\u003c双时钟\u003e属于\u003c开关\u003e类设置项，\u003c关闭双时钟\u003e是\u003c双时钟\u003e设置项的一个具体操作指令，主要用于在时钟插件上不展示双城时间天气信息",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_dual_clock"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000558",
+      "key": "com.android.settings.set_dual_clock_position",
+      "name": "设置双时钟展示位置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "日期和时间",
+        "在以下位置显示双时钟"
+      ],
+      "description": "\u003c在以下位置显示双时钟\u003e属于\u003c选择\u003e类设置项，\u003c设置双时钟展示位置\u003e是\u003c在以下位置显示双时钟\u003e设置项的一个具体操作指令，主要用于选择双时钟展示位置：桌面/锁屏/桌面 \u0026锁屏",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_dual_clock_position"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "dual_clock_position_value",
+            "type": "string",
+            "required": false,
+            "description": "在以下位置显示双时钟类型，取值限定值为[锁屏,时钟桌面插件,锁屏与时钟桌面插件]，可缺失",
+            "name": "双时钟展示位置"
+          }
+        ]
+      }
+    }
+  ]
+}

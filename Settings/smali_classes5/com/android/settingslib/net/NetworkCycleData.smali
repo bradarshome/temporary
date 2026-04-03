@@ -1,0 +1,79 @@
+.class public Lcom/android/settingslib/net/NetworkCycleData;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/settingslib/net/NetworkCycleData$Builder;
+    }
+.end annotation
+
+
+# instance fields
+.field private mEndTime:J
+
+.field private mStartTime:J
+
+.field private mTotalUsage:J
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic a(Lcom/android/settingslib/net/NetworkCycleData;J)V
+    .locals 0
+
+    iput-wide p1, p0, Lcom/android/settingslib/net/NetworkCycleData;->mEndTime:J
+
+    return-void
+.end method
+
+.method public static bridge synthetic b(Lcom/android/settingslib/net/NetworkCycleData;J)V
+    .locals 0
+
+    iput-wide p1, p0, Lcom/android/settingslib/net/NetworkCycleData;->mStartTime:J
+
+    return-void
+.end method
+
+.method public static bridge synthetic c(Lcom/android/settingslib/net/NetworkCycleData;J)V
+    .locals 0
+
+    iput-wide p1, p0, Lcom/android/settingslib/net/NetworkCycleData;->mTotalUsage:J
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getEndTime()J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/android/settingslib/net/NetworkCycleData;->mEndTime:J
+
+    return-wide v0
+.end method
+
+.method public getStartTime()J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/android/settingslib/net/NetworkCycleData;->mStartTime:J
+
+    return-wide v0
+.end method
+
+.method public getTotalUsage()J
+    .locals 2
+
+    iget-wide v0, p0, Lcom/android/settingslib/net/NetworkCycleData;->mTotalUsage:J
+
+    return-wide v0
+.end method

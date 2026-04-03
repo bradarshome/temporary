@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oplus_swipe_up_down_on_the_page" android:key="key_trackpad_page_motion_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_trackpad_page_motion_category" app:isFirstCategory="true">
+        <com.oplus.settings.feature.othersettings.trackpad.TrackpadPageMotionPreference android:key="key_trackpad_page_motion_set" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

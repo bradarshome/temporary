@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/navigation_choose_lock_pattern_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.android.internal.widget.LinearLayoutWithDefaultTouchRecepient android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/topLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/quick_setup_pwd_title" />
+        <Space android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <com.coui.appcompat.lockview.COUILockPatternView android:id="@id/lockPattern" android:layout_marginTop="@dimen/quick_setup_keyboard_margin_top" android:layout_marginBottom="@dimen/quick_setup_keyboard_margin_top" style="@style/SettingsLockPatternStyle" />
+        <include layout="@layout/quick_setup_pwd_root" />
+    </com.android.internal.widget.LinearLayoutWithDefaultTouchRecepient>
+</androidx.constraintlayout.widget.ConstraintLayout>

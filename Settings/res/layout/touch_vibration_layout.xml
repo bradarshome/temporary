@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/touch_vibration_layout_padding_start" android:paddingEnd="@dimen/touch_vibration_layout_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/touch_vibration_layout_padding_top" android:paddingBottom="@dimen/touch_vibration_layout_padding_bottom" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/haptic_feed_strength" android:paddingStart="@dimen/touch_vibration_title_padding_start" android:paddingEnd="@dimen/touch_vibration_title_padding_end" style="@style/COUIPreferenceTitleStyle" />
+        <com.oplus.settings.widget.SettingsSeekBar android:id="@id/touch_vibration_seek_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:hapticFeedbackEnabled="false" />
+    </LinearLayout>
+    <View android:id="@id/divide" android:background="?couiColorDivider" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/divider_background_height" android:layout_marginStart="@dimen/touch_vibration_divide_margin" android:layout_marginEnd="@dimen/touch_vibration_divide_margin" android:forceDarkAllowed="false" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

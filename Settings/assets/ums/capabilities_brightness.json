@@ -1,0 +1,138 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1002653",
+      "key": "com.android.settings.open_auto_brightness_page",
+      "packageName": "com.android.settings",
+      "name": "打开自动亮度调节设置页",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "自动亮度调节"
+      ],
+      "description": "自动亮度调节属于页面类设置项，主要功能是可以帮助用户根据环境光线自动调整手机屏幕亮度，提升视觉舒适度并节省电池续航。在系统功能中，自动亮度调节通过获取手机光线传感器所采集的环境光线数据，智能计算并调整至合适的屏幕亮度，让用户在各种光线条件下都能获得清晰且不刺眼的显示效果。同时，根据实际使用场景的亮度变化，自动亮度调节还能有效降低屏幕功耗，延长设备使用时间。。打开自动亮度调节设置页是自动亮度调节设置项的一个具体操作指令，主要用于跳转到自动亮度调节功能的设置页。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_auto_brightness_page"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1002654",
+      "key": "com.android.settings.increase_brightness",
+      "packageName": "com.android.settings",
+      "name": "调高屏幕亮度",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "亮度滑条等级"
+      ],
+      "description": "亮度滑条等级属于连续数值调节类设置项，主要功能是可以增强手机屏幕的亮度，让屏幕显示更加明亮和清晰。在手机系统功能中，调高亮度通常被定义为“调整屏幕亮度”的设置项。通过调整亮度，用户可以获得更好的视觉体验，适应不同的环境光线。。调高屏幕亮度是亮度滑条等级设置项的一个具体操作指令，主要用于调高当前的手机屏幕亮度。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "increase_brightness"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "brightness_value",
+            "type": "int32",
+            "required": false,
+            "description": "亮度滑条等级数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失。",
+            "name": "亮度条进度值",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1002655",
+      "key": "com.android.settings.decrease_brightness",
+      "packageName": "com.android.settings",
+      "name": "调低屏幕亮度",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "亮度滑条等级"
+      ],
+      "description": "亮度滑条等级属于连续数值调节类设置项，主要功能是可以减少手机屏幕的亮度，使屏幕显示更加柔和和舒适。在手机系统功能中，调低亮度通常被定义为“调整屏幕亮度”的设置项之一。可以在低光环境下使用，避免过高的屏幕亮度给用户眼睛带来的不适感。同时，也可以节约电池，延长手机使用时间。。调低屏幕亮度是亮度滑条等级设置项的一个具体操作指令，主要用于调低当前的手机屏幕亮度。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "decrease_brightness"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "brightness_value",
+            "type": "int32",
+            "required": false,
+            "description": "亮度滑条等级数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失。",
+            "name": "亮度条进度值",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1002656",
+      "key": "com.android.settings.set_brightness",
+      "packageName": "com.android.settings",
+      "name": "设置屏幕亮度",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "显示与亮度",
+        "亮度滑条等级"
+      ],
+      "description": "亮度滑条等级属于连续数值调节类设置项，主要功能是它可以帮助您根据环境光线和个人需求，轻松调整手机屏幕的亮度。在系统功能中，调节亮度的定义是通过改变屏幕发光元件的功率，实现改变屏幕整体亮度的目的，从而让用户在不同场景下获得更舒适的视觉体验。具体而言，调节亮度可以在保护您的眼睛、节省手机耗电、提高屏幕显示效果等方面发挥重要作用。。设置屏幕亮度是亮度滑条等级设置项的一个具体操作指令，主要用于根据需要调整当前的手机屏幕亮度。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_brightness"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "brightness_value",
+            "type": "int32",
+            "required": false,
+            "description": "亮度滑条等级数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失。",
+            "name": "亮度值",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000992",
+      "key": "com.android.settings.open_virtual_button_navigation_switch",
+      "name": "切换导航方式为虚拟按键",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "系统导航方式",
+        "虚拟按键"
+      ],
+      "description": "虚拟按键属于开关类设置项，主要功能是为一种在屏幕上显示虚拟按键，如返回键、主页键和多任务键的按键方式。这些按键可以根据用户的需求进行自定义和调整。切换导航方式为虚拟按键是虚拟按键设置项的一个具体操作指令，主要用于切换系统导航方式为：虚拟按键导航方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_virtual_button_navigation_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001157",
+      "key": "com.android.settings.close_mistouch_prevention_switch",
+      "name": "关闭全面屏手势防误触",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "系统导航方式",
+        "手势防误触"
+      ],
+      "description": "手势防误触属于开关类设置项，主要功能是是在用户使用的系统导航方式是【全面屏手势】时，容易在操作手机时误触全面屏手势的返回、多任务、home功能的情况下，此功能可以在一些全屏场景下规避误触。。关闭全面屏手势防误触是手势防误触设置项的一个具体操作指令，主要用于是关闭此功能，功能关闭后，所有手机界面的全面屏手势正常响应。。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_mistouch_prevention_switch"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001158",
+      "key": "com.android.settings.open_mistouch_prevention_switch",
+      "name": "打开全面屏手势防误触",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "系统导航方式",
+        "手势防误触"
+      ],
+      "description": "手势防误触属于开关类设置项，主要功能是是在用户使用的系统导航方式是【全面屏手势】时，容易在操作手机时误触全面屏手势的返回、多任务、home功能的情况下，此功能可以在一些全屏场景下规避误触。打开全面屏手势防误触是手势防误触设置项的一个具体操作指令，主要用于是开启此功能，功能开启后，部分全屏场景下，手势滑动2次才生效该设置项主要用以用户将系统的导航方式切换为【虚拟按键】。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_mistouch_prevention_switch",
+            "permission": ""
+          }
+        }
+      }
+    },
+    {
+      "id": "1001222",
+      "key": "com.android.settings.open_full_screen_gestures_switch",
+      "name": "切换导航方式为全面屏手势",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "系统导航方式",
+        "全面屏手势"
+      ],
+      "description": "全面屏手势属于开关类设置项，主要功能是是允许用户通过滑动手势来替代传统的虚拟按键，进行导航操作，如返回主页、查看最近任务等。切换导航方式为全面屏手势是全面屏手势设置项的一个具体操作指令，主要用于切换系统导航方式为：全面屏导航方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_full_screen_gestures_switch"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1002075",
+      "key": "com.android.settings.query_app_beauty_effects_settings",
+      "packageName": "com.android.settings",
+      "name": "查看应用美颜效果程度",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "视频通话美颜",
+        "应用美颜效果调节"
+      ],
+      "description": "应用美颜效果调节属于查看类设置项，主要功能是 用于查看应用美颜效果调节设置项的调节项状态。查看应用美颜效果程度是应用美颜效果调节设置项的一个具体操作指令，主要用于提供跳转至应用美颜效果调节设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_app_beauty_effects_settings"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "app_name",
+            "type": "string",
+            "required": false,
+            "description": "应用美颜效果调节类型，取值范围不定，可能为[【应用名称】需要从用户的Query中提取,查看对应应用的视频通话美颜效果设置]，可缺失。",
+            "name": "应用名称",
+            "askAnswer": ""
+          }
+        ]
+      }
+    }
+  ]
+}

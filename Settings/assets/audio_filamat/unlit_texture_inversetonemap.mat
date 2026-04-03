@@ -1,0 +1,32 @@
+material {
+    name : unlitTexture,
+    culling : none,
+    flipUV : false,
+    parameters : [
+        {
+            type : sampler2d,
+            name : mainTexture
+        },
+		{
+           type : float4,
+           name : fragmentColor
+        }
+    ],
+    requires : [
+        uv0
+    ],
+	blending : transparent,
+    shadingModel : unlit,
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        vec4 color = texture(materialParams_mainTexture, getUV0());
+		color.rgb = inverseTonemapSRGB(color.rgb);
+        // Compute pre-multiplied color
+        color.rgb *= color.a * color.a;
+		color.a *= 0.65;
+		material.baseColor = color * materialParams.fragmentColor;
+    }
+}

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="phone_language_category" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.language.CurrentLanguagesPreference android:key="current_language_list" />
+        <com.oplus.settings.widget.preference.FocusPreference android:icon="@drawable/ic_manager_language" android:title="@string/manage_languages" android:key="key_manage_languages" android:widgetLayout="@null" settings:coui_jump_mark="@null">
+            <intent android:targetPackage="com.android.settings" android:targetClass="com.oplus.settings.OplusSettingsActivity$ManageLanguageActivity" />
+        </com.oplus.settings.widget.preference.FocusPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/phone_region" android:key="phone_region_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:layout="@layout/coui_preference" android:title="@string/phone_region" android:key="phone_region" android:fragment="com.oplus.settings.feature.language.localepicker.RegionPickerFragment" settings:activity="com.oplus.settings.OplusSubSettings" settings:coui_jump_mark="@null" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:layout="@layout/coui_preference" android:title="@string/character_encoding" android:key="phone_encode" android:fragment="com.oplus.settings.feature.language.localepicker.EncodePicker" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/tai_lue_support_text" android:key="tai_lue_support" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/preference_region_format_example" android:title="@string/sample_text_title" android:key="key_region_example" settings:selectable="false" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="language_bottom_recommended" />
+</PreferenceScreen>

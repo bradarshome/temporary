@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:layout_width="wrap_content" android:layout_height="wrap_content" android:title="@string/dark_mode_switch_auto_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory> android:key="dark_mode_auto_toggle" 
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/dark_mode_switch_auto_settings" android:key="dark_mode_auto_toggle" settings:keywords="@string/keywords_dark_mode_auto_toggle" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dark_mode_timing_detail">
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/darkmode_open_from_sunset_to_sunrise" android:key="dark_mode_open_sunset_to_sunrise" settings:keywords="@string/keywords_darkmode_open_from_sunset_to_sunrise" />
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/darkmode_user_definded_time" android:key="dark_mode_open_custom" settings:keywords="@string/keywords_darkmode_user_definded_time" />
+        <com.oplus.settings.feature.display.darkmodewidget.DarkModeSettingTimePreference android:key="dark_mode_widget_time_settings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/dimen_16" />
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:selectable="false" android:key="dark_mode_switch_hint" android:summary="@string/dark_mode_ui_night_mode_auto_hint" />
+</PreferenceScreen>

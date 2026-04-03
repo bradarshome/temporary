@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d วันที่แล้ว</item>
+        <item quantity="other">%d วันที่แล้ว</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d นาทีที่แล้ว</item>
+        <item quantity="other">%d นาทีที่แล้ว</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d ปีที่แล้ว</item>
+        <item quantity="other">%d ปีที่แล้ว</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">ชิปเพื่อความปลอดภัย</item>
+        <item quantity="other">ชิปเพื่อความปลอดภัย</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">การปกป้องความเป็นส่วนตัวได้ปกป้องข้อมูลของคุณ %1$d ครั้ง</item>
+        <item quantity="other">การปกป้องความเป็นส่วนตัวได้ปกป้องข้อมูลของคุณ %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d ครั้ง</item>
+        <item quantity="other">%1$d ครั้ง</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d ถูกเลือกไว้</item>
+        <item quantity="other">%d ถูกเลือกไว้</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">ระบบจะจับภาพหน้าจอที่มีรายงานข้อผิดพลาดในอีก %1$d วินาที</item>
+        <item quantity="other">ระบบจะจับภาพหน้าจอที่มีรายงานข้อผิดพลาดในอีก %1$d วินาที</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d ชื่อผู้ใช้และรหัสผ่านถูกบันทึกไว้ใน รหัสผ่าน</item>
+        <item quantity="other">%d ชื่อผู้ใช้และรหัสผ่านถูกบันทึกไว้ใน รหัสผ่าน</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">หน้า %1$d จาก %2$d</item>
+        <item quantity="other">หน้า %1$d จาก %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">ลองอีกครั้งหลังผ่านไป %d วินาที</item>
+        <item quantity="other">ลองอีกครั้งหลังผ่านไป %d วินาที</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 ครั้ง</item>
+        <item quantity="other">%s ครั้ง</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 ชม.</item>
+        <item quantity="other">%s ชม.</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 นาที</item>
+        <item quantity="other">%s นาที</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 วินาที</item>
+        <item quantity="other">%s วินาที</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">ให้สิทธิ์แล้ว %1$d รายการ</item>
+        <item quantity="other">ให้สิทธิ์แล้ว %1$d รายการ</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s ครั้ง</item>
+        <item quantity="other">%s ครั้ง</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">แอพ %s รายการ</item>
+        <item quantity="other">แอป %s รายการ</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 นาที</item>
+        <item quantity="other">%s นาที</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s วินาที</item>
+        <item quantity="other">%s วินาที</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">รหัสผ่านเดิมไม่สามารถนำมาใช้รีเซ็ตได้หลังจากป้อนรหัสผ่านผิด %1$d ครั้ง</item>
+        <item quantity="other">รหัสผ่านเดิมไม่สามารถนำมาใช้รีเซ็ตได้หลังจากป้อนรหัสผ่านผิด %d ครั้ง</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">มีเอเจนต์ความน่าเชื่อถือ 1 รายการ</item>
+        <item quantity="other">มีเอเจนต์ความน่าเชื่อถือ %d รายการ</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 แอพได้ใช้หน่วยความจำในช่วง %2$s ที่ผ่านมา</item>
+        <item quantity="other">แอพจำนวน %1$d ได้ใช้หน่วยความจำในช่วง %2$s ที่ผ่านมา</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">หากคุณป้อนรหัสผ่านใหม่ผิดถึง 5 ครั้ง คุณยังสามารถใช้รหัสผ่านเดิมเพื่อรีเซ็ตรหัสผ่านใหม่ได้เป็นเวลาอีก %1$d ชั่วโมง %2$d นาที</item>
+        <item quantity="other">หากคุณป้อนรหัสผ่านใหม่ผิดถึง 5 ครั้ง คุณยังสามารถใช้รหัสผ่านเดิมเพื่อรีเซ็ตรหัสผ่านใหม่ได้เป็นเวลาอีก %1$d ชั่วโมง %2$d นาที</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">รหัสผ่านไม่ถูกต้อง ลองได้อีก %1$d ครั้ง</item>
+        <item quantity="other">รหัสผ่านไม่ถูกต้อง ลองได้อีก %d ครั้ง</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d รายการสามารถปรับค่าให้เหมาะสมสูงสุดได้</item>
+        <item quantity="other">%1$d รายการสามารถปรับค่าให้เหมาะสมสูงสุดได้</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">มี %1$d แอปที่มีสิทธิ์ที่ไม่จำเป็น</item>
+        <item quantity="other">มี %1$d แอปที่มีสิทธิ์ที่ไม่จำเป็น</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">คำตอบไม่ถูกต้อง ลองได้อีก %1$d ครั้ง</item>
+        <item quantity="other">คำตอบไม่ถูกต้อง ลองได้อีก %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">ลองอีกครั้งในอีก %d นาที</item>
+        <item quantity="other">โปรดลองอีกครั้งในอีก %d นาที</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">ลองอีกครั้งหลังผ่านไป %d วินาที</item>
+        <item quantity="other">ลองอีกครั้งหลังผ่านไป %d วินาที</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">การแจ้งเตือนใหม่ %d รายการ</item>
+        <item quantity="other">การแจ้งเตือนใหม่ %d รายการ</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">ลองอีกครั้งใน %d วินาที</item>
+        <item quantity="other">ลองอีกครั้งใน %d วินาที</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">ปิดแอพแล้ว %1$d แอพ, เพิ่มพื้นที่ว่างแล้ว %2$.2f MB</item>
+        <item quantity="other">ปิดแอพแล้ว %1$d แอพ, เพิ่มพื้นที่ว่างแล้ว %2$.2f MB</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">ล็อกไว้ %1$d แอพ</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">ระงับแล้ว %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">%1$d สาย</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">ข้อความ SMS %1$d ข้อความ</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">ระบุหมายเลขแล้ว %1$d หมายเลข</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">การชำระเงิน %1$d ที่ได้รับการคุ้มครอง</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">ระงับแล้ว %1$d ครั้ง</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">ป้องกันข้อมูลส่วนตัวแล้ว %1$d รายการ</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">ระงับสถานีฐาน Pseudo แล้ว %1$d สถานี</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d รายการสามารถปรับค่าให้เหมาะสมสูงสุดได้</item>
+        <item quantity="other">%1$d รายการสามารถปรับค่าให้เหมาะสมสูงสุดได้</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">คุณกำลังจะได้เป็นนักพัฒนาซอฟต์แวร์ในอีก %1$d ขั้นตอน</item>
+        <item quantity="other">คุณกำลังจะได้เป็นนักพัฒนาซอฟต์แวร์ในอีก %1$d ขั้นตอน</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">ให้สิทธิ์แล้ว %1$d แอพ</item>
+        <item quantity="other">ให้สิทธิ์แล้ว %1$d แอพ</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d แอป เปิดอยู่</item>
+        <item quantity="other">แอป %1$d รายการเปิดอยู่</item>
+    </plurals>
+</resources>

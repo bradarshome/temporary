@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android"> xmlns:settings="http://schemas.android.com/apk/res-auto" 
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="question_list" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="question_customize">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/privacy_question_select_customize" android:key="privacy_question_customize" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIBottomPreference />
+</PreferenceScreen>

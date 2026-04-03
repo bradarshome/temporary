@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">بىخەتەر ئۆزەك</item>
+        <item quantity="other">بىخەتەر ئۆزەك</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">مەخپىيەتلىك قوغدىغۇچى %1$d قېتىم قوغدىدى.</item>
+        <item quantity="other">مەخپىيەتلىك قوغدىغۇچى %1$d قېتىم قوغدىدى.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d قېتىم</item>
+        <item quantity="other">%1$d قېتىم</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d تۈر تاللاندى</item>
+        <item quantity="other">%d تۈر تاللاندى</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">سىستېما ‪‎%1$d‬‪‎‬ سېكۇنتتىن كېيىن خاتالىق دوكلاتى رەسىمىنى كېسىدۇ.</item>
+        <item quantity="other">سىستېما ‪‎%1$d‬‪‎‬ سېكۇنتتىن كېيىن خاتالىق دوكلاتى رەسىمىنى كېسىدۇ.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">مەخپىي نومۇر دەپتىرىدە %d ئەپنىڭ ھېسابات ۋە مەخپىي نومۇرى ساقلانغان.</item>
+        <item quantity="other">مەخپىي نومۇر دەپتىرىدە %d ئەپنىڭ ھېسابات ۋە مەخپىي نومۇرى ساقلانغان.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%1$d - بەت، جەمئىي %2$d بەت</item>
+        <item quantity="other">%1$d - بەت، جەمئىي %2$d بەت</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">%d سېكۇنتتىن كېيىن ئەسلىگە كەلتۈرۈش</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن ئەسلىگە كەلتۈرۈش</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 قېتىم</item>
+        <item quantity="other">%s قېتىم</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 سائەت</item>
+        <item quantity="other">%s سائەت</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 مىنۇت</item>
+        <item quantity="other">%s مىنۇت</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 سېكۇنت</item>
+        <item quantity="other">%s سېكۇنت</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d ئىجازەتكە ئېرىشتى</item>
+        <item quantity="other">%1$d ئىجازەتكە ئېرىشتى</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s دانە</item>
+        <item quantity="other">%s دانە</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 مىنۇت</item>
+        <item quantity="other">‪‎%s‬‪‎‬ مىنۇت</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s سېكۇنت</item>
+        <item quantity="other">‪‎%s‬‪‎‬ سىكۇنت</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">%1$d قېتىم خاتا كىرگۈزگەندىن كېيىن كونا پارولنى ئىشلىتىپ قايتا تەڭشىگىلى بولمايدۇ</item>
+        <item quantity="other">%d قېتىم خاتا كىرگۈزگەندىن كېيىن كونا پارولنى ئىشلىتىپ قايتا تەڭشىگىلى بولمايدۇ</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 دانە ئىشەنچلىك ۋاكالەتچى يۈرۈۋاتىدۇ</item>
+        <item quantity="other">%d دانە ئىشەنچلىك ۋاكالەتچى يۈرۈۋاتىدۇ</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">‪‎%2$s‬‪‎‬ ئۆتكەن دە 1 ئەپ ساقلىغۇچنى ئىشلەتتى</item>
+        <item quantity="other">‪‎%2$s‬‪‎‬ئۆتكەندە ‪‎%1$d‬‪‎‬ ئەپ ساقلىغۇچنى ئىشلەتتى</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">كېيىنكى %1$d سائەت %2$d مىنۇت ئىچىدە، يېڭى پارولنى 5 قېتىم خاتا كىرگۈزگەندىن كېيىن، كونا پارولنى ئىشلىتىپ قايتا تەڭشەشكە بولىدۇ</item>
+        <item quantity="other">كېيىنكى %1$d سائەت %2$d مىنۇت ئىچىدە، يېڭى پارولنى 5 قېتىم خاتا كىرگۈزگەندىن كېيىن، كونا پارولنى ئىشلىتىپ قايتا تەڭشەشكە بولىدۇ</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">پارول خاتا، يەنە %1$d قېتىم كىرگۈزۈشكە بولىدۇ</item>
+        <item quantity="other">پارول خاتا، يەنە %d قېتىم كىرگۈزۈشكە بولىدۇ</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">‪‎%1$d‬ دانە ئەلالاشتۇرۇش تۈرى بار</item>
+        <item quantity="other">‪‎%1$d‬ دانە ئەلالاشتۇرۇش تۈرى بار</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d ئەپكە زىيادە ئىجازەت بېرىلگەن.</item>
+        <item quantity="other">%1$d ئەپكە زىيادە ئىجازەت بېرىلگەن.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">جاۋاب خاتا، يەنە %1$d قېتىم سىنىسىڭىز بولىدۇ</item>
+        <item quantity="other">جاۋاب خاتا، يەنە %1$d قېتىم سىنىسىڭىز بولىدۇ</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">%d مىنۇتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">%d مىنۇتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d يېڭى ئۇقتۇرۇش</item>
+        <item quantity="other">%d يېڭى ئۇقتۇرۇش</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+        <item quantity="other">%d سېكۇنتتىن كېيىن قايتا سىناڭ</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d پىروگرامما ئېتىلدى، %2$.2f MB ئىچكى ساقلىغۇچ بوشىتىلدى</item>
+        <item quantity="other">%1$d پىروگرامما ئېتىلدى، %2$.2f MB ئىچكى ساقلىغۇچ بوشىتىلدى</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d دانە ئەپنى شىفىرلاش</item>
+        <item quantity="other">%1$d دانە ئەپنى شىفىرلاش</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">%1$d قېتىم توسۇش</item>
+        <item quantity="other">%1$d قېتىم توسۇش</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d دانە تېلېفون</item>
+        <item quantity="other">%1$d دانە تېلېفون</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d دانە ئۇچۇر</item>
+        <item quantity="other">%1$d دانە ئۇچۇر</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">%1$d دانە نومۇرنى پەرقلەندۈرۈش</item>
+        <item quantity="other">%1$d دانە نومۇرنى پەرقلەندۈرۈش</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">%1$d قېتىملىق پۇل تۆلەش مەشغۇلاتىنى قوغداش</item>
+        <item quantity="other">%1$d قېتىملىق پۇل تۆلەش مەشغۇلاتىنى قوغداش</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">%1$d قېتىم توسۇش</item>
+        <item quantity="other">%1$d قېتىم توسۇش</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">%1$d دانە شەخسىي ئۇچۇر قوغدالدى</item>
+        <item quantity="other">%1$d دانە شەخسىي ئۇچۇر قوغدالدى</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">%1$d دانە ساختا بېكەتنى توسۇش</item>
+        <item quantity="other">%1$d دانە ساختا بېكەتنى توسۇش</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">‪‎%1$d‬ دانە ئەلالاشتۇرۇش تۈرى بار</item>
+        <item quantity="other">‪‎%1$d دانە ئەلالاشتۇرۇش تۈرى بار</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">ھازىر پەقەت %1$d قەدەملىك مەشغۇلاتنى ئىجرا قىلسىڭىزلا ئاچقۇچىلار ھالىتىگە كىرەلەيسىز.</item>
+        <item quantity="other">ھازىر پەقەت %1$d قەدەملىك مەشغۇلاتنى ئىجرا قىلسىڭىزلا ئاچقۇچىلار ھالىتىگە كىرەلەيسىز.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">%1$d ئەپكە ئىجازەت بېرىلدى</item>
+        <item quantity="other">%1$d ئەپكە ئىجازەت بېرىلدى</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d ئەپ قوزغىتىلغان</item>
+        <item quantity="other">%1$d ئەپ قوزغىتىلغان</item>
+    </plurals>
+</resources>

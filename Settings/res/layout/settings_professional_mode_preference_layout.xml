@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:coui="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PreferenceContent">
+        <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/COUIPreferenceTitleStyle" />
+    </RelativeLayout>
+    <com.coui.appcompat.rotateview.COUIRotateView android:id="@id/expand_list_item_indicator" android:focusable="false" android:clickable="false" android:layout_width="@dimen/expandable_list_item_size" android:layout_height="@dimen/expandable_list_item_size" android:src="@drawable/coui_line_arrow" android:layout_marginStart="@dimen/coui_preference_mark_margin_left" android:layout_marginEnd="-4.0dp" coui:supportRotateType="couiRotateAloneZ" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

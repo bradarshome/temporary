@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.feature.homepage.search.SearchNestedScrollView android:id="@id/search_history_scroll_View" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/dimen_16" android:layout_marginEnd="@dimen/dimen_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/search_history_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10" android:layout_marginBottom="@dimen/dimen_16">
+            <RelativeLayout android:id="@id/search_history_title_and_image" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/title_search_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/search_history" android:layout_alignParentStart="true" android:lineHeight="@dimen/dimen_24" style="@style/SearchViewStyle" />
+                <ImageView android:id="@id/search_delete_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_delete_new" android:layout_centerVertical="true" android:contentDescription="@string/search_clear_history" android:layout_marginEnd="@dimen/search_history_margin_end" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+            <com.coui.appcompat.chip.COUIChipGroup android:id="@id/search_history_chip_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12" app:chipSpacingVertical="@dimen/dimen_10" app:collapsedMaxRows="2" app:isCollapsable="true" app:isCollapsed="true" app:singleLine="false" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/search_recommend_panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_10" android:layout_marginBottom="@dimen/coui_list_to_ex_bottom_padding">
+            <TextView android:id="@id/search_recommend_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/search_recommend" android:lineHeight="@dimen/dimen_24" style="@style/SearchViewStyle" />
+            <com.oplus.settings.feature.homepage.search.SettingsSearchRecommendFlowLayout android:id="@id/search_recommend_flow_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_12" app:expandable="false" app:itemSpacing="@dimen/dimen_8" app:lineSpacing="@dimen/dimen_10" />
+        </LinearLayout>
+    </LinearLayout>
+</com.oplus.settings.feature.homepage.search.SearchNestedScrollView>

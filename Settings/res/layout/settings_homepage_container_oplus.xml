@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.HomePageCoordinatorLayout android:id="@id/settings_homepage_container" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/main_content_scrollable_container" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="false" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <FrameLayout android:id="@id/search_bg_mask_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/search_bg_mask" android:background="@color/coui_transparence" style="@style/BackgroundMaskStyle" />
+    </FrameLayout>
+    <com.oplus.settings.feature.homepage.search.AsyncViewStub android:id="@id/stub_search_result" android:inflatedId="@id/search_result_panel" android:layout_width="match_parent" android:layout_height="match_parent" app:layout="@layout/search_result_panel" />
+    <com.oplus.settings.feature.homepage.search.AsyncViewStub android:id="@id/stub_toolbar_layout" android:inflatedId="@id/toolbar_layout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout="@layout/homepage_toolbar" />
+    <com.oplus.settings.feature.homepage.search.AsyncViewStub android:id="@id/stub_ai_search_all_result_layout" android:inflatedId="@id/ai_search_all_result_layout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout="@layout/fragment_ai_search_result" />
+</com.oplus.settings.widget.HomePageCoordinatorLayout>

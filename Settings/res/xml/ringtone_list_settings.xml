@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:key="key_system_ringtone_list1" android:order="0" settings:isFirstCategory="true" settings:isPreferenceVisible="true" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:key="key_system_ringtone_list2" android:order="10" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:key="key_system_custom_made_ringtone_list" android:order="15" settings:isPreferenceVisible="false" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_weather_ringtone_category" android:order="20" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPagerFooterPreference android:key="weather_ringtone_tips_key" android:summary="@string/string_alert_description" android:order="30" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_dynamic_notification_sound_category" android:order="40" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:key="key_aquatic_ringtone_list1" android:order="50" settings:isFirstCategory="true" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:key="key_aquatic_ringtone_list2" android:order="60" settings:textAllCaps="false" settings:textDefaultTypeface="true" />
+</PreferenceScreen>

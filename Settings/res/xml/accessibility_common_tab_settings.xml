@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_settings" settings:keywords="@string/keywords_accessibility_settings_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/accessibility_category_convenient" android:key="convenient_category" settings:isFirstCategory="true" settings:keywords="@string/keywords_accessibility_category_convenient">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/accessibility_power_button_ends_call_title" android:key="toggle_power_button_ends_call_preference" android:summary="@string/oplus_call_power_button_ends_call_tips_settings" settings:keywords="@string/keywords_accessibility_power_button_ends_call_title" />
+        <com.oplus.settings.widget.preference.RestrictedJumpPreference android:persistent="false" android:key="@string/accessibility_component_accessibility_menu" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/accessibility_shortcut_software" android:key="accessibility_button_preference" android:fragment="com.oplus.settings.feature.accessibility.AccessibilityButtonFragment" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/accessibility_shortcut_on_lock_screen_title" android:key="accessibility_lock_screen_key" android:summary="@string/accessibility_shortcut_on_lock_screen_summary_new" android:fragment="com.oplus.settings.feature.accessibility.AccessibilityShortcutLockScreenFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/accessibility_category_more" android:key="user_installed_services_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/user_installed_services_category_title" android:key="accessibility_download_preference" android:fragment="com.oplus.settings.feature.accessibility.AccessibilityDownloadedSettings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

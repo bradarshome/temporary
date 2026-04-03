@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="24.0dp" android:width="24.0dp" android:drawable="@drawable/settings_device_name_ic_inner_new" android:top="0.0dp" android:start="0.0dp" />
+</layer-list>

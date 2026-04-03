@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/accessibility_shortcut_software" settings:keywords="@string/keywords_accessibility_shortcut_software"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="accessibility_button_preview_category" settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.EffectiveAnimationViewPreference android:persistent="false" android:selectable="false" android:key="accessibility_button_preview" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="accessibility_button_options_category">
+        <com.oplus.settings.widget.preference.OplusMenuPreference android:persistent="false" android:entries="@array/accessibility_button_location_selector_titles_oplus" android:title="@string/accessibility_button_location_title" android:key="accessibility_button_location" android:entryValues="@array/accessibility_button_location_selector_values" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.OplusMenuPreference android:persistent="false" android:entries="@array/accessibility_button_gesture_selector_titles" android:title="@string/accessibility_button_or_gesture_title" android:key="accessibility_button_or_gesture" android:entryValues="@array/accessibility_button_gesture_selector_values" settings:keywords="@string/keywords_accessibility_button_or_gesture_title" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.OplusMenuPreference android:persistent="false" android:entries="@array/accessibility_button_size_selector_titles" android:title="@string/accessibility_button_size_title" android:key="accessibility_button_size" android:entryValues="@array/accessibility_button_size_selector_values" settings:keywords="@string/keywords_accessibility_button_size_title" settings:showNormalColor="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/accessibility_floating_button_fade_title" android:key="accessibility_button_fade" android:summary="@string/accessibility_floating_button_fade_summary" settings:keywords="@string/keywords_accessibility_button_fade_title" />
+        <com.oplus.settings.widget.preference.OplusSeekBarPreference android:persistent="false" android:title="@string/accessibility_floating_button_opacity_title" android:key="accessibility_button_opacity" settings:keywords="@string/keywords_accessibility_button_opacity_title" settings:showPreferenceTitleStyle="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="footer_description">
+        <Preference android:persistent="false" android:layout="@layout/text_description_preference_oplus" android:selectable="false" android:key="accessibility_button_footer" android:summary="@string/accessibility_floating_button_description" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

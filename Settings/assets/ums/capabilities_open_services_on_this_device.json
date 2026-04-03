@@ -1,0 +1,27 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000950",
+      "key": "com.android.settings.open_services_on_this_device",
+      "name": "跳转到此设备上的服务",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "此设备上的服务"
+      ],
+      "description": "\u003c此设备上的服务\u003e属于\u003c页面\u003e类设置项，\u003c跳转到此设备上的服务\u003e是\u003c此设备上的服务\u003e设置项的一个具体操作指令，主要用于【此设备上的服务】是【页面跳转】类功能，该功能主要是【为用户提供一些Google服务和Google账号相关的设置功能】",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_services_on_this_device"
+          }
+        }
+      }
+    }
+  ]
+}

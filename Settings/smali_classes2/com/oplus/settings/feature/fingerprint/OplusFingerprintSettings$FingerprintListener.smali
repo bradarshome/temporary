@@ -1,0 +1,27 @@
+.class public interface abstract Lcom/oplus/settings/feature/fingerprint/OplusFingerprintSettings$FingerprintListener;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/oplus/settings/feature/fingerprint/OplusFingerprintSettings;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "FingerprintListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onFingerprintUpdated(Ljava/util/List;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Landroid/hardware/fingerprint/Fingerprint;",
+            ">;)V"
+        }
+    .end annotation
+.end method

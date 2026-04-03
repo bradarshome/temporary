@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen/regulatory_item_padding" android:paddingRight="@dimen/regulatory_item_padding" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@android:color/black" android:id="@id/manaus_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_88" android:text="@string/manaus_model" />
+    <TextView android:textSize="17.0sp" android:gravity="center_horizontal" android:id="@id/manaus_content" android:paddingTop="7.0dp" android:layout_marginTop="@dimen/regulatory_content_margin_top" android:text="@string/manaus_content" style="@style/RegulatoryTitleStyle" />
+    <TextView android:textSize="16.0sp" android:textColor="@android:color/black" android:id="@id/manaus_des" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="7.0dp" android:text="@string/manaus_des" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:key="osei_panel_preferencescreen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="osei_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/picture_quality_and_color_enhancement_new_title" android:key="osie_iris5_video_display_enhancement" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/hdr_video_highlight_mode_new" android:key="key_hdr_video_highlight_mode" android:summary="@string/hdr_video_highlight_mode_summary_new" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/high_refresh_rate_title_new" android:key="refresh_rate_high_new" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:enterFadeDuration="180" android:exitFadeDuration="360"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:antialias="true" android:shape="rectangle">
+            <corners android:bottomLeftRadius="?couiRoundCornerM" android:bottomRightRadius="?couiRoundCornerM" />
+            <solid android:color="?couiColorCardPressed" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:antialias="true" android:shape="rectangle">
+            <corners android:bottomLeftRadius="?couiRoundCornerM" android:bottomRightRadius="?couiRoundCornerM" />
+            <solid android:color="?couiColorCardPressed" />
+        </shape>
+    </item>
+    <item>
+        <shape android:antialias="true" android:shape="rectangle">
+            <corners android:bottomLeftRadius="?couiRoundCornerM" android:bottomRightRadius="?couiRoundCornerM" />
+            <solid android:color="?couiColorCard" />
+        </shape>
+    </item>
+</selector>

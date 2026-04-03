@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:layout_width="wrap_content" android:layout_height="wrap_content" android:title="@string/darkmode_settings" android:key="key_dark_mode_setting" settings:keywords="@string/keywords_darkmode_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <Preference android:layout="@layout/dark_mode_settings_color_style_title" android:selectable="false" android:key="dark_mode_title_color_style" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.feature.display.darkmode.ui.DarkModeStylePreference android:key="dark_mode_style_selector" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <Preference android:layout="@layout/dark_mode_settings_color_style_hint" android:selectable="false" android:key="dark_mode_hint_color_style" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/darkmode_wallpaper_darken" android:key="darkmode_wallpaper_darken" settings:keywords="@string/keywords_darkmode_wallpaper_darken" />
+        <com.coui.appcompat.preference.COUISwitchPreference android:title="@string/reduce_contrast_in_low_brightness" android:key="darkmode_auto_contrast_switch" android:summary="@string/dark_mode_self_adaption_summary2" settings:keywords="@string/keywords_reduce_contrast_in_low_brightness" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/third_app_title" android:key="darkmode_third_app" android:fragment="com.oplus.settings.feature.display.darkmode.ui.DarkModeApplicationManageFeature" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>> 
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:selectable="false" android:summary="@string/change_third_app_to_darkmode_hint" />
+</PreferenceScreen>

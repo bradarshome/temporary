@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/oplus/settings/privacy/a0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/oplus/settings/privacy/FaceUnlockLayout;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/oplus/settings/privacy/FaceUnlockLayout;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/oplus/settings/privacy/a0;->a:Lcom/oplus/settings/privacy/FaceUnlockLayout;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/oplus/settings/privacy/a0;->a:Lcom/oplus/settings/privacy/FaceUnlockLayout;
+
+    invoke-static {p0, p1}, Lcom/oplus/settings/privacy/FaceUnlockLayout;->a(Lcom/oplus/settings/privacy/FaceUnlockLayout;Landroid/view/View;)V
+
+    return-void
+.end method

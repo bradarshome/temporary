@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/header" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/app_frozen_text_size_25dp" android:textStyle="bold" android:textColor="@color/coui_preference_title_color_normal" android:gravity="start" android:layout_gravity="start" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_frozen_title" android:paddingStart="@dimen/app_frozen_question_item_padding" android:paddingEnd="@dimen/app_frozen_question_item_padding" />
+    <TextView android:textSize="@dimen/app_frozen_text_size_12dp" android:textColor="@color/coui_preference_secondary_text_color" android:gravity="start" android:layout_gravity="center_horizontal" android:id="@id/title_tip" android:paddingTop="@dimen/app_frozen_margin_top" android:paddingBottom="@dimen/common_category_top_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/app_frozen_details" android:paddingStart="@dimen/app_frozen_question_item_padding" android:paddingEnd="@dimen/app_frozen_question_item_padding" />
+</LinearLayout>

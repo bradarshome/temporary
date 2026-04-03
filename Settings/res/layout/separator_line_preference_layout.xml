@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="?couiColorCardBackground" android:paddingLeft="@dimen/coui_preference_card_margin_horizontal" android:paddingTop="@dimen/coui_list_card_head_or_tail_padding" android:paddingRight="@dimen/coui_preference_card_margin_horizontal" android:paddingBottom="@dimen/coui_list_card_head_or_tail_padding" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/coui_preference_card_margin_horizontal" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/separator_line_pref_color" android:layout_width="match_parent" android:layout_height="1.0px" />
+</FrameLayout>

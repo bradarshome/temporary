@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">সিকিউরিটি চিপ</item>
+        <item quantity="other">নিরাপত্তা চিপ</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">গোপনীয়তা রক্ষা %1$d বার আপনার তথ্যকে সুরক্ষা দিয়েছে।</item>
+        <item quantity="other">গোপনীয়তা রক্ষা %1$d বার আপনার তথ্যকে সুরক্ষা দিয়েছে।</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d বার</item>
+        <item quantity="other">%1$d বার</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d নির্বাচিত</item>
+        <item quantity="other">%d নির্বাচিত</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">%1$d সেকেন্ডের মধ্যে সিস্টেম ত্রুটির রিপোর্ট সংবলিত স্ক্রিনটি ধারণ করবে।</item>
+        <item quantity="other">%1$d সেকেন্ডের মধ্যে সিস্টেম ত্রুটির রিপোর্ট সংবলিত স্ক্রিনটি ধারণ করবে।</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%dপাসওয়ার্ডে ব্যবহারকারী নাম এবং পাসওয়ার্ডের জোড়া সংরক্ষণ করা আছে।</item>
+        <item quantity="other">%d ব্যবহারনাম এবং পাসওয়ার্ডের জোড়া সংরক্ষণ করা হয়েছে।</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">%2$d-এর %1$d পেজ</item>
+        <item quantity="other">%2$d-এর %1$d পেজ</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 বার</item>
+        <item quantity="other">%s বার</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">১ ঘন্টা</item>
+        <item quantity="other">%s ঘণ্টা</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">১ মি.</item>
+        <item quantity="other">%s মিনিট</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">১ সে.</item>
+        <item quantity="other">%s সেকেন্ড</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">%1$d টি অনুমতি দেয়া হয়েছে</item>
+        <item quantity="other">%1$d টি অনুমতি দেয়া হয়েছে</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s বার</item>
+        <item quantity="other">%s বার</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s টি অ্যাপ</item>
+        <item quantity="other">%s টি অ্যাপ</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">১ মি.</item>
+        <item quantity="other">%s মি.</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s সে.</item>
+        <item quantity="other">%s সে.</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">পুরাতন পাসওয়ার্ডটি %1$d টি ভুল প্রচেষ্টার পর পুনরায় সেট করার জন্য ব্যবহার করা যাবে না।</item>
+        <item quantity="other">পুরাতন পাসওয়ার্ডটি %d টি ভুল প্রচেষ্টার পর পুনরায় সেট করার জন্য ব্যবহার করা যাবে না।</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">১টি সক্রিয় বিশ্বস্ত এজেন্ট</item>
+        <item quantity="other">%dটি সক্রিয় বিশ্বস্ত এজেন্ট</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">গত %2$s১ অ্যাপ মেমোরি ব্যবহার করেছে</item>
+        <item quantity="other">%1$d অ্যাপ শেষ %2$s মেমোরি ব্যবহার করেছে</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">আপনি যদি আপনার নতুন পাসওয়ার্ডটি ৫ বার ভুলভাবে প্রবেশ করান, তাহলেও আপনি পরবর্তী %1$d ঘন্টা %2$d মি. পর্যন্ত এটি পুনরায় সেট করতে আপনার পুরাতন পাসওয়ার্ডটি ব্যবহার করতে পারবেন।</item>
+        <item quantity="other">আপনি যদি আপনার নতুন পাসওয়ার্ডটি ৫ বার ভুলভাবে প্রবেশ করান, তাহলেও আপনি পরবর্তী %1$d ঘন্টা %2$d মি. পর্যন্ত এটি পুনরায় সেট করতে আপনার পুরাতন পাসওয়ার্ডটি ব্যবহার করতে পারবেন।</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">ভুল পাসওয়ার্ড। %1$d টি প্রচেষ্টা বাকী আছে।</item>
+        <item quantity="other">ভুল পাসওয়ার্ড। %d টি প্রচেষ্টা বাকী আছে।</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">%1$d আইটেম অপটিমাইজ করা যাবে</item>
+        <item quantity="other">%1$d আইটেম অপটিমাইজ করা যাবে</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d টি অ্যাপের অপ্রয়োজনীয় অনুমতি রয়েছে।</item>
+        <item quantity="other">%1$d টি অ্যাপের অপ্রয়োজনীয় অনুমতি রয়েছে।</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">ভুল উত্তর। %1$d টি প্রচেষ্টা বাকি আছে।</item>
+        <item quantity="other">ভুল উত্তর। %1$d টি প্রচেষ্টা বাকি আছে।</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">%d মিনিটের মধ্যে আবার চেষ্টা করুন।</item>
+        <item quantity="other">%d মিনিটের মধ্যে আবার চেষ্টা করুন।</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ড পর আবার চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d নতুন নোটিফিকেশন</item>
+        <item quantity="other">%d নতুন নোটিফিকেশন</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">%d সেকেন্ডের মধ্যে পুনরায় চেষ্টা করুন</item>
+        <item quantity="other">%d সেকেন্ডের মধ্যে পুনরায় চেষ্টা করুন</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">%1$d অ্যাপ বন্ধ করা হয়েছে, %2$.2f এমবি খালি করা হয়েছে</item>
+        <item quantity="other">%1$d অ্যাপ বন্ধ করা হয়েছে, %2$.2f এমবি খালি করা হয়েছে</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$dটি অ্যাপ লক করা আছে</item>
+        <item quantity="other">%1$dটি অ্যাপ লক করা আছে</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">ব্লককৃত %1$d সময়</item>
+        <item quantity="other">ব্লককৃত %1$d সময়</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d কল</item>
+        <item quantity="other">%1$d কল</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d এসএমএস বার্তা</item>
+        <item quantity="other">%1$d এসএমএস বার্তা</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">চিহ্নিত %1$d নম্বর</item>
+        <item quantity="other">চিহ্নিত %1$d নম্বর</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">সুরক্ষিত %1$d পেমেন্ট</item>
+        <item quantity="other">সুরক্ষিত %1$d পেমেন্ট</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">ব্লককৃত %1$d সময়</item>
+        <item quantity="other">ব্লককৃত %1$d সময়</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">সুরক্ষিত %1$d আইটেম ব্যক্তিগত তথ্য</item>
+        <item quantity="other">সুরক্ষিত %1$d আইটেম ব্যক্তিগত তথ্য</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">ব্লককৃত %1$d ছদ্ম বেইজ স্টেশন</item>
+        <item quantity="other">ব্লককৃত %1$dছদ্ম বেইজ স্টেশন</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">%1$d আইটেম অপটিমাইজ করা যাবে</item>
+        <item quantity="other">%1$d আইটেম অপটিমাইজ করা যাবে</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">আপনি এখন একজন ডেভেলপার হওয়া থেকে %1$d ধাপ দূরে আছেন৷</item>
+        <item quantity="other">আপনি এখন একজন ডেভেলপার হওয়া থেকে %1$d ধাপ দূরে আছেন৷</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">%1$d টি অ্যাপকে অনুমতি প্রদান করা হয়েছে</item>
+        <item quantity="other">%1$d টি অ্যাপকে অনুমতি প্রদান করা হয়েছে</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d টি অ্যাপ চালু আছে</item>
+        <item quantity="other">%1$d টি অ্যাপ চালু আছে</item>
+    </plurals>
+</resources>

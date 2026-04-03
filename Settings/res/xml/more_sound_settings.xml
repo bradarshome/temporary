@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/more_settings_button_new" android:key="sounds_more_settings" settings:keywords="@string/keywords_location_more_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="ktv_loopback_category" android:order="0" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/camera_recording_equipment" android:key="sound_settings_default_sound_device" android:order="10" settings:keywords="@string/keywords_default_recording_equipment" settings:showNormalColor="true" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/mute_ringtone_with_headset_title_common" android:key="incoming_ringtone_mute" android:summary="@string/mute_ringtone_with_headset_summary_common" android:order="15" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/oplus_ktv_loopback_switch" android:key="ktv_loopback_support" android:summary="@string/oplus_ktv_loopback_summary_2" android:order="20" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/oplus_ktv_loopback_switch" android:key="ktv_loopback" android:summary="@string/oplus_ktv_loopback_switch_summer" android:order="30" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

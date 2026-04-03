@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/emergency_settings_preference_title_new" android:key="safety_and_emergency_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="0" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:key="more_emergency_settings" android:order="0" settings:controller="com.oplus.settings.feature.emergency.controller.OplusMoreSettingsPreferenceController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="emergency_safetyhub_category" android:order="10">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/emergency_gesture_screen_title" android:key="gesture_emergency_summary" android:order="100" android:fragment="com.android.settings.emergency.EmergencyGestureSettings" settings:controller="com.android.settings.emergency.EmergencyGestureEntrypointPreferenceController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="emergency_google_category" android:order="170" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="200">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/cell_broadcast_settings" android:key="app_and_notif_cell_broadcast_settings" android:order="200" settings:useAdminDisabledSummary="true">
+            <intent android:targetPackage="com.google.android.cellbroadcastreceiver" android:action="android.intent.action.MAIN" android:targetClass="com.android.cellbroadcastreceiver.CellBroadcastSettings" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

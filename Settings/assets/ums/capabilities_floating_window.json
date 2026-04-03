@@ -1,0 +1,29 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000555",
+      "key": "com.android.settings.open_floating_window_page",
+      "name": "打开悬浮窗页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "应用",
+        "特殊应用权限",
+        "悬浮窗"
+      ],
+      "description": "\u003c悬浮窗\u003e属于\u003c页面\u003e类设置项，\u003c打开悬浮窗页面\u003e是\u003c悬浮窗\u003e设置项的一个具体操作指令，主要用于可以设置各应用的悬浮窗权限，打开后，该应用即可使用悬浮窗功能",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_floating_window_page"
+          }
+        }
+      }
+    }
+  ]
+}

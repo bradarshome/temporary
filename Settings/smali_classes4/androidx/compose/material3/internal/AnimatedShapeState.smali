@@ -1,0 +1,633 @@
+.class public final Landroidx/compose/material3/internal/AnimatedShapeState;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation build Landroidx/compose/runtime/Stable;
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000D\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0010\u0007\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0007\n\u0002\u0018\u0002\n\u0002\u0008\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0007\u0008\u0001\u0018\u00002\u00020\u0001B\u001b\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u000c\u0010\u0004\u001a\u0008\u0012\u0004\u0012\u00020\u00060\u0005\u00a2\u0006\u0002\u0010\u0007J\u0016\u0010\u001f\u001a\u00020 2\u0006\u0010\u0002\u001a\u00020!H\u0086@\u00a2\u0006\u0002\u0010\"J$\u0010\u0008\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0014\u001a\u00020\u00152\u0008\u0008\u0002\u0010\u000c\u001a\u00020\r\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008#\u0010$J$\u0010\u000b\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0014\u001a\u00020\u00152\u0008\u0008\u0002\u0010\u000c\u001a\u00020\r\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008%\u0010$J$\u0010\u001d\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0014\u001a\u00020\u00152\u0008\u0008\u0002\u0010\u000c\u001a\u00020\r\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008&\u0010$J$\u0010\u001e\u001a\u00020\u00062\u0008\u0008\u0002\u0010\u0014\u001a\u00020\u00152\u0008\u0008\u0002\u0010\u000c\u001a\u00020\r\u00f8\u0001\u0000\u00a2\u0006\u0004\u0008\'\u0010$R\u001c\u0010\u0008\u001a\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u001c\u0010\u000b\u001a\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u001a\u0010\u000c\u001a\u00020\rX\u0086\u000e\u00a2\u0006\u000e\n\u0000\u001a\u0004\u0008\u000e\u0010\u000f\"\u0004\u0008\u0010\u0010\u0011R\u0011\u0010\u0002\u001a\u00020\u0003\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u0012\u0010\u0013R\"\u0010\u0014\u001a\u00020\u0015X\u0086\u000e\u00f8\u0001\u0000\u00f8\u0001\u0001\u00a2\u0006\u0010\n\u0002\u0010\u001a\u001a\u0004\u0008\u0016\u0010\u0017\"\u0004\u0008\u0018\u0010\u0019R\u0017\u0010\u0004\u001a\u0008\u0012\u0004\u0012\u00020\u00060\u0005\u00a2\u0006\u0008\n\u0000\u001a\u0004\u0008\u001b\u0010\u001cR\u001c\u0010\u001d\u001a\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u001c\u0010\u001e\u001a\u0010\u0012\u0004\u0012\u00020\u0006\u0012\u0004\u0012\u00020\n\u0018\u00010\tX\u0082\u000e\u00a2\u0006\u0002\n\u0000\u0082\u0002\u000b\n\u0005\u0008\u00a1\u001e0\u0001\n\u0002\u0008!\u00a8\u0006("
+    }
+    d2 = {
+        "Landroidx/compose/material3/internal/AnimatedShapeState;",
+        "",
+        "shape",
+        "Landroidx/compose/foundation/shape/RoundedCornerShape;",
+        "spec",
+        "Landroidx/compose/animation/core/FiniteAnimationSpec;",
+        "",
+        "(Landroidx/compose/foundation/shape/RoundedCornerShape;Landroidx/compose/animation/core/FiniteAnimationSpec;)V",
+        "bottomEnd",
+        "Landroidx/compose/animation/core/Animatable;",
+        "Landroidx/compose/animation/core/AnimationVector1D;",
+        "bottomStart",
+        "density",
+        "Landroidx/compose/ui/unit/Density;",
+        "getDensity",
+        "()Landroidx/compose/ui/unit/Density;",
+        "setDensity",
+        "(Landroidx/compose/ui/unit/Density;)V",
+        "getShape",
+        "()Landroidx/compose/foundation/shape/RoundedCornerShape;",
+        "size",
+        "Landroidx/compose/ui/geometry/Size;",
+        "getSize-NH-jbRc",
+        "()J",
+        "setSize-uvyYCjk",
+        "(J)V",
+        "J",
+        "getSpec",
+        "()Landroidx/compose/animation/core/FiniteAnimationSpec;",
+        "topEnd",
+        "topStart",
+        "animateToShape",
+        "Lkotlinx/coroutines/Job;",
+        "Landroidx/compose/foundation/shape/CornerBasedShape;",
+        "(Landroidx/compose/foundation/shape/CornerBasedShape;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;",
+        "bottomEnd-TmRCtEA",
+        "(JLandroidx/compose/ui/unit/Density;)F",
+        "bottomStart-TmRCtEA",
+        "topEnd-TmRCtEA",
+        "topStart-TmRCtEA",
+        "material3_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x9,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation build Lkotlin/jvm/internal/SourceDebugExtension;
+    value = {
+        "SMAP\nAnimatedShape.kt\nKotlin\n*S Kotlin\n*F\n+ 1 AnimatedShape.kt\nandroidx/compose/material3/internal/AnimatedShapeState\n+ 2 fake.kt\nkotlin/jvm/internal/FakeKt\n*L\n1#1,155:1\n1#2:156\n*E\n"
+    }
+.end annotation
+
+
+# static fields
+.field public static final $stable:I
+
+
+# instance fields
+.field private bottomEnd:Landroidx/compose/animation/core/Animatable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/animation/core/Animatable<",
+            "Ljava/lang/Float;",
+            "Landroidx/compose/animation/core/AnimationVector1D;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+.field private bottomStart:Landroidx/compose/animation/core/Animatable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/animation/core/Animatable<",
+            "Ljava/lang/Float;",
+            "Landroidx/compose/animation/core/AnimationVector1D;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+.field private density:Landroidx/compose/ui/unit/Density;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private final shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private size:J
+
+.field private final spec:Landroidx/compose/animation/core/FiniteAnimationSpec;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/animation/core/FiniteAnimationSpec<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end field
+
+.field private topEnd:Landroidx/compose/animation/core/Animatable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/animation/core/Animatable<",
+            "Ljava/lang/Float;",
+            "Landroidx/compose/animation/core/AnimationVector1D;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+.field private topStart:Landroidx/compose/animation/core/Animatable;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Landroidx/compose/animation/core/Animatable<",
+            "Ljava/lang/Float;",
+            "Landroidx/compose/animation/core/AnimationVector1D;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroidx/compose/foundation/shape/RoundedCornerShape;Landroidx/compose/animation/core/FiniteAnimationSpec;)V
+    .locals 0
+    .param p1    # Landroidx/compose/foundation/shape/RoundedCornerShape;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Landroidx/compose/animation/core/FiniteAnimationSpec;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/foundation/shape/RoundedCornerShape;",
+            "Landroidx/compose/animation/core/FiniteAnimationSpec<",
+            "Ljava/lang/Float;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    iput-object p2, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->spec:Landroidx/compose/animation/core/FiniteAnimationSpec;
+
+    sget-object p1, Landroidx/compose/ui/geometry/Size;->Companion:Landroidx/compose/ui/geometry/Size$Companion;
+
+    invoke-virtual {p1}, Landroidx/compose/ui/geometry/Size$Companion;->getZero-NH-jbRc()J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    const/4 p1, 0x0
+
+    invoke-static {p1, p1}, Landroidx/compose/ui/unit/DensityKt;->Density(FF)Landroidx/compose/ui/unit/Density;
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    return-void
+.end method
+
+.method public static final synthetic access$getBottomEnd$p(Landroidx/compose/material3/internal/AnimatedShapeState;)Landroidx/compose/animation/core/Animatable;
+    .locals 0
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomEnd:Landroidx/compose/animation/core/Animatable;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getBottomStart$p(Landroidx/compose/material3/internal/AnimatedShapeState;)Landroidx/compose/animation/core/Animatable;
+    .locals 0
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomStart:Landroidx/compose/animation/core/Animatable;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getTopEnd$p(Landroidx/compose/material3/internal/AnimatedShapeState;)Landroidx/compose/animation/core/Animatable;
+    .locals 0
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topEnd:Landroidx/compose/animation/core/Animatable;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getTopStart$p(Landroidx/compose/material3/internal/AnimatedShapeState;)Landroidx/compose/animation/core/Animatable;
+    .locals 0
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topStart:Landroidx/compose/animation/core/Animatable;
+
+    return-object p0
+.end method
+
+.method public static synthetic bottomEnd-TmRCtEA$default(Landroidx/compose/material3/internal/AnimatedShapeState;JLandroidx/compose/ui/unit/Density;ILjava/lang/Object;)F
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    iget-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    iget-object p3, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomEnd-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static synthetic bottomStart-TmRCtEA$default(Landroidx/compose/material3/internal/AnimatedShapeState;JLandroidx/compose/ui/unit/Density;ILjava/lang/Object;)F
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    iget-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    iget-object p3, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomStart-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static synthetic topEnd-TmRCtEA$default(Landroidx/compose/material3/internal/AnimatedShapeState;JLandroidx/compose/ui/unit/Density;ILjava/lang/Object;)F
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    iget-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    iget-object p3, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/compose/material3/internal/AnimatedShapeState;->topEnd-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static synthetic topStart-TmRCtEA$default(Landroidx/compose/material3/internal/AnimatedShapeState;JLandroidx/compose/ui/unit/Density;ILjava/lang/Object;)F
+    .locals 0
+
+    and-int/lit8 p5, p4, 0x1
+
+    if-eqz p5, :cond_0
+
+    iget-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    :cond_0
+    and-int/lit8 p4, p4, 0x2
+
+    if-eqz p4, :cond_1
+
+    iget-object p3, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/compose/material3/internal/AnimatedShapeState;->topStart-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public final animateToShape(Landroidx/compose/foundation/shape/CornerBasedShape;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 2
+    .param p1    # Landroidx/compose/foundation/shape/CornerBasedShape;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .param p2    # Lkotlin/coroutines/Continuation;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroidx/compose/foundation/shape/CornerBasedShape;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lkotlinx/coroutines/Job;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/Nullable;
+    .end annotation
+
+    new-instance v0, Landroidx/compose/material3/internal/AnimatedShapeState$animateToShape$2;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, p1, v1}, Landroidx/compose/material3/internal/AnimatedShapeState$animateToShape$2;-><init>(Landroidx/compose/material3/internal/AnimatedShapeState;Landroidx/compose/foundation/shape/CornerBasedShape;Lkotlin/coroutines/Continuation;)V
+
+    invoke-static {v0, p2}, Lkotlinx/coroutines/CoroutineScopeKt;->coroutineScope(Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final bottomEnd-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+    .locals 1
+    .param p3    # Landroidx/compose/ui/unit/Density;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomEnd:Landroidx/compose/animation/core/Animatable;
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/shape/CornerBasedShape;->getBottomEnd()Landroidx/compose/foundation/shape/CornerSize;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2, p3}, Landroidx/compose/foundation/shape/CornerSize;->toPx-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p1
+
+    const/4 p2, 0x2
+
+    const/4 p3, 0x0
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p2, p3}, Landroidx/compose/animation/core/AnimatableKt;->Animatable$default(FFILjava/lang/Object;)Landroidx/compose/animation/core/Animatable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomEnd:Landroidx/compose/animation/core/Animatable;
+
+    :cond_0
+    invoke-virtual {v0}, Landroidx/compose/animation/core/Animatable;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final bottomStart-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+    .locals 1
+    .param p3    # Landroidx/compose/ui/unit/Density;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomStart:Landroidx/compose/animation/core/Animatable;
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/shape/CornerBasedShape;->getBottomStart()Landroidx/compose/foundation/shape/CornerSize;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2, p3}, Landroidx/compose/foundation/shape/CornerSize;->toPx-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p1
+
+    const/4 p2, 0x2
+
+    const/4 p3, 0x0
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p2, p3}, Landroidx/compose/animation/core/AnimatableKt;->Animatable$default(FFILjava/lang/Object;)Landroidx/compose/animation/core/Animatable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->bottomStart:Landroidx/compose/animation/core/Animatable;
+
+    :cond_0
+    invoke-virtual {v0}, Landroidx/compose/animation/core/Animatable;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final getDensity()Landroidx/compose/ui/unit/Density;
+    .locals 0
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    return-object p0
+.end method
+
+.method public final getShape()Landroidx/compose/foundation/shape/RoundedCornerShape;
+    .locals 0
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    return-object p0
+.end method
+
+.method public final getSize-NH-jbRc()J
+    .locals 2
+
+    iget-wide v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    return-wide v0
+.end method
+
+.method public final getSpec()Landroidx/compose/animation/core/FiniteAnimationSpec;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Landroidx/compose/animation/core/FiniteAnimationSpec<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+
+    iget-object p0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->spec:Landroidx/compose/animation/core/FiniteAnimationSpec;
+
+    return-object p0
+.end method
+
+.method public final setDensity(Landroidx/compose/ui/unit/Density;)V
+    .locals 0
+    .param p1    # Landroidx/compose/ui/unit/Density;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iput-object p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->density:Landroidx/compose/ui/unit/Density;
+
+    return-void
+.end method
+
+.method public final setSize-uvyYCjk(J)V
+    .locals 0
+
+    iput-wide p1, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->size:J
+
+    return-void
+.end method
+
+.method public final topEnd-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+    .locals 1
+    .param p3    # Landroidx/compose/ui/unit/Density;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topEnd:Landroidx/compose/animation/core/Animatable;
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/shape/CornerBasedShape;->getTopEnd()Landroidx/compose/foundation/shape/CornerSize;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2, p3}, Landroidx/compose/foundation/shape/CornerSize;->toPx-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p1
+
+    const/4 p2, 0x2
+
+    const/4 p3, 0x0
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p2, p3}, Landroidx/compose/animation/core/AnimatableKt;->Animatable$default(FFILjava/lang/Object;)Landroidx/compose/animation/core/Animatable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topEnd:Landroidx/compose/animation/core/Animatable;
+
+    :cond_0
+    invoke-virtual {v0}, Landroidx/compose/animation/core/Animatable;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final topStart-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+    .locals 1
+    .param p3    # Landroidx/compose/ui/unit/Density;
+        .annotation build Lorg/jetbrains/annotations/NotNull;
+        .end annotation
+    .end param
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topStart:Landroidx/compose/animation/core/Animatable;
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->shape:Landroidx/compose/foundation/shape/RoundedCornerShape;
+
+    invoke-virtual {v0}, Landroidx/compose/foundation/shape/CornerBasedShape;->getTopStart()Landroidx/compose/foundation/shape/CornerSize;
+
+    move-result-object v0
+
+    invoke-interface {v0, p1, p2, p3}, Landroidx/compose/foundation/shape/CornerSize;->toPx-TmRCtEA(JLandroidx/compose/ui/unit/Density;)F
+
+    move-result p1
+
+    const/4 p2, 0x2
+
+    const/4 p3, 0x0
+
+    const/4 v0, 0x0
+
+    invoke-static {p1, v0, p2, p3}, Landroidx/compose/animation/core/AnimatableKt;->Animatable$default(FFILjava/lang/Object;)Landroidx/compose/animation/core/Animatable;
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroidx/compose/material3/internal/AnimatedShapeState;->topStart:Landroidx/compose/animation/core/Animatable;
+
+    :cond_0
+    invoke-virtual {v0}, Landroidx/compose/animation/core/Animatable;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
+
+    move-result p0
+
+    return p0
+.end method

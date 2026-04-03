@@ -1,0 +1,34 @@
+.class public final synthetic Lcom/oplus/settings/feature/homepage/search/b1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic a:Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/oplus/settings/feature/homepage/search/b1;->a:Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    iget-object p0, p0, Lcom/oplus/settings/feature/homepage/search/b1;->a:Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;
+
+    invoke-static {p0, p1}, Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;->k(Lcom/oplus/settings/feature/homepage/search/ShortcutSearchActivity;Landroid/view/View;)V
+
+    return-void
+.end method

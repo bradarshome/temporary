@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/multi_led_title" android:key="breathing_light_preference"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="breathing_light_master_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/multi_led_title" android:key="breathing_light_master_switch" android:summary="@string/breathing_light_master_siwtch_summary" />
+        <com.oplus.settings.feature.display.breathinglight.BreathingLightTimePreference android:title="@string/breathing_light_take_effect" android:key="breathing_light_show_time" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="breathing_light_reminder_lighting_effect_rm">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:icon="@drawable/breathing_light_call_icon_out" android:title="@string/breathing_light_incoming_call_effect" android:key="breath_light_incoming_call" settings:layoutCategory="summary_vertical" settings:showNormalColor="true" settings:showSummary="true" settings:summary="@string/accessibility_summary_disable" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_blue">
+            <intent android:name="name" android:targetPackage="com.android.settings" android:value="multi_led_call" android:action="oplus.intent.action.settings.BREATHING_LIGHT_SETTINGS_ACTION_CALL" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:icon="@drawable/breathing_light_notification_icon_out" android:title="@string/breathing_light_notification_effect" android:key="breath_light_notification" android:summary="@string/accessibility_summary_disable" settings:layoutCategory="summary_vertical" settings:showNormalColor="true" settings:showStatusText="false" settings:showSummary="true" settings:summary="@string/accessibility_summary_disable" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_blue">
+            <intent android:name="name" android:targetPackage="com.android.settings" android:value="multi_led_noti" android:action="oplus.intent.action.settings.BREATHING_LIGHT_SETTINGS_ACTION_NOTIFICATION" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:icon="@drawable/breathinglight_multi_led_music_out" android:title="@string/multi_led_music_rhythm_title" android:key="breath_light_multi_led_music" android:summary="@string/accessibility_summary_disable" settings:layoutCategory="summary_vertical" settings:showNormalColor="true" settings:showSummary="true" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_blue">
+            <intent android:name="name" android:targetPackage="com.android.settings" android:value="multi_led_music" android:action="oplus.intent.action.settings.BREATHING_LIGHT_SETTINGS_ACTION_MUSIC" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.feature.display.breathinglight.multiled.preference.BreathingLightSwitchWithDividerPreference android:icon="@drawable/breathing_light_always_on_out" android:title="@string/multi_led_always_on" android:key="breathing_light_always_on_rm" android:summary="@string/multi_led_always" settings:layoutCategory="summary_vertical" settings:showNormalColor="true" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_blue" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:icon="@drawable/breathing_light_others_out" android:title="@string/other_advanced_settings" android:key="multi_led_reminder_lighting_effect_others" android:fragment="com.oplus.settings.feature.display.breathinglight.multiled.fragment.BreathingLightOthersFragment" settings:highlightableMenuKey="@string/oplus_menu_key_system_settings" settings:showSummary="false" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_green" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/breathing_light_incoming_support_game" android:key="breathing_light_game_rm" />
+</PreferenceScreen>

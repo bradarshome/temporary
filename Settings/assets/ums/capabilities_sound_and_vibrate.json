@@ -1,0 +1,189 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000671",
+      "key": "com.android.settings.open_deletion_sound",
+      "packageName": "com.android.settings",
+      "name": "打开全局删除音",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "提示音",
+        "全局删除音"
+      ],
+      "description": "全局删除音属于开关类设置项，主要功能是在用户进行删除操作时，给予用户声音反馈提示。打开全局删除音是全局删除音设置项的一个具体操作指令，主要用于开启删除操作时的提示音效。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_deletion_sound"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000672",
+      "key": "com.android.settings.close_deletion_sound",
+      "packageName": "com.android.settings",
+      "name": "关闭全局删除音",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "提示音",
+        "全局删除音"
+      ],
+      "description": "全局删除音属于开关类设置项，主要功能是在用户进行删除操作时，给予用户声音反馈提示。关闭全局删除音是全局删除音设置项的一个具体操作指令，主要用于关闭删除操作时的提示音效。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_deletion_sound"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000673",
+      "key": "com.android.settings.open_front_finger_sound",
+      "packageName": "com.android.settings",
+      "name": "打开指纹动画音",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "提示音",
+        "指纹动画音"
+      ],
+      "description": "指纹动画音属于开关类设置项，主要功能是在用户进行指纹解锁操作时，给予用户声音反馈提示。打开指纹动画音是指纹动画音设置项的一个具体操作指令，主要用于开启用户在指纹解锁时的音效反馈。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_front_finger_sound"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000674",
+      "key": "com.android.settings.close_front_finger_sound",
+      "packageName": "com.android.settings",
+      "name": "关闭指纹动画音",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "提示音",
+        "指纹动画音"
+      ],
+      "description": "指纹动画音属于开关类设置项，主要功能是在用户进行指纹解锁操作时，给予用户声音反馈提示。关闭指纹动画音是指纹动画音设置项的一个具体操作指令，主要用于关闭用户在指纹解锁时的音效反馈。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_front_finger_sound"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000676",
+      "key": "com.android.settings.open_holo_audio_page",
+      "packageName": "com.android.settings",
+      "name": "打开全息音频页面",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "全息音频",
+        "全息音频"
+      ],
+      "description": "全息音频属于页面类设置项，主要功能是在多音频流并发时，可聆听音源在不同空间方位的效果。打开全息音频页面是全息音频设置项的一个具体操作指令，主要用于帮忙用户跳转到全息音频设置页。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_holo_audio_page"
+          }
+        },
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000679",
+      "key": "com.android.settings.set_default_record_device_settings",
+      "packageName": "com.android.settings",
+      "name": "切换默认录音设备",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "更多设置",
+        "相机应用录音设备"
+      ],
+      "description": "相机应用录音设备属于选择类设置项，主要功能是设定系统相机录音时的默认录音设备，当前有本机设备和智能选择两种方式。切换默认录音设备是相机应用录音设备设置项的一个具体操作指令，主要用于在本机设备和智能选择间切换。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_default_record_device_settings"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "default_record_device_value",
+            "type": "string",
+            "required": false,
+            "description": "相机应用录音设备类型，取值限定值为[智能选择,本机设备]，可缺失。",
+            "name": "相机应用录音设备",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    },
+    {
+      "id": "1000844",
+      "key": "com.android.settings.open_haptics_setting_page",
+      "packageName": "com.android.settings",
+      "name": "跳转触感设置页",
+      "version": "1.0.2",
+      "versionCode": "1000002",
+      "tags": [
+        "触感设置",
+        "触感设置"
+      ],
+      "description": "触感设置属于页面类设置项，主要功能是控制系统触感相关设置。跳转触感设置页是触感设置设置项的一个具体操作指令，主要用于跳转至触感设置页面。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_haptics_setting_page"
+          }
+        },
+        "protocolVariants": []
+      }
+    }
+  ]
+}

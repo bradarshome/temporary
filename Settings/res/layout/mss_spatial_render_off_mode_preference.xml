@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/mss_spatial_render_switch_off_img" android:paddingTop="@dimen/holo_audio_mode_layout_paddingTop" android:layout_width="@dimen/holo_audio_play_view_size" android:layout_height="@dimen/holo_audio_play_view_size" android:src="@drawable/mss_spatial_render_video_default_bg" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

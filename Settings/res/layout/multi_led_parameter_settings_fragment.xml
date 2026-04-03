@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/breath_light_color_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/multi_led_apps" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:maxHeight="@dimen/breathing_light_max_height" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/parent_coordinator_layout" android:background="@color/breath_light_color_background" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.oplus.settings.feature.display.breathinglight.multiled.BreathingLightMultiLedHaloView android:layout_gravity="center_horizontal" android:id="@id/animation_gesture_navigation" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="80.0dp" android:layout_marginStart="40.0dp" android:layout_marginEnd="40.0dp" android:forceDarkAllowed="false" />
+        <include android:id="@id/multi_led_others" layout="@layout/breather_light_color_drag_view_layout_multi_led" />
+        <include android:id="@id/multi_led_music_view" layout="@layout/breather_light_color_drag_view_layout_multi_led_music" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

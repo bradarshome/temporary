@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="vertical" android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/empty_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oplus.anim.EffectiveAnimationView android:id="@id/empty_anim_view" android:layout_width="@dimen/empty_anim_view_width_new_search" android:layout_height="@dimen/empty_anim_view_height_new_search" android:forceDarkAllowed="false" />
+            <TextView android:textSize="16.0sp" android:textColor="?couiColorHintNeutral" android:gravity="center_horizontal" android:id="@id/empty_anim_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_search_no_result" />
+        </LinearLayout>
+        <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@android:id/list_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true" />
+    </RelativeLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,93 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000249",
+      "key": "com.android.settings.open_special_access_settings",
+      "name": "打开特殊应用权限页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "特殊应用权限",
+        "特殊应用权限（顶部标题）"
+      ],
+      "description": "\u003c特殊应用权限（顶部标题）\u003e属于\u003c页面\u003e类设置项，\u003c打开特殊应用权限页面\u003e是\u003c特殊应用权限（顶部标题）\u003e设置项的一个具体操作指令，主要用于该页面可以设置应用的各种特殊权限",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_START_ACTIVITY",
+          "attributes": {
+            "packageName": "com.android.settings",
+            "action": "oplus.intent.action.settings.SPECIAL_ACCESS_SETTINGS",
+            "permission": "oplus.permission.settings.LAUNCH_FOR_EXPORT"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000250",
+      "key": "com.android.settings.open_notification_access_ettings",
+      "name": "打开设备和应用通知页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设备和应用通知",
+        "设备和应用通知"
+      ],
+      "description": "\u003c设备和应用通知\u003e属于\u003c页面\u003e类设置项，\u003c打开设备和应用通知页面\u003e是\u003c设备和应用通知\u003e设置项的一个具体操作指令，主要用于该页面可以设置应用的通知权限",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_START_ACTIVITY",
+          "attributes": {
+            "packageName": "com.android.settings",
+            "action": "android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000251",
+      "key": "com.android.settings.open_usage_access_settings",
+      "name": "打开使用情况访问权限页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "使用情况访问权限",
+        "使用情况访问权限"
+      ],
+      "description": "\u003c使用情况访问权限\u003e属于\u003c页面\u003e类设置项，\u003c打开使用情况访问权限页面\u003e是\u003c使用情况访问权限\u003e设置项的一个具体操作指令，主要用于该页面可以设置应用的使用情况访问权限",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_START_ACTIVITY",
+          "attributes": {
+            "packageName": "com.android.settings",
+            "action": "android.settings.USAGE_ACCESS_SETTINGS"
+          }
+        }
+      }
+    },
+    {
+      "id": "1000252",
+      "key": "com.android.settings.open_manage_external_storage",
+      "name": "打开所有文件访问权限页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "所有文件访问权限",
+        "所有文件访问权限"
+      ],
+      "description": "\u003c所有文件访问权限\u003e属于\u003c页面\u003e类设置项，\u003c打开所有文件访问权限页面\u003e是\u003c所有文件访问权限\u003e设置项的一个具体操作指令，主要用于该页面可以设置文件的访问权限",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_START_ACTIVITY",
+          "attributes": {
+            "packageName": "com.android.settings",
+            "action": "android.settings.MANAGE_ALL_FILES_ACCESS_PERMISSION"
+          }
+        }
+      }
+    }
+  ]
+}

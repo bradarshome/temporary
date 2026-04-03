@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/quick_app_cancel" android:title="@string/quick_app_cancel" android:contentDescription="@string/quick_app_cancel" app:showAsAction="ifRoom" />
+    <item android:id="@id/quick_app_complete" android:title="@string/quick_app_complete" android:contentDescription="@string/quick_app_complete" app:showAsAction="ifRoom" />
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:paddingTop="34.0dp" android:paddingBottom="@dimen/darkmode_preference_margin_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/coui_darkmode_card_margin_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_dark_mode_preference_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_light_theme" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" style="@style/LightThemeAttr">
+            <ImageView android:id="@id/iv_light_image" android:scaleType="fitCenter" style="@style/LightModeViewCustom" />
+            <TextView android:textSize="14.0dp" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_light_text" android:layout_width="118.0dp" android:layout_height="0.0dp" android:layout_marginTop="@dimen/darkmode_preview_text_top" android:layout_marginBottom="@dimen/darkmode_preview_text_bottom" android:text="@string/light_mode" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" />
+            <RadioButton android:layout_gravity="center_horizontal" android:id="@id/rb_light_button" android:background="@null" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_dark_theme" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" style="@style/DarkThemeAttr">
+            <ImageView android:id="@id/iv_dark_image" android:scaleType="fitCenter" style="@style/DarkModeViewCustom" />
+            <TextView android:textSize="14.0dp" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tv_dark_text" android:layout_width="118.0dp" android:layout_height="0.0dp" android:layout_marginTop="@dimen/darkmode_preview_text_top" android:layout_marginBottom="@dimen/darkmode_preview_text_bottom" android:text="@string/dark_mode" android:layout_weight="1.0" android:fontFamily="sans-serif-medium" android:forceDarkAllowed="false" />
+            <RadioButton android:layout_gravity="center_horizontal" android:id="@id/rb_dark_button" android:background="@null" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

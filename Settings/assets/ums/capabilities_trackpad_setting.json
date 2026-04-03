@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000875",
+      "key": "com.android.settings.open_trackpad_settings_page",
+      "name": "跳转至触控板页面",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "系统与更新",
+        "触控板"
+      ],
+      "description": "触控板属于页面类设置项，主要功能是在用户连接外设触控板后在设置项中可设置触控板的相关内容，包含指针速度，页面滑动方向等内容。跳转至触控板页面是触控板设置项的一个具体操作指令，主要用于跳转至触控板页面\n。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_trackpad_settings_page"
+          }
+        }
+      }
+    }
+  ]
+}

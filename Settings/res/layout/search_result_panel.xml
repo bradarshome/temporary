@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/search_result_panel" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/search_content_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true">
+        <include layout="@layout/doing_ai_search_layout" />
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/search_result_recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:nestedScrollingEnabled="false" app:layout_behavior="@null" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/search_empty_container" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oplus.anim.EffectiveAnimationView android:id="@id/empty_anim_view" android:layout_width="@dimen/empty_anim_view_width_new_search" android:layout_height="@dimen/empty_anim_view_height_new_search" android:forceDarkAllowed="false" />
+            <TextView android:textSize="@dimen/ai_search_more_result_text_size" android:textColor="?couiColorLabelSecondary" android:gravity="center_horizontal" android:id="@id/empty_anim_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/settings_search_no_result" android:maxLines="2" android:layout_marginStart="@dimen/search_no_result_btn_margin_start" android:layout_marginEnd="@dimen/search_no_result_btn_margin_end" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/search_recommend_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include layout="@layout/ai_search_history_and_recommend_layout" />
+        </LinearLayout>
+    </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+</RelativeLayout>

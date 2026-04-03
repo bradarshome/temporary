@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d dia atrás</item>
+        <item quantity="other">%d dias atrás</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d min atrás</item>
+        <item quantity="other">%d min atrás</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d ano atrás</item>
+        <item quantity="other">%d anos atrás</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">%d selecionado(s)</item>
+        <item quantity="other">%d selecionado(s)</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Este sistema irá capturar o ecrã que contém o relatório de erros em %1$d segundo.</item>
+        <item quantity="other">O sistema irá capturar o ecrã que contém o relatório de erros em %1$d segundos.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d par de nome de utilizador e palavra-passe foi guardado em Palavras-passe.</item>
+        <item quantity="other">%d pares de nome de utilizador e palavra-passe foram guardados em Palavras-passe.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s, %2$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">É possível otimizar %1$d item</item>
+        <item quantity="other">É possível otimizar %1$d itens</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Tente novamente em %d s</item>
+        <item quantity="other">Tente novamente em %d s</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">%1$d aplicação bloqueada</item>
+        <item quantity="other">%1$d aplicações bloqueadas</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">Bloqueou %1$d vez</item>
+        <item quantity="other">Bloqueado %1$d vezes</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d chamada</item>
+        <item quantity="other">%1$d chamadas</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d mensagem SMS</item>
+        <item quantity="other">%1$d mensagens SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">Identificou %1$d número</item>
+        <item quantity="other">Identificou %1$d números</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">Foi protegido %1$d pagamento</item>
+        <item quantity="other">Foram protegidos %1$d pagamentos</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">Bloqueou %1$d vez</item>
+        <item quantity="other">Bloqueado %1$d vezes</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">Protegeu %1$d item de informação pessoal</item>
+        <item quantity="other">Protegeu %1$d itens de informação pessoal</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">Bloqueou %1$d pseudo estação-base</item>
+        <item quantity="other">Bloqueou %1$d pseudo estações base</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">É possível otimizar %1$d item</item>
+        <item quantity="other">É possível otimizar %1$d itens</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d aplicação ligada</item>
+        <item quantity="other">%1$d aplicações ligadas</item>
+    </plurals>
+</resources>

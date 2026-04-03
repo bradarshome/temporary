@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:id="@id/seek_bar_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/video_beauty_app_title_margin" android:layout_marginBottom="@dimen/video_beauty_icon_title_margin" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textColor="?couiColorPrimaryNeutral" android:id="@id/seek_bar_value" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:id="@id/level_container" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/app_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/video_beauty_app_icon_offset" />
+            <com.coui.appcompat.seekbar.COUISeekBar android:id="@id/seekbar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/video_beauty_app_seekbar_offset" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

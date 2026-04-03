@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_layout" android:clipChildren="false" android:clipToPadding="false" android:layout_width="wrap_content" android:layout_height="match_parent" android:soundEffectsEnabled="false" android:paddingEnd="@dimen/support_preference_title_padding_end">
+        <View android:id="@id/divider" android:background="?couiColorControls" android:layout_width="0.6700001dp" android:layout_height="22.0dp" android:layout_marginEnd="24.0dp" android:forceDarkAllowed="false" />
+        <com.coui.appcompat.couiswitch.COUISwitch android:id="@id/switch_layout" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <Switch android:gravity="center_vertical" android:id="@id/switchWidget" android:visibility="gone" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:minWidth="@dimen/two_target_min_width" android:paddingStart="?android:listPreferredItemPaddingEnd" android:paddingEnd="?android:listPreferredItemPaddingEnd" />
+    </LinearLayout>
+</merge>

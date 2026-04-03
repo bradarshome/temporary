@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/main" android:background="@color/coui_color_background_with_card" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/quick_app_fragment_container" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_anchor="@id/appbar_layout" app:layout_anchorGravity="bottom" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar_layout" android:background="@color/coui_color_background_with_card" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar" android:paddingTop="@dimen/toolbar_margin_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/toolbar_min_height" app:layout_scrollFlags="scroll|exitUntilCollapsed" />
+        <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/quick_app_preview_layout" android:background="@color/coui_transparence" android:layout_width="59.0dp" android:layout_height="53.0dp" android:layout_marginTop="40.0dp" android:layout_marginBottom="24.0dp">
+            <FrameLayout android:layout_gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false">
+                <include layout="@layout/quick_app_icon_layout" />
+            </FrameLayout>
+            <ImageView android:layout_gravity="end|top" android:id="@id/quick_app_remove_icon" android:background="@drawable/quick_app_remove_icon" android:visibility="invisible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/couiTextAppearanceDescription" android:textColor="?couiColorSecondNeutral" android:id="@id/gesture_remind_one" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="@string/oplus_gesture_process_remind_first" android:paddingStart="@dimen/gesture_intervel_title_padding_h" android:paddingEnd="@dimen/gesture_intervel_title_padding_h" />
+    <TextView android:textAppearance="@style/couiTextAppearanceDescription" android:textColor="?couiColorSecondNeutral" android:id="@id/gesture_remind_two" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/oplus_gesture_process_remind_second" android:paddingStart="@dimen/gesture_intervel_title_padding_h" android:paddingEnd="@dimen/gesture_intervel_title_padding_h" />
+</LinearLayout>

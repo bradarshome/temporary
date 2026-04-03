@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/phone_anti_theft_master_title" android:key="phone_anti_theft_master_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/phone_anti_theft_alarm" android:key="phone_anti_theft_key">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_alarm" android:key="phone_anti_theft_alarm_key" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_charging" android:key="phone_anti_theft_charging_key" android:summary="@string/phone_anti_theft_charging_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_earphone_unplug" android:key="phone_anti_theft_earphone_unplug_key" android:summary="@string/phone_anti_theft_earphone_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="phone_anti_theft_category" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.antitheft.PhoneAntiTheftSwitchDividerPreference android:title="@string/phone_anti_theft_pocket_remove" android:key="phone_anti_theft_pocket_remove_key" android:summary="@string/phone_anti_theft_pocket_remove_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_sim" android:key="phone_anti_theft_sim_key" android:summary="@string/phone_anti_theft_sim_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.UrlPreference android:title="@string/phone_anti_theft_face_pass" android:key="phone_anti_theft_face_pass_key" settings:textClickContent="@string/phone_anti_theft_face_authentication" settings:textContent="@string/phone_anti_theft_face_pass" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/phone_anti_theft_protection" android:key="phone_anti_theft_protection">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_power_off_pw" android:key="phone_anti_theft_verification_password_when_shutdown_switch" android:summary="@string/phone_anti_theft_power_off_pw_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/phone_anti_theft_location" android:key="phone_anti_theft_location_key" android:summary="@string/phone_anti_theft_location_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.UrlPreference android:title="@string/phone_anti_theft_find_device_summary_new" android:key="phone_anti_theft_find_device_key" settings:textClickContent="@string/phone_anti_theft_find_device_on" settings:textContent="@string/phone_anti_theft_find_device_summary_new" />
+</PreferenceScreen>

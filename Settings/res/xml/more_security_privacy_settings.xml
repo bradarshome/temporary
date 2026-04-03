@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/more_security_privacy_settings" android:key="more_security_privacy_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/work_profile_category_header" android:key="work_profile_category" android:order="-20">
+        <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:title="@string/lock_settings_profile_unification_title" android:key="unification" android:summary="@string/lock_settings_profile_unification_summary" settings:keywords="@string/keywords_unification" />
+        <com.oplus.settings.widget.preference.OplusRestrictedPreference android:title="@string/unlock_set_unlock_launch_picker_title_profile" android:key="unlock_set_or_change_profile" android:summary="@string/unlock_set_unlock_mode_pattern" settings:keywords="@string/keywords_lockscreen" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lockpattern_settings_enable_visible_pattern_title_profile" android:key="visiblepattern_profile" />
+        <com.oplus.settings.widget.OplusRestrictedListPreference android:title="@string/locked_work_profile_notification_title" android:key="privacy_lock_screen_work_profile_notifications" android:summary="@string/summary_placeholder" settings:searchable="false" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/interact_across_profiles_title" android:key="interact_across_profiles_privacy" android:fragment="com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings" settings:controller="com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController" settings:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/privacy_catogory" android:key="privacy_settings_category" android:order="-10">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/privacy_fragment_settings" android:key="privacy_password_entry" settings:keywords="@string/keywords_privacy_fragment_settings" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/content_capture" android:key="content_capture" android:summary="@string/content_capture_summary" android:order="120" settings:controller="com.android.settings.privacy.EnableContentCapturePreferenceController" />
+        <com.android.settings.widget.PrimarySwitchPreference android:title="@string/content_capture" android:key="content_capture_custom_settings" android:summary="@string/content_capture_summary" android:order="130" settings:controller="com.android.settings.privacy.EnableContentCaptureWithServiceSettingsPreferenceController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="-1" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="59">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/oplus_collect_diagnostics_title" android:key="key_collect_diagnostics" android:summary="@string/oplus_collect_diagnostics_summary" settings:keywords="@string/oplus_collect_diagnostics_title" settings:layoutCategory="no_icon">
+            <intent android:targetPackage="com.tmobile.echolocate" android:action="com.tmobile.device.settings" android:targetClass="com.tmobile.echolocate.ui.OOBEActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/security_settings_title" android:key="device_security_category" android:order="60">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/payment_protection_title" android:key="key_payment_protection" android:order="61" settings:controller="com.oplus.settings.feature.security.controller.SecurePayPreferenceController" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/sim_lock_settings_category" android:key="sim_lock_settings" android:order="63">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.android.settings.Settings$IccLockSettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/settings_base_station_risk" android:key="key_pseudo_base_station" android:order="64" settings:controller="com.oplus.settings.feature.security.controller.PseudoBaseStationPreferenceController" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/verification_password_when_shutdown" android:key="key_verification_password_when_shutdown" android:order="65">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.SHUTDOWN_VERIFICATION_PASSWORD" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/phone_anti_theft_master_title" android:key="phone_anti_theft_master_key" android:order="65" settings:controller="com.oplus.settings.feature.antitheft.PhoneAntiTheftController">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.PHONE_ANTI_THEFT_FRAGMENT" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/applications_unknown_source" android:key="install_applications_unknown_source" android:order="66">
+            <intent android:action="android.settings.MANAGE_UNKNOWN_APP_SOURCES" />
+        </com.oplus.settings.widget.preference.SettingJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="69">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/content_protection_preference_title" android:key="content_protection_preference" android:summary="@string/content_protection_preference_summary" android:fragment="com.android.settings.security.ContentProtectionPreferenceFragment" settings:controller="com.android.settings.security.ContentProtectionPreferenceController" settings:keywords="@string/content_protection_preference_title" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/keword_passkey_and_data_service" android:key="security_password_manager" android:order="70" settings:keywords="@string/codebook" settings:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/oplus_manage_device_admin" android:key="manage_device_admin" android:summary="@string/summary_placeholder" android:order="71" android:fragment="com.oplus.settings.feature.security.OplusDeviceAdminSettings" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/enterprise_privacy_settings" android:key="enterprise_privacy" android:summary="@string/summary_placeholder" android:order="73" android:fragment="com.android.settings.enterprise.EnterprisePrivacySettings" settings:controller="com.android.settings.enterprise.EnterprisePrivacyPreferenceController" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/oplus_credentials_title" android:key="encryption_and_credential" android:order="75" android:fragment="com.android.settings.security.EncryptionAndCredential" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/oplus_manage_trust_agents" android:key="manage_trust_agents" android:summary="@string/summary_placeholder" android:order="76" android:fragment="com.android.settings.security.trustagent.TrustAgentSettings" />
+        <com.oplus.settings.widget.preference.SettingClickableIfDisabledJumpPreference android:title="@string/screen_pinning_title_new" android:key="screen_pinning_settings" android:summary="@string/summary_placeholder" android:order="78" android:fragment="com.oplus.settings.feature.security.OplusScreenPinningSettings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:order="79" />
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:order="1001" settings:controller="com.oplus.settings.feature.antitheft.PhoneAntiTheftBottomRecommendedController" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="antitheft_lockscreen_bottom_recommended" android:order="1002" settings:controller="com.oplus.settings.feature.antitheft.PhoneAntiTheftBottomRecommendedController" settings:recommendedHeaderTitle="@string/bottom_recommended_header_title" />
+</PreferenceScreen>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/applications" android:key="app_manager" app:keywords="@string/keywords_applications_manager"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="100" app:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/applications_manager" android:key="app_list" android:order="110" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" app:activity="com.oplus.settings.OplusSubSettings" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_app_list" />
+            <extra android:name="attach_to_base_layout" android:value="true" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.coui.appcompat.preference.COUIJumpPreference android:layout="@layout/coui_preference_small_icon" android:title="@string/app_updater" android:key="apps_updater" android:order="111" app:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/quick_app_manager" android:key="quick_app_manager" android:order="115" app:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/multi_app_settings" android:key="multi_app_settings" android:summary="@string/multi_app_summary_new" android:order="120" app:layoutCategory="no_icon">
+            <extra android:name="dcs_event_id" android:value="top_level_multi_app" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:targetPackage="com.android.settings" android:title="@string/running_applications_title" android:key="processes_new_settings" android:order="130" app:layoutCategory="no_icon_and_summary">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.oplus.settings.feature.process.RunningApplicationActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/default_apps_title_new" android:key="default_apps_manager" android:order="140" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_default_app" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/disabled_app" android:key="disabled_apps_manager" android:order="150" android:fragment="com.android.settings.applications.disableapps.DisabledAppManager" app:layoutCategory="no_icon_and_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_app_attr_category" android:order="170">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/application_usage_time_statistics" android:key="app_usage_time" android:order="180" app:keywords="@string/keywords_application_usage_time_statistics" app:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/retrieve_system_apps" android:key="system_unloadable_app_retrieve" android:order="190" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_system_app_retrieve" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="category_app_manager" android:order="200">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/auto_launch_title" android:key="auto_launch_manager" android:order="210" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_auto_launch" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/association_launch_title" android:key="association_launch_manager" android:order="220" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_associated_launch" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/special_access" android:key="oplus_special_access" android:order="230" android:fragment="com.oplus.settings.privacy.OplusSpecialAccessSettings" app:layoutCategory="no_icon_and_summary">
+            <extra android:name="dcs_event_id" android:value="manage_application_special_access" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/dimen_16" android:order="290" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="application_lock_recommend" android:order="300" />
+</PreferenceScreen>

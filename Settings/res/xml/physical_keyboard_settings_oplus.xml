@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/physical_keyboard_title_new" android:key="physical_keyboard_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="connect_keyboard_category" android:order="0" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.othersettings.input.OplusPhysicalKeyboardBannerPreference android:selectable="false" android:key="connect_keyboard_top_banner_preference" android:order="10" android:defaultValue="false" />
+        <com.coui.appcompat.preference.COUIPreference android:title="@string/keyboard_title" android:selectable="false" android:key="connect_keyboard_bottom_title_preference" android:order="20" settings:couiAssignment="@string/disconnected" settings:couiClickStyle="unclick" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/keyboard_title" android:selectable="false" android:key="connect_multiple_keyboard_bottom_title_preference" android:order="30" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/keyboard_setting" android:key="keyboard_settings_preference_category" android:order="10">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/keyboard_layout" android:key="keyboard_layout_preference" android:order="0" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/shortcut_key_habits" android:selectable="false" android:key="shortcut_key_habits" android:order="10" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/shortcut_key_introduction" android:key="keyboard_introduce_preference" android:order="20" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="keyboard_place_holder" android:order="31" />
+    <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/keyboard_auto_update" android:key="auto_update" android:order="100" />
+</PreferenceScreen>

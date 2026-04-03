@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/breathing_light" android:key="breathing_light_preference"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.display.breathinglight.BreathingLightAnimationPreference android:selectable="false" android:key="breathing_light_animation" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="breathing_light_master_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breathing_light" android:key="breathing_light_master_switch" />
+        <com.oplus.settings.feature.display.breathinglight.color.BreathingLightColorPreference android:title="@string/breathing_light_color" android:key="breathing_light_color" settings:isPreferenceVisible="false" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/breath_light_effect_time" android:key="breathing_light_show_time_new" android:fragment="com.oplus.settings.feature.display.breathinglight.BreathLightTimeSelectFragment" settings:showNormalColor="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/breathing_light_reminder_lighting_effect" android:key="breathing_light_reminder_lighting_effect">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breath_light_charge_title" android:key="breathing_light_charging_reminder_always_on" android:summary="@string/breath_light_charge_summary" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breath_light_incall_title" android:key="breathing_light_incoming_call_flashing" android:summary="@string/breath_light_incall_summary" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/breath_light_incall_contacts" android:key="breathing_light_incoming_call_flashing_contacts" settings:showNormalColor="true" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breath_light_notification_title" android:key="breathing_light_information_reminder_breathe" android:summary="@string/breath_light_notification_summary_new" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:layout="@layout/coui_preference" android:title="@string/breathing_light_notification_support_apps" android:key="breathing_light_information_reminder_apps" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/breathing_light_atmosphere_lighting_effect" android:key="breathing_light_atmosphere_lighting_effect">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breath_light_music_title" android:key="breathing_light_music" android:summary="@string/breath_light_music_summary" />
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:layout="@layout/coui_preference" android:title="@string/breath_light_music_apps" android:key="breathing_light_music_apps" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/breath_light_game_title" android:key="breathing_light_game_start_light_effect_enter" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

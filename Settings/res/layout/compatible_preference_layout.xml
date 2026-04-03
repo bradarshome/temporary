@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/compatible_guide_pic_margin_top"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center" android:id="@id/iv_compatible_preference_showing_pic" android:layout_width="332.0dp" android:layout_height="232.0dp" android:src="@drawable/compatible_guide_animation_frame" android:scaleType="centerInside" android:overScrollMode="never" android:forceDarkAllowed="false" app:anim_autoPlay="true" app:anim_cacheComposition="false" app:anim_loop="true" />
+    <TextView android:textAppearance="?couiTextAppearanceDescription" android:textColor="?couiColorSecondNeutral" android:id="@id/tv_compatible_preference_bottom_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_marginRight="30.0dp" android:layout_marginBottom="36.0dp" android:text="@string/preference_content_introduction_compatibility_mode" android:textAlignment="viewStart" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

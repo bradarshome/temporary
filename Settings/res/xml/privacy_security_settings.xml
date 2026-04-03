@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/privacy_security_settings_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/privacy_security_settings_summary" android:key="privacy_security_category">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/privacy_bind_account" android:key="key_privacy_bind_account" android:summary="@string/privacy_not_bind_account" android:order="100" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/safe_email" android:key="key_privacy_bind_email" android:summary="@string/privacy_email_modify_state_unbind" android:order="200" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/privacy_question_title" android:key="key_privacy_bind_question" android:summary="@string/privacy_not_set_security_question" android:order="300" settings:layoutCategory="no_icon" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</PreferenceScreen>

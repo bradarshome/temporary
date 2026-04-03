@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SafeQuestionTextViewPreference android:key="question_title" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/plz_input_the_answer" android:key="question_parent">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:key="question_set" />
+        <com.coui.appcompat.preference.COUIInputPreference android:singleLine="false" android:maxLength="@integer/max_answer_input" android:key="answer_input" settings:couiEnableInputCount="true" settings:couiHint="@string/privacy_question_hint" settings:couiInputMaxCount="20" settings:quickDelete="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.oplus.settings.widget.preference.SafeQuestionButtonPreference android:key="question_btn" />
+    <com.android.settings.applications.SpacePreference android:layout_height="10.0dp" />
+</PreferenceScreen>

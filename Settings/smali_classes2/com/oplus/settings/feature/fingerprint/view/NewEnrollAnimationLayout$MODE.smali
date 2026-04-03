@@ -1,0 +1,147 @@
+.class public final enum Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+.super Ljava/lang/Enum;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x4019
+    name = "MODE"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final synthetic $VALUES:[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+.field public static final enum MODE_COMPLETE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+.field public static final enum MODE_ENROLL:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+.field public static final enum MODE_GUIDE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+.field public static final enum MODE_NONE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+
+# direct methods
+.method private static synthetic $values()[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+    .locals 4
+
+    sget-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_NONE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    sget-object v1, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_GUIDE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    sget-object v2, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_ENROLL:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    sget-object v3, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_COMPLETE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    filled-new-array {v0, v1, v2, v3}, [Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    const-string v1, "MODE_NONE"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_NONE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    new-instance v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    const-string v1, "MODE_GUIDE"
+
+    const/4 v2, 0x1
+
+    invoke-direct {v0, v1, v2}, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_GUIDE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    new-instance v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    const-string v1, "MODE_ENROLL"
+
+    const/4 v2, 0x2
+
+    invoke-direct {v0, v1, v2}, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_ENROLL:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    new-instance v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    const-string v1, "MODE_COMPLETE"
+
+    const/4 v2, 0x3
+
+    invoke-direct {v0, v1, v2}, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->MODE_COMPLETE:Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    invoke-static {}, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->$values()[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->$VALUES:[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    return-void
+.end method
+
+.method private constructor <init>(Ljava/lang/String;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+    .locals 1
+
+    const-class v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    return-object p0
+.end method
+
+.method public static values()[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+    .locals 1
+
+    sget-object v0, Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->$VALUES:[Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    invoke-virtual {v0}, [Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lcom/oplus/settings/feature/fingerprint/view/NewEnrollAnimationLayout$MODE;
+
+    return-object v0
+.end method

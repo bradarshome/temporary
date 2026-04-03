@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877636",
+    "id": "536877636",
+    "type": "apk",
+    "name": "声音与振动",
+    "version": "1.0.2",
+    "versionCode": 1000002,
+    "description": "我是一个APK软件包，提供可见的服务。包含声音和振动的各种功能的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "interactive"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_sound_and_vibrate.json"
+  }
+}

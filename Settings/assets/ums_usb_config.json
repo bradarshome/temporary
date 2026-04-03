@@ -1,0 +1,13 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877267",
+    "id": "536877267",
+    "type": "apk",
+    "name": "usb_config",
+    "version": "1.0.0",
+    "versionCode": 1000000
+  },
+  "meta-data": {
+    "capabilities": "ums/usb_type_capabilities.json"
+  }
+}

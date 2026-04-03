@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/always_on_re" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="50.0dp" android:minHeight="44.0dp" android:contentDescription="@string/multi_led_always_on"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/notification_close_black" android:id="@id/content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:fontFamily="sans-serif-medium" android:layout_marginEnd="17.0dp" android:layout_toStartOf="@id/tv_switch" android:layout_alignParentStart="true" android:textFontWeight="500" />
+    <ImageView android:id="@id/tv_switch" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/breathing_light_notification_status_bar" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

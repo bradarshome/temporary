@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/biometric_layout" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="always">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16.0sp" android:textStyle="bold" android:textColor="@color/coui_color_primary_neutral" android:id="@id/content_title" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="16.0dp" android:text="@string/biometric_notice_title" android:textAlignment="center" android:paddingStart="40.0dp" android:paddingEnd="40.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/coui_color_primary_neutral" android:id="@id/content_download" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.4" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/coui_color_primary_neutral" android:id="@id/biometric_text_update_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:lineSpacingMultiplier="1.4" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" />
+            <include layout="@layout/common_statement_loadview" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include layout="@layout/common_appbar_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

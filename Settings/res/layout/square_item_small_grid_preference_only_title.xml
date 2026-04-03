@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.oplus.settings.widget.LinearLayoutWithCard android:gravity="start" android:orientation="vertical" android:id="@id/settings_preference_layout" android:background="@drawable/square_card_preference_background" android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/support_preference_title_padding_start" android:layout_marginRight="@dimen/support_preference_title_padding_end" android:paddingEnd="8.0dp" android:forceDarkAllowed="false" settings:cardRoundRadius="@dimen/coui_preference_card_radius"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.imageview.COUIRoundImageView android:layout_gravity="start" android:id="@android:id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:layout_marginStart="16.0dp" settings:couiType="round" />
+    <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:textDirection="locale" android:layout_marginHorizontal="16.0dp" style="@style/COUIPreferenceTitleStyle" />
+</com.oplus.settings.widget.LinearLayoutWithCard>

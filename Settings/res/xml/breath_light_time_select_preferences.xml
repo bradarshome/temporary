@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/breath_light_effect_time" android:key="key_screen_resolution"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="breath_light_effect_time_select">
+        <com.oplus.settings.feature.display.breathinglight.BreathLightTimeSelectPreference android:title="@string/open_protect_eye_time" android:key="breathing_light_show_time_start" />
+        <com.oplus.settings.feature.display.breathinglight.BreathingLightTimeSelectAnimationPreference android:key="breathing_light_time_picker_start" />
+        <com.oplus.settings.feature.display.breathinglight.BreathLightTimeSelectPreference android:title="@string/close_protect_eye_time" android:key="breathing_light_show_time_end" />
+        <com.oplus.settings.feature.display.breathinglight.BreathingLightTimeSelectAnimationPreference android:key="breathing_light_time_picker_end" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

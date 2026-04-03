@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/content_volume" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:id="@id/title" android:paddingTop="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/minimum_screen_automatic_brightness" android:textDirection="locale" style="@style/COUIPreferenceTitleStyle" />
+        <com.coui.appcompat.seekbar.COUISeekBar android:layout_gravity="center_horizontal" android:id="@id/color_space_seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_below="@id/title" android:layout_alignParentEnd="true" app:couiSeekBarProgressColor="@color/advanced_icon_color" app:couiSeekBarThumbColor="@color/accent_select_background" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

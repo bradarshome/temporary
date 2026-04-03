@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center|bottom" android:orientation="vertical" android:background="?couiColorBackgroundWithCard" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.coui.appcompat.button.COUIButton android:id="@id/cleanup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="24.0dp" android:text="@string/cleanup" android:contentDescription="@string/cleanup" android:layout_marginStart="32.0dp" android:layout_marginEnd="32.0dp" style="?couiButtonColorfulDefaultStyle" />
+    </LinearLayout>
+</FrameLayout>

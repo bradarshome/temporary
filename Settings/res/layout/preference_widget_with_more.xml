@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/widget_more_ly" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/divider" android:background="?couiColorControls" android:layout_width="0.70000005dp" android:layout_height="22.0dp" android:forceDarkAllowed="false" />
+    <ImageView android:layout_gravity="end|center" android:id="@id/click_action" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@drawable/fingerprint_click_action" android:paddingStart="28.0dp" android:paddingEnd="38.0dp" />
+</LinearLayout>

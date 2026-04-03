@@ -1,0 +1,115 @@
+.class Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/core/util/Consumer;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/settings/homepage/SettingsHomepageActivity;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "SplitInfoCallback"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Landroidx/core/util/Consumer<",
+        "Ljava/util/List<",
+        "Landroidx/window/embedding/SplitInfo;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final mActivity:Lcom/android/settings/homepage/SettingsHomepageActivity;
+
+.field private mIsSplitUpdatedUI:Z
+
+
+# direct methods
+.method public constructor <init>(Lcom/android/settings/homepage/SettingsHomepageActivity;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mIsSplitUpdatedUI:Z
+
+    iput-object p1, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mActivity:Lcom/android/settings/homepage/SettingsHomepageActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic accept(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/util/List;
+
+    invoke-virtual {p0, p1}, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->accept(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public accept(Ljava/util/List;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Landroidx/window/embedding/SplitInfo;",
+            ">;)V"
+        }
+    .end annotation
+
+    .line 2
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    iget-boolean p1, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mIsSplitUpdatedUI:Z
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mActivity:Lcom/android/settings/homepage/SettingsHomepageActivity;
+
+    invoke-virtual {p1}, Landroid/app/Activity;->isFinishing()Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mActivity:Lcom/android/settings/homepage/SettingsHomepageActivity;
+
+    .line 3
+    invoke-static {p1}, Lcom/android/settings/activityembedding/ActivityEmbeddingUtils;->isAlreadyEmbedded(Landroid/app/Activity;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const/4 p1, 0x1
+
+    .line 4
+    iput-boolean p1, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mIsSplitUpdatedUI:Z
+
+    .line 5
+    iget-object p0, p0, Lcom/android/settings/homepage/SettingsHomepageActivity$SplitInfoCallback;->mActivity:Lcom/android/settings/homepage/SettingsHomepageActivity;
+
+    invoke-static {p0}, Lcom/android/settings/homepage/SettingsHomepageActivity;->q(Lcom/android/settings/homepage/SettingsHomepageActivity;)V
+
+    :cond_0
+    return-void
+.end method

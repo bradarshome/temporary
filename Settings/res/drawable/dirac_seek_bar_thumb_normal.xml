@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="0.6700001dp" android:color="@color/dirac_seek_bar_thumb_border" />
+            <size android:height="22.0dp" android:width="22.0dp" />
+        </shape>
+    </item>
+    <item android:left="0.6700001dp" android:top="0.6700001dp" android:right="0.6700001dp" android:bottom="0.6700001dp">
+        <shape android:shape="oval">
+            <solid android:color="@color/white" />
+            <size android:height="20.659973dp" android:width="20.659973dp" />
+        </shape>
+    </item>
+</layer-list>

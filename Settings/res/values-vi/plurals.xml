@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="one">%d ngày trước</item>
+        <item quantity="other">%d ngày trước</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="one">%d phút trước</item>
+        <item quantity="other">%d phút trước</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="one">%d năm trước</item>
+        <item quantity="other">%d năm trước</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="one">Chip bảo mật</item>
+        <item quantity="other">Chip bảo mật</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="one">Chức năng Bảo vệ quyền riêng tư đã bảo vệ thông tin của bạn %1$d lần.</item>
+        <item quantity="other">Chức năng Bảo vệ quyền riêng tư đã bảo vệ thông tin của bạn %1$d lần.</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="one">%1$d lần</item>
+        <item quantity="other">%1$d lần</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="one">Đã chọn %d</item>
+        <item quantity="other">Đã chọn %d</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="one">Hệ thống sẽ chụp màn hình có báo cáo lỗi trong %1$d giây.</item>
+        <item quantity="other">Hệ thống sẽ chụp màn hình có báo cáo lỗi trong %1$d giây.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="one">%d cặp tên người dùng và mật khẩu được lưu trong Mật khẩu.</item>
+        <item quantity="other">%d cặp tên người dùng và mật khẩu được lưu trong Mật khẩu.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="one">Trang %1$d/%2$d</item>
+        <item quantity="other">Trang %1$d/%2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="one">Hãy thử lại sau %d giây</item>
+        <item quantity="other">Hãy thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="one">1 lần</item>
+        <item quantity="other">%s lần</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="one">1 giờ</item>
+        <item quantity="other">%s giờ</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="one">1 phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="one">1 giây</item>
+        <item quantity="other">%s giây</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="one">Đã cấp %1$d quyền</item>
+        <item quantity="other">Đã cấp %1$d quyền</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="one">%s lần</item>
+        <item quantity="other">%s lần</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="one">%s ứng dụng</item>
+        <item quantity="other">%s ứng dụng</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="one">1 phút</item>
+        <item quantity="other">%s phút</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="one">%s giây</item>
+        <item quantity="other">%s giây</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="one">Không thể sử dụng mật khẩu cũ để đặt lại sau %1$d lần nhập không chính xác.</item>
+        <item quantity="other">Không thể sử dụng mật khẩu cũ để đặt lại sau %d lần nhập không chính xác.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="one">%1$s</item>
+        <item quantity="other">%1$s, %2$s</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="one">1 tác nhân tin cậy đang hoạt động</item>
+        <item quantity="other">%d tác nhân tin cậy đang hoạt động</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="one">1 ứng dụng đã sử dụng bộ nhớ trong %2$s vừa qua</item>
+        <item quantity="other">%1$d ứng dụng đã sử dụng bộ nhớ trong %2$s vừa qua</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="one">Nếu nhập sai mật khẩu mới 5 lần, bạn vẫn có thể sử dụng mật khẩu cũ để đặt lại trong %1$d giờ %2$d phút tới.</item>
+        <item quantity="other">Nếu nhập sai mật khẩu mới 5 lần, bạn vẫn có thể sử dụng mật khẩu cũ để đặt lại mật khẩu trong %1$d giờ %2$d phút tới.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="one">Mật khẩu không chính xác. Còn %1$d lần nhập.</item>
+        <item quantity="other">Mật khẩu không chính xác. Còn %d lần nhập.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="one">Có thể tối ưu hóa %1$d mục</item>
+        <item quantity="other">Có thể tối ưu hóa %1$d mục</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="one">%1$d ứng dụng có các quyền không cần thiết.</item>
+        <item quantity="other">%1$d ứng dụng có quyền không cần thiết.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="one">Câu trả lời sai. Còn %1$d lần trả lời.</item>
+        <item quantity="other">Câu trả lời sai. Còn %1$d lần trả lời.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="one">Hãy thử lại sau %d phút.</item>
+        <item quantity="other">Hãy thử lại sau %d phút.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="one">Hãy thử lại sau %d giây</item>
+        <item quantity="other">Hãy thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="one">%d thông báo mới</item>
+        <item quantity="other">%d thông báo mới</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="one">Thử lại sau %d giây</item>
+        <item quantity="other">Thử lại sau %d giây</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="one">Đã đóng %1$d ứng dụng, Đã giải phóng %2$.2f MB</item>
+        <item quantity="other">Đã đóng %1$d ứng dụng, Đã giải phóng %2$.2f MB</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="other">%1$d ứng dụng đã khóa</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="other">Đã chặn %1$d lần</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="other">%1$d cuộc gọi</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="other">%1$d tin nhắn SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="other">Đã xác định %1$d số</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="other">%1$d khoản thanh toán được bảo vệ</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="other">Đã chặn %1$d lần</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="other">Đã bảo vệ %1$d mục thông tin cá nhân</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="other">Đã chặn %1$d trạm cơ sở giả</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="one">Có thể tối ưu hóa %1$d mục</item>
+        <item quantity="other">Có thể tối ưu hóa %1$d mục</item>
+    </plurals>
+    <plurals name="show_dev_countdown">
+        <item quantity="one">Bây giờ, bạn chỉ cần thực hiện %1$d bước nữa là trở thành nhà phát triển.</item>
+        <item quantity="other">Bây giờ, bạn chỉ cần thực hiện %1$d bước nữa là trở thành nhà phát triển.</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="one">Đã cấp quyền cho %1$d ứng dụng</item>
+        <item quantity="other">Đã cấp quyền cho %1$d ứng dụng</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="one">%1$d ứng dụng đang bật</item>
+        <item quantity="other">%1$d ứng dụng đang bật</item>
+    </plurals>
+</resources>

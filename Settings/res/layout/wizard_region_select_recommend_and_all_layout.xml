@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/wizard_region_select" android:layout_width="match_parent" android:layout_height="@dimen/dimen_32" android:layout_marginTop="@dimen/dimen_8" android:paddingStart="@dimen/dimen_32" android:paddingVertical="@dimen/dimen_8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="?couiColorSecondNeutral" android:id="@id/wizard_region_head_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/couiTextAppearanceSmallButton" />
+    <TextView android:textAppearance="@style/couiTextAppearanceHeadline6" android:textColor="?couiColorLabelPrimary" android:ellipsize="marquee" android:layout_gravity="center_vertical" android:id="@android:id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:singleLine="false" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_36" android:textFontWeight="500" />
+    <RadioButton android:layout_gravity="center_vertical" android:id="@id/radiobutton" android:background="@null" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/dimen_36" />
+</LinearLayout>

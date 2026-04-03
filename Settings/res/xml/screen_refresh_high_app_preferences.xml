@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/screen_refresh_high_app_title_new" android:key="key_screen_refresh_rate_new" settings:keywords="@string/keywords_screen_refresh_high_app_title_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.widget.LayoutPreference android:layout="@layout/loading_app_high_refresh" android:key="key_refresh_high_app_loading" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_refresh_high_app" android:order="10" />
+</PreferenceScreen>

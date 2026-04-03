@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/app_volume_single_adjust_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="0" app:isFirstCategory="true">
+        <com.android.settingslib.widget.LayoutPreference android:persistent="false" android:layout="@layout/multi_app_volume_header" android:selectable="false" android:key="multi_app_volume_header" app:allowDividerBelow="false" app:searchable="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="100">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/app_volume_single_adjust_title" android:key="multi_app_volume_mode_enabled" app:persistent="true" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

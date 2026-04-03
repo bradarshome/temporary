@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:paddingTop="@dimen/holo_audio_mode_layout_paddingTop" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_gravity="center_horizontal" android:id="@id/preview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false" />
+        <View android:id="@id/tips" android:visibility="invisible" android:layout_width="37.0dp" android:layout_height="37.0dp" android:layout_marginTop="165.0dp" android:layout_marginStart="169.0dp" />
+    </FrameLayout>
+    <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioPreviewView android:layout_gravity="center_horizontal" android:id="@id/btn_play" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/holo_audio_play_button_margin_top" />
+    <TextView android:textSize="@dimen/coui_preference_header_footer_textsize" android:textColor="?couiColorSecondNeutral" android:gravity="center_horizontal" android:id="@id/text_play_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dimen_12" android:text="@string/holo_audio_smart_mode_play_tips_new" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/layout_scene" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:ellipsize="end" android:gravity="start" android:id="@id/tv_scene" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" settings:layout_constrainedWidth="true" settings:layout_constraintEnd_toStartOf="@id/iv_scene" settings:layout_constraintHorizontal_bias="0.0" settings:layout_constraintHorizontal_chainStyle="packed" settings:layout_constraintStart_toStartOf="parent" settings:layout_constraintTop_toTopOf="parent" />
+            <com.coui.appcompat.rotateview.COUIRotateView android:id="@id/iv_scene" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/coui_plane_arrow" android:paddingStart="7.0dp" settings:layout_constrainedWidth="true" settings:layout_constraintBottom_toBottomOf="parent" settings:layout_constraintEnd_toEndOf="parent" settings:layout_constraintStart_toEndOf="@id/tv_scene" settings:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView android:textAppearance="?couiTextAppearanceButton" android:textColor="?couiColorPrimaryText" android:gravity="end" android:id="@id/tv_reset" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/holo_audio_custiom_mode_reset" />
+    </LinearLayout>
+    <include android:id="@id/position_y" layout="@layout/holo_audio_scene_position" />
+    <include android:id="@id/position_x" layout="@layout/holo_audio_scene_position" />
+    <include android:id="@id/position_z" layout="@layout/holo_audio_scene_position" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

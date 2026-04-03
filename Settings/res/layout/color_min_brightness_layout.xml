@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/minimum_screen_automatic_brightness" android:paddingEnd="6.0dp" android:layout_toStartOf="@id/restore_brightness" style="@style/COUIPreferenceTitleStyle" />
+            <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_label_primary" android:gravity="end" android:id="@id/restore_brightness" android:paddingTop="4.0dp" android:layout_width="100.0dp" android:layout_height="wrap_content" android:text="@string/font_weight_restore" android:layout_alignParentTop="true" android:paddingStart="6.0dp" android:layout_marginEnd="4.0dp" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <RelativeLayout android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.oplus.settings.widget.SettingsSeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:layout_centerHorizontal="true" app:couiSeekBarMaxWidth="1320.0dp" />
+            <RelativeLayout android:id="@id/relative_layout" android:paddingTop="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_label_primary" android:gravity="start" android:id="@id/relative_cold" android:layout_width="93.0dp" android:layout_height="wrap_content" android:text="@string/minimum_screen_brightness_dark" android:layout_alignParentTop="true" android:layout_marginStart="1.0dp" android:layout_alignParentStart="true" />
+                <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_label_primary" android:gravity="end" android:id="@id/relative_warm" android:layout_width="93.0dp" android:layout_height="wrap_content" android:text="@string/minimum_screen_brightness_bright" android:layout_alignParentTop="true" android:layout_marginEnd="4.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

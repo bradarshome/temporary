@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res/com.android.settings">
+    <com.coui.appcompat.progressbar.COUILoadingView android:id="@id/processpor" android:paddingTop="18.0dp" android:paddingBottom="18.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="?couiLoadingViewLargeStyle" />
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="@dimen/TD08" android:textColor="@color/C20" android:layout_gravity="center_vertical" android:id="@id/empty_text" android:layout_width="wrap_content" android:layout_height="18.0dp" android:layout_marginBottom="2.0dp" android:layout_below="@id/processpor" />
+</RelativeLayout>

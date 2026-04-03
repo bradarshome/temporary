@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001242",
+      "key": "com.android.settings.open_accessibility_content_magnification_page",
+      "packageName": "com.android.settings",
+      "name": "查看无障碍内容放大方式",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "无障碍",
+        "无障碍内容放大方式"
+      ],
+      "description": "无障碍内容放大方式属于页面类设置项，主要功能是 用于查看无障碍内容放大方式设置项的选择切换状态。查看无障碍内容放大方式是无障碍内容放大方式设置项的一个具体操作指令，主要用于提供跳转至无障碍内容放大方式设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_toggle_screen_magification_mode"
+          }
+        }
+      }
+    }
+  ]
+}

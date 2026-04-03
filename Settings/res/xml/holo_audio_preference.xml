@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/holo_audio" android:key="holo_audio_root_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="holo_audio_device_category">
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/holo_audio_play_device_title" android:selectable="false" android:key="holo_audio_device_preference" android:entryValues="@array/holo_audio_devices_type" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="holo_audio_switch_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/holo_audio" android:key="holo_audio_switch_preference" android:summary="@string/holo_audio_preference_summary_new" android:defaultValue="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="holo_audio_mode_category">
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/holo_audio_smart_mode_title" android:selectable="true" android:key="holo_audio_smart_mode_radio_preference" android:summary="@string/holo_audio_smart_mode_summary_new" />
+        <com.oplus.settings.widget.preference.OplusRadioButtonPreference android:persistent="false" android:title="@string/holo_audio_custom_mode_title" android:key="holo_audio_custom_mode_radio_preference" android:summary="@string/holo_audio_custom_mode_summary" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:persistent="false" android:selectable="false" android:key="holo_audio_mode_category">
+        <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioOffModePreference android:persistent="false" android:selectable="false" android:key="holo_audio_mode_off_preference" />
+        <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioSmartModePreference android:persistent="false" android:selectable="false" android:key="holo_audio_smart_mode_preference" />
+        <com.oplus.settings.feature.sound.holoaudio.view.HoloAudio3DPreference android:selectable="false" android:key="holo_audio_custom_preview" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:key="holo_audio_function_description_preference" android:summary="@string/holo_audio_guide_summary_new" />
+</PreferenceScreen>

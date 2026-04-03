@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.display.breathinglight.color.BreathingLightColorItemView android:id="@id/color_view" android:layout_width="46.0dp" android:layout_height="46.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <com.oplus.settings.widget.FocusTextView android:textSize="12.0sp" android:textColor="@color/coui_preference_secondary_text_color" android:ellipsize="marquee" android:gravity="center" android:id="@id/tv_tip" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:paddingStart="6.549988dp" android:paddingEnd="6.5dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/color_view" />
+</androidx.constraintlayout.widget.ConstraintLayout>

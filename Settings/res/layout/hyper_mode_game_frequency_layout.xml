@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="vertical" android:paddingTop="@dimen/dimen_16" android:paddingBottom="@dimen/dimen_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/dimen_32" android:paddingEnd="@dimen/dimen_32">
+        <TextView android:gravity="center_vertical" android:id="@id/hyper_mode_game_frequency_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/COUIPreferenceTitleStyle" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/hyper_mode_game_frequency_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8" android:layout_marginStart="@dimen/dimen_4" android:layout_marginEnd="@dimen/dimen_4" />
+        <com.coui.appcompat.seekbar.COUISectionSeekBar android:id="@id/hyper_mode_game_frequency_seekbar" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" settings:couiSeekBarMaxWidth="1320.0dp" />
+    </com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>
+    <TextView android:textSize="@dimen/TD05" android:textColor="@color/coui_preference_secondary_text_color" android:id="@id/hyper_mode_game_frequency_desc" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_8" android:layout_marginStart="@dimen/dimen_32" android:layout_marginEnd="@dimen/dimen_32" />
+</LinearLayout>

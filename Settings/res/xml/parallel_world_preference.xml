@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/keywords_parallel_window" android:key="parallel_world_page_title" app:keywords="@string/keywords_parallel_window"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:title="@string/preference_content_introduction_parallel_window" android:key="parallel_world_support_app_list" app:top_margin_type="small" />
+</PreferenceScreen>

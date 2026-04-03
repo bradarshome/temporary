@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/security_settings_biometric_preference_title" android:key="combined_biometrics"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/biometric_settings_category_ways_to_unlock" android:key="combined_biometrics_ways_title" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SquareItemJumpPreference android:icon="@drawable/settings_face_password_ic" android:title="@string/password_guide_face" android:key="biometric_face" settings:keywords="@string/keywords_password_and_security_face" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_blue" />
+        <com.oplus.settings.widget.preference.SquareItemJumpPreference android:icon="@drawable/settings_fingerprint_password_ic" android:title="@string/password_guide_fingerprint" android:key="biometric_fingerprint" settings:keywords="@string/keywords_security_settings_fingerprint_preference_title" settings:tintIconNew="@integer/tint_item_icon_ops" settings:tintType="@integer/tint_icon_orange">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.FINGERPRINT" />
+        </com.oplus.settings.widget.preference.SquareItemJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:persistent="false" android:title="@string/biometric_notice_title" android:key="biometric_notice_statement" android:fragment="com.oplus.settings.feature.security.OplusSecurityAdvancedSettings" settings:layoutCategory="no_icon_and_summary">
+            <intent android:targetPackage="com.android.settings" android:action="oplus.intent.action.settings.BIOMETRIC_NOTICE_STATEMENT" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

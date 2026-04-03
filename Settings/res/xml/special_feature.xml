@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/settings_auxiliary_functions" android:key="special_feature_screen_key"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="special_feature_category_key_top" android:order="0" settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/accessibility_settings" android:key="accessibility_settings" android:order="50" android:fragment="com.oplus.settings.feature.accessibility.OplusAccessibilitySettings" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="special_feature_category_key_motion_sickness_relief" android:order="2">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:layout="@layout/coui_preference" android:title="@string/motion_sickness_relief" android:key="motion_sickness_relief" android:order="150" android:fragment="com.oplus.settings.feature.motionsickness.MotionSicknessReliefSettingFragment" settings:layoutCategory="no_icon" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/ai_assistant_title" android:key="special_feature_category_ai_assistant_key" android:order="5">
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/land_scape_assistant" android:key="land_scape_ai_assistant" android:summary="@string/smart_sidebar_tips" android:order="1250" settings:keywords="@string/keywords_land_scape_assistant" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/settings_auxiliary_functions_window_gesture" android:key="special_feature_category_key_window" android:order="10">
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/flash_back" android:key="flash_back_button" android:summary="@string/flash_back_summary" android:order="450">
+            <intent android:action="oplus.intent.action.AIR_VIEW_MAIN_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/oplus_setting_split_screen_title" android:key="resizeable_screen" android:summary="@string/app_split_screen_summary" android:order="650" android:fragment="com.oplus.settings.feature.stackdivider.SpecialFeatureSplitScreenSettingFragment">
+            <extra android:name="dcs_event_id" android:value="top_level_resizeable_screen" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/leather_case_title" android:key="leather_case_mode" android:summary="@string/leather_case_summary" android:order="1050" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/land_scape_assistant" android:key="land_scape_assistant" android:summary="@string/smart_sidebar_tips" android:order="1250" settings:keywords="@string/keywords_land_scape_assistant" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/content_portal_title" android:key="key_content_portal" android:summary="@string/content_portal_summary_new" android:order="5000" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="special_feature_category_key_gesture" android:order="15">
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/onehandedmode_one_handed_title" android:key="one_handed" android:order="1650" android:fragment="com.oplus.settings.feature.onehanded.OplusOneHandedSettings" settings:searchable="false" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/oplus_other_screen_capture" android:key="key_screen_capture" android:order="1850">
+            <intent android:targetPackage="com.oplus.screenshot" android:action="oplus.intent.action.SCREENSHOT_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/oplus_other_screen_recording" android:key="key_screen_recording" android:order="2050" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/smart_apperceive_control_settings" android:key="gesture_control_settings" android:order="2250" settings:keywords="@string/keywords_smart_apperceive_control_settings">
+            <intent android:action="com.oplus.action.oplusGestureGuide" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/oplus_view_drag" android:key="oplus_view_drag" android:order="2350" android:fragment="com.oplus.settings.feature.viewdrag.OplusViewDragFragment" settings:summary="@string/oplus_view_drag_summary" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/floating_ball" android:key="floating_assistant" android:order="2450">
+            <intent android:action="oplus.intent.action.FLOATING_BALL_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/underwater_camera_title" android:key="underwater_camera" android:order="10000" android:fragment="com.oplus.settings.feature.underwatercamera.UnderwaterCameraFragment" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/settings_auxiliary_functions_mode" android:key="special_feature_category_key_mode" android:order="20">
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/children_space_settings" android:key="key_children_space" android:summary="@string/children_space_settings_tips" android:order="3050" settings:keywords="@string/keywords_children_space_settings">
+            <intent android:action="oplus.intent.action.CHILDREN_MODE_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/simple_mode_title" android:key="simple_mode_key" android:summary="@string/simple_mode_tips" android:order="3450" settings:keywords="@string/key_simple_mode" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/settings_auxiliary_functions_other" android:key="special_feature_category_key" android:order="25">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/ai_power_supply_title" android:key="shut_down_settings" android:order="3550" android:fragment="com.oplus.settings.feature.othersettings.aipower.AiPowerSupplyFragment" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/hyper_mode_title" android:key="key_hyper_mode" android:order="3600" android:fragment="com.oplus.settings.feature.othersettings.hypermode.HyperModeSettingsFragment" />
+        <com.oplus.settings.widget.preference.SettingsNoIconDisabledClickJumpPreference android:title="@string/timepower_settings_title" android:key="timepower_settings" android:order="3650">
+            <intent android:targetPackage="com.android.settings" android:action="android.settings.TIMEPOWER_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconDisabledClickJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/power_button" android:key="power_button" android:order="3850" android:fragment="com.oplus.settings.feature.convenient.PowerButtonSettingsFragment" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:layout="@layout/coui_preference" android:key="google_asssist" android:order="4050" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/oplus_title_red_envelope_assistant" android:key="key_assistant_red_envelope" android:order="4250">
+            <intent android:action="oplus.intent.action.ENVELOP_SETTINGS" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/video_call_portrait_center_new" android:key="portraitCenter_settings" android:summary="@string/video_call_portrait_center_title" android:order="4450" android:fragment="com.oplus.settings.feature.display.portraitcenter.PortraitCenterSettingsFragment" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/video_call_beauty" android:key="video_beauty_settings" android:order="4650" android:fragment="com.oplus.settings.feature.othersettings.videobeauty.VideoBeautySettingFragment" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/camera_3d_effect" android:key="camera_effect_settings" android:order="4850" android:fragment="com.oplus.settings.feature.othersettings.cameraeffect.CameraEffectFragment" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/ai_search" android:key="key_ai_search_pref_key" android:order="5150" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/login_autofill_service_v2" android:key="autofill_apps_entry" android:order="5250" settings:keywords="@string/keywords_autofill_app_new" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/protective_shell_fill_light_title_new" android:key="protective_shell_fill_light" android:summary="@string/protective_shell_fill_light_summary_new" android:order="5450" settings:keywords="@string/keywords_protective_shell_fill_light_title_new" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/non_sensing_certification" android:key="key_non_sensing_certification" android:summary="@string/non_sensing_certification_summary" android:order="5650" settings:keywords="@string/keywords_non_sensing_certification" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/touch_optimization_title" android:key="touch_optimization" android:order="5850" android:fragment="com.oplus.settings.feature.othersettings.touchoptimization.TouchOptimizationFragment" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:persistent="false" android:title="@string/touch_mode" android:key="key_smart_touch_special" android:order="6050" android:fragment="com.oplus.settings.feature.display.smarttouch.SmartTouchFragment" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:targetPackage="com.android.settings" android:title="@string/running_applications_title" android:key="processes_settings" android:order="6250">
+            <intent android:targetPackage="com.android.settings" android:action="android.intent.action.MAIN" android:targetClass="com.oplus.settings.feature.process.RunningApplicationActivity" />
+        </com.oplus.settings.widget.preference.SettingsNoIconJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:persistent="false" android:title="@string/game_bounce_title" android:key="key_game_specific_memory" android:summary="@string/game_bounce_summary" android:order="6450" android:fragment="com.oplus.settings.feature.gamebounce.fragment.GameBounceFragment" settings:keywords="@string/game_bounce_title" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/game_acceleration_switch_title" android:key="key_game_speedup" android:summary="@string/game_acceleration_switch_summary" android:order="6650" />
+        <com.oplus.settings.widget.preference.SettingsNoIconJumpPreference android:title="@string/recommend_settings_title" android:key="recommend_settings" android:order="6850" android:fragment="com.oplus.settings.feature.othersettings.recommends.RecommendSettings" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:layout="@layout/coui_preference" android:title="@string/oplus_otg_connection" android:key="otg_connection" android:order="7050" settings:keywords="@string/keywords_otg_connection" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:persistent="false" android:title="@string/oplus_otg_connection" android:key="otg_connection_opened" android:summary="@string/otg_defaut_opened_summary" android:order="7050" settings:layoutCategory="no_icon" settings:showJumpImage="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:persistent="false" android:title="@string/smart_key_title_master" android:key="key_smart_key" android:summary="@string/smart_key_summary" android:order="7150" android:fragment="com.oplus.settings.feature.smartkey.SmartKeyFragment" settings:tintIconNew="1" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="16.0dp" android:key="key_bottom" android:order="4000" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="special_feature_bottom_recommended" android:order="4001" />
+</PreferenceScreen>

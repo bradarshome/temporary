@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="104.0dp" android:width="104.0dp" />
+            <solid android:color="#b2b2b3" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="69.0dp" android:width="69.0dp" android:drawable="@drawable/ic_user_avatar_for_tint" android:top="0.0dp" android:start="0.0dp" />
+</layer-list>

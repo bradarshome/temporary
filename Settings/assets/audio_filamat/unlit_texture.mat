@@ -1,0 +1,53 @@
+material {
+    name : unlitTexture,
+    culling : none,
+    flipUV : false,
+    parameters : [
+        {
+            type : sampler2d,
+            name : mainTexture
+        },
+		{
+           type : float4,
+           name : fragmentColor
+        },
+		{
+           type : float,
+           name : timeOffset
+        }
+    ],
+    requires : [
+        uv0
+    ],
+	blending : transparent,
+    shadingModel : unlit,
+}
+
+vertex {
+    void materialVertex(inout MaterialVertexInputs material) {
+        mat3 uvTransform;
+        float scale = (1.0f-getTime() + materialParams.timeOffset)*5.0f + 1.0f;
+        float offset = (scale -1.0f)*0.5f;
+        uvTransform[2].x -= offset;
+        uvTransform[2].y -= offset;
+        uvTransform[0].x = scale;
+        uvTransform[1].y = scale;
+        material.uv0 = (uvTransform * vec3(material.uv0.x,material.uv0.y,1.0f)).xy;
+    }
+}
+
+fragment {
+    void material(inout MaterialInputs material) {
+        prepareMaterial(material);
+        vec4 color = texture(materialParams_mainTexture, getUV0());
+		if (color.r > 0.95) {
+			color = vec4(0.0);
+		}
+		float alpha = (1.0f-getTime());
+        // Compute pre-multiplied color
+        //color.a *=(1.0f-getTime());
+        //color.rgb *= color.a;
+
+		material.baseColor = color.r * materialParams.fragmentColor * alpha;
+    }
+}

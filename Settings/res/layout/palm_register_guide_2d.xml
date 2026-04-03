@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="@dimen/register_2d_guide_texture_width"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.settings.feature.spatial.video.AlphaMovieView android:id="@id/guide_view" android:layout_width="277.32812dp" android:layout_height="277.32812dp" />
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/breath_light_color_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/parent_coordinator_layout" android:background="@color/breath_light_color_background" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false">
+        <LinearLayout android:enabled="false" android:ellipsize="end" android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="120.0dp" android:layout_marginRight="10.0dp" android:textAlignment="viewStart" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp">
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/breathing_light_charge_tv" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginLeft="80.0dp" android:layout_marginRight="20.0dp" android:layout_weight="1.0">
+                <TextView android:id="@id/charge_show_color_a" android:background="@color/red" android:layout_width="match_parent" android:layout_height="10.0dp" android:forceDarkAllowed="false" />
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/breath_light_multi_ll" android:layout_width="match_parent" android:layout_height="16.0dp">
+                    <TextView android:id="@id/charge_show_color_b" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" />
+                    <TextView android:id="@id/charge_show_color_c" android:background="@color/blue" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" />
+                </LinearLayout>
+                <TextView android:id="@id/charge_show_color_d" android:background="@color/color_green" android:layout_width="match_parent" android:layout_height="15.0dp" android:forceDarkAllowed="false" />
+            </LinearLayout>
+            <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/breathing_light_power_tv" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginLeft="60.0dp" android:layout_marginRight="40.0dp" android:layout_weight="1.0">
+                <TextView android:id="@id/power_show_color_a" android:background="@color/red" android:layout_width="match_parent" android:layout_height="10.0dp" android:forceDarkAllowed="false" />
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/breath_light_multi_ll" android:layout_width="match_parent" android:layout_height="16.0dp">
+                    <TextView android:id="@id/power_show_color_b" android:background="@color/white" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" />
+                    <TextView android:id="@id/power_show_color_c" android:background="@color/blue" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" android:forceDarkAllowed="false" />
+                </LinearLayout>
+                <TextView android:id="@id/power_show_color_d" android:background="@color/color_green" android:layout_width="match_parent" android:layout_height="15.0dp" android:forceDarkAllowed="false" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.oplus.settings.feature.display.breathinglight.multiled.BreathingLightMultiLedHaloView android:layout_gravity="center_horizontal" android:id="@id/breathing_light_charge_eav" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/breathing_light_animator_top" android:layout_marginRight="10.0dp" android:adjustViewBounds="true" android:forceDarkAllowed="false" app:isMulti="true" />
+        <include layout="@layout/breathing_light_multi_led_power_switch" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>

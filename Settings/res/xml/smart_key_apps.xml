@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/smart_key_app" android:key="parent_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreference android:layout="@layout/my_loading_container" android:key="smart_key_empty" />
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="smart_key_apps_list" />
+</PreferenceScreen>

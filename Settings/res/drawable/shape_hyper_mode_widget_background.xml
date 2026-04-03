@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/hyper_mode_widget_background" />
+    <corners android:radius="@dimen/dimen_14" />
+</shape>

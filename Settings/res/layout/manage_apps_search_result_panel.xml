@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/resultContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/divider" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:forceDarkAllowed="false" />
+    <com.coui.appcompat.grid.COUIPercentWidthFrameLayout android:id="@id/search_content_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/divider" android:layout_centerHorizontal="true" app:gridNumber="@integer/grid_guide_column_preference" app:paddingSize="small" app:paddingType="cardListType" app:underParent="true">
+        <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/resultList" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/emptyContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/search_img_top">
+            <com.oplus.anim.EffectiveAnimationView android:id="@id/img" android:layout_width="@dimen/empty_anim_view_width_new_search" android:layout_height="@dimen/empty_anim_view_height_new_search" android:forceDarkAllowed="false" />
+            <TextView android:textSize="16.0sp" android:textColor="?couiColorLabelTertiary" android:id="@id/empty_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/perm_no_search_results" />
+        </LinearLayout>
+    </com.coui.appcompat.grid.COUIPercentWidthFrameLayout>
+</RelativeLayout>

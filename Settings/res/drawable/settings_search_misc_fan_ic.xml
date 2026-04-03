@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/dimen_4" />
+            <size android:height="@dimen/dimen_16" android:width="@dimen/dimen_16" />
+            <solid android:color="@color/coui_color_additional_blue" />
+        </shape>
+    </item>
+    <item android:height="@dimen/dimen_16" android:width="@dimen/dimen_16" android:drawable="@drawable/msic_fan_ic" android:top="0.0dp" android:start="0.0dp" />
+</layer-list>

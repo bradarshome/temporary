@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <size android:height="@dimen/dimen_42" android:width="@dimen/dimen_42" />
+            <solid android:color="@color/coui_color_additional_blue" />
+        </shape>
+    </item>
+    <item android:height="@dimen/dimen_42" android:width="@dimen/dimen_42" android:drawable="@drawable/ic_android_update" android:top="0.0dp" android:start="0.0dp" />
+</layer-list>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<regions>
+    <region countryCode="994" dateFormat="dd-MM-yyyy" id="AZ" inputmethod="0" key="AZ" locale="az_AZ" name="@string/region_azerbaijan" timeFormat="24" timeZone="Asia/Baku" visible="true" />
+</regions>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="horizontal" android:paddingLeft="@dimen/support_preference_title_padding_start" android:paddingTop="@dimen/dimen_15" android:paddingRight="@dimen/support_preference_title_padding_end" android:paddingBottom="@dimen/dimen_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:baselineAligned="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="@dimen/oplus_font_size_16SP" android:ellipsize="end" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:maxWidth="170.0dp" android:text="@string/application_size_label" android:maxLines="1" />
+    <ImageView android:layout_gravity="bottom" android:layout_width="0.0dp" android:layout_height="1.0px" android:layout_marginLeft="1.0dp" android:layout_marginRight="1.0dp" android:layout_marginBottom="4.0dp" android:src="@android:color/transparent" android:scaleType="center" android:layout_weight="1.0" android:contentDescription="@null" />
+    <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="@dimen/oplus_font_size_14SP" android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:maxLines="1" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

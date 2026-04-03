@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="horizontal" android:id="@id/coui_preference" android:background="@drawable/coui_preference_bg_selector" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/coui_preference_text_margin_left" android:layout_marginEnd="16.0dp" android:layout_marginVertical="12.0dp" style="@style/COUIPreferenceTitleStyle" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="end" android:orientation="vertical" android:id="@id/linear" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginVertical="12.0dp">
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/device_camera_lumo_lin" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:id="@id/device_camera_lumo" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textEnd" android:layout_marginStart="2.0dp" style="@style/TextAppearance.COUI.List.Assignment.End" />
+            </LinearLayout>
+            <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/device_camera_info_front_lin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                <TextView android:id="@id/device_camera_info_front_content" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textEnd" android:layout_marginStart="2.0dp" style="@style/TextAppearance.COUI.List.Assignment.End" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/device_camera_info_ly" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                <TextView android:id="@id/device_camera_info_back_content" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAlignment="textEnd" android:layout_marginStart="2.0dp" style="@style/TextAppearance.COUI.List.Assignment.End" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/img_jump" android:focusable="false" android:clickable="false" android:layout_width="12.0dp" android:layout_height="24.0dp" android:src="@drawable/coui_btn_next" android:layout_marginStart="5.0dp" android:layout_alignParentEnd="true" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

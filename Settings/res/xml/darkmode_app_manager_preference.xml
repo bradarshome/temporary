@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:layout_width="wrap_content" android:layout_height="wrap_content" android:title="@string/third_app_title" android:key="key_dark_mode_setting"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <androidx.preference.Preference android:layout="@layout/dark_mode_third_hint" android:selectable="false" android:key="dark_mode_third_app_hint" />
+    <androidx.preference.Preference android:layout="@layout/dark_mode_no_third_app" android:selectable="false" android:key="dark_mode_third_app_empty" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dark_mode_rec_app_title" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dark_mode_rec_app" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dark_mode_other_app_title" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="dark_mode_other_app" />
+</PreferenceScreen>

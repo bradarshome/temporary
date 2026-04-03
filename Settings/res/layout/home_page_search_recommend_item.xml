@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.textview.COUITextView android:textSize="12.0sp" android:textColor="?couiColorLabelPrimary" android:ellipsize="end" android:gravity="center_vertical" android:background="@drawable/gray_corners_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="158.0dp" android:maxLines="1" android:drawablePadding="@dimen/dimen_4" android:paddingHorizontal="@dimen/dimen_12" android:paddingVertical="@dimen/dimen_6"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

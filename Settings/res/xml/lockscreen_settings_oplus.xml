@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/screenlock_and_password" android:key="lock_settings_picker"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/change_lock_password" android:key="change_lock_password_category" settings:isFirstCategory="true">
+        <com.android.settings.applications.SpacePreference android:layout_height="8.0dp" android:key="password_space" />
+        <com.oplus.settings.feature.password.PasswordTypeItemPreference android:icon="@drawable/ic_change_numeric_password" android:title="@string/oplus_unlock_set_number_title" android:key="change_numeric_pwd" android:summary="@string/oplus_set_numeritipc_password_tip" settings:coui_jump_mark="@null" />
+        <com.oplus.settings.feature.password.PasswordTypeItemPreference android:icon="@drawable/ic_change_complex_password" android:title="@string/oplus_unlock_set_complex_title" android:key="change_complex_pwd" android:summary="@string/oplus_set_complex_password_tip" settings:coui_jump_mark="@null" />
+        <com.oplus.settings.feature.password.PasswordTypeItemPreference android:icon="@drawable/ic_change_pattern_password" android:title="@string/oplus_unlock_set_unlock_mode_pattern" android:key="change_pattern_pwd" android:summary="@string/oplus_set_pattern_password_tip" settings:coui_jump_mark="@null" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.feature.password.PasswordQuickUnlockSwitchPreference android:title="@string/show_pattern_trace" android:key="show_pattern_switch" android:summary="@string/show_pattern_unlock" />
+    <com.oplus.settings.feature.password.PasswordQuickUnlockSwitchPreference android:title="@string/oplus_quick_unlock_switch_title" android:key="quick_unlock" android:summary="@string/oplus_quick_unlock_switch_summary" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.FocusPreference android:title="@string/close_lock_password" android:key="turn_off_guard_key" settings:coui_jump_mark="@null" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPagerFooterPreference android:selectable="false" android:key="lock_pwd_footer" android:summary="@string/remember_lock_pwd_msg_new" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/old_password_category" android:key="delete_old_password_category_key" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.password.FullCardSettingPreference android:title="@string/delete_old_password" android:key="delete_old_password_key" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPagerFooterPreference android:selectable="false" android:key="old_password_time_summary_key" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.RecommendedPreference android:key="lockscreen_bottom_recommended" settings:controller="com.oplus.settings.feature.password.controller.LockScreenRecommendedController" />
+</PreferenceScreen>

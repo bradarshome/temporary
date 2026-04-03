@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/appBarLayout" android:background="@drawable/breathing_light_multi_led_panel_background" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:id="@id/tab_view" android:background="@drawable/breathing_light_multi_led_panel_background" android:layout_width="match_parent" android:layout_height="@dimen/tablayout_small_layout_height" app:tabSelectedTextColor="@color/breath_light_speed" app:tabTextColor="@color/settings_biometric_pwd_btn_text_color_dark_normal" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/divider_line" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:layout_marginLeft="@dimen/common_margin" android:layout_marginRight="@dimen/common_margin" android:alpha="0.0" android:forceDarkAllowed="false" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

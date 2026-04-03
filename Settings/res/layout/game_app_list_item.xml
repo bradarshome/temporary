@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/running_application_item_height" android:paddingStart="@dimen/dimen_16" android:paddingEnd="@dimen/dimen_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" style="@style/PreferenceContent">
+        <ImageView android:id="@id/app_icon" android:layout_width="@dimen/running_application_item_icon_size" android:layout_height="@dimen/running_application_item_icon_size" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dimen_16" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="?android:textAppearanceLarge" android:ellipsize="end" android:id="@id/app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/layout_app_btn" android:layout_toEndOf="@id/app_icon" />
+        <FrameLayout android:id="@id/layout_app_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/support_preference_mark_checkbox_margin_end" android:layout_alignParentEnd="true">
+            <androidx.appcompat.widget.AppCompatCheckBox android:gravity="center" android:id="@id/coui_head_mark" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/coui_btn_check" android:forceDarkAllowed="false" />
+            <ImageView android:gravity="center" android:id="@id/btn_app_remove" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/lang_remove_btn_round" android:forceDarkAllowed="false" />
+        </FrameLayout>
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

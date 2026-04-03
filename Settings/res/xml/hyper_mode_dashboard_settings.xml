@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/hyper_mode_title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/hyper_mode_title" android:key="hyper_mode_master_switch" android:summary="@string/hyper_mode_switch_summary" settings:controller="com.oplus.settings.feature.othersettings.hypermode.HyperModeSwitchController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="hyper_mode_chip" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeChipPreference android:selectable="false" android:key="hyper_mode_chip_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/hyper_mode_system_chip" android:key="hyper_mode_system">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemPreference android:selectable="false" android:key="hyper_mode_system_preference" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/hyper_mode_game_chip" android:key="hyper_mode_game">
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeGameDataPreference android:selectable="false" android:key="hyper_mode_game_preference" android:order="100" />
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeGameFrequencyPreference android:selectable="false" android:key="hyper_mode_game_frequency_cpu" android:order="200" settings:frequency_desc="@string/hyper_mode_game_cpu_desc" settings:frequency_title="@string/hyper_mode_game_cpu_frequency" />
+        <com.oplus.settings.feature.othersettings.hypermode.HyperModeGameFrequencyPreference android:selectable="false" android:key="hyper_mode_game_frequency_ddr" android:order="300" settings:frequency_desc="@string/hyper_mode_game_ddr_desc" settings:frequency_title="@string/hyper_mode_game_ddr_frequency" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

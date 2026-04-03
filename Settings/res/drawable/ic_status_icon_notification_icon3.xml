@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="32.0dp" android:width="31.030304dp" android:viewportWidth="32.0" android:viewportHeight="33.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <group>
+        <clip-path android:pathData="M4,4.5h24v24h-24z" />
+        <path android:fillColor="#2660f5" android:pathData="M10,4.5L22,4.5A6,6 0,0 1,28 10.5L28,22.5A6,6 0,0 1,22 28.5L10,28.5A6,6 0,0 1,4 22.5L4,10.5A6,6 0,0 1,10 4.5z" />
+        <path android:fillColor="@drawable/$ic_status_icon_notification_icon3__0" android:pathData="M10,4.5L22,4.5A6,6 0,0 1,28 10.5L28,22.5A6,6 0,0 1,22 28.5L10,28.5A6,6 0,0 1,4 22.5L4,10.5A6,6 0,0 1,10 4.5z" android:fillAlpha="0.15" />
+        <path android:fillColor="@drawable/$ic_status_icon_notification_icon3__1" android:pathData="M17.889,14.054m3.12,0a3.12,3.12 0,1 0,-6.24 0a3.12,3.12 0,1 0,6.24 0" />
+        <path android:fillColor="@drawable/$ic_status_icon_notification_icon3__2" android:pathData="M19.209,17.835m4.433,0a4.433,4.433 0,1 0,-8.867 0a4.433,4.433 0,1 0,8.867 0" />
+        <path android:fillColor="@drawable/$ic_status_icon_notification_icon3__3" android:pathData="M13.774,17.173m5.44,0a5.44,5.44 0,1 0,-10.88 0a5.44,5.44 0,1 0,10.88 0" />
+    </group>
+</vector>

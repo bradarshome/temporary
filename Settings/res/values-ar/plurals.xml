@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abc_slice_duration_days">
+        <item quantity="zero">قبل %d يوم</item>
+        <item quantity="one">قبل %d يوم</item>
+        <item quantity="two">قبل يومين (%d)</item>
+        <item quantity="few">قبل %d أيام</item>
+        <item quantity="many">قبل %d يومًا</item>
+        <item quantity="other">قبل %d يوم</item>
+    </plurals>
+    <plurals name="abc_slice_duration_min">
+        <item quantity="zero">قبل %d دقيقة</item>
+        <item quantity="one">قبل %d دقيقة</item>
+        <item quantity="two">قبل دقيقتين (%d)</item>
+        <item quantity="few">قبل %d دقائق</item>
+        <item quantity="many">قبل %d دقيقة</item>
+        <item quantity="other">قبل %d دقيقة</item>
+    </plurals>
+    <plurals name="abc_slice_duration_years">
+        <item quantity="zero">قبل %d سنة</item>
+        <item quantity="one">قبل %d سنة</item>
+        <item quantity="two">قبل سنتين (%d)</item>
+        <item quantity="few">قبل %d سنوات</item>
+        <item quantity="many">قبل %d سنة</item>
+        <item quantity="other">قبل %d سنة</item>
+    </plurals>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="zero">شريحة أمان</item>
+        <item quantity="one">شريحة أمان واحدة</item>
+        <item quantity="two">شريحتا أمان</item>
+        <item quantity="few">شرائح أمان</item>
+        <item quantity="many">شريحة أمان</item>
+        <item quantity="other">شريحة أمان</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="zero">قامت ميزة حماية الخصوصية بحماية معلوماتك %1$d مرة</item>
+        <item quantity="one">قامت ميزة حماية الخصوصية بحماية معلوماتك مرة واحدة</item>
+        <item quantity="two">قامت ميزة حماية الخصوصية بحماية معلوماتك مرتين</item>
+        <item quantity="few">قامت ميزة حماية الخصوصية بحماية معلوماتك %1$d مرات</item>
+        <item quantity="many">قامت ميزة حماية الخصوصية بحماية معلوماتك %1$d مرة</item>
+        <item quantity="other">قامت ميزة حماية الخصوصية بحماية معلوماتك %1$d مرة</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="zero">%1$d مرة</item>
+        <item quantity="one">مرة واحدة</item>
+        <item quantity="two">مرتان</item>
+        <item quantity="few">%1$d مرات</item>
+        <item quantity="many">%1$d مرة</item>
+        <item quantity="other">%1$d مرة</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="zero">تم تحديد %d</item>
+        <item quantity="one">تم تحديد %d</item>
+        <item quantity="two">تم تحديد %d</item>
+        <item quantity="few">تم تحديد %d</item>
+        <item quantity="many">تم تحديد %d</item>
+        <item quantity="other">تم تحديد %d</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="zero">سيلتقط النظام الشاشة التي تحتوي على تقرير الخطأ خلال %1$d ثانية.</item>
+        <item quantity="one">سيلتقط النظام الشاشة التي تحتوي على تقرير الأخطاء في %1$d من الثواني.</item>
+        <item quantity="two">سيلتقط النظام الشاشة التي تحتوي على تقرير الخطأ خلال ثانيتين.</item>
+        <item quantity="few">سيلتقط النظام الشاشة التي تحتوي على تقرير الخطأ خلال %1$d ثوانٍ.</item>
+        <item quantity="many">سيلتقط النظام الشاشة التي تحتوي على تقرير الخطأ خلال %1$d ثانية.</item>
+        <item quantity="other">سيلتقط النظام الشاشة التي تحتوي على تقرير الأخطاء في %1$d من الثواني.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="zero">تم حفظ %d زوج لاسم المستخدم وكلمة المرور في \"كلمات المرور\".</item>
+        <item quantity="one">تم حفظ %d من ثنائيات اسم المستخدم وكلمة المرور في كلمات المرور.</item>
+        <item quantity="two">تم حفظ زوجين لاسم المستخدم وكلمة المرور في \"كلمات المرور\".</item>
+        <item quantity="few">تم حفظ %d من ثنائيات اسم المستخدم وكلمة المرور في كلمات المرور.</item>
+        <item quantity="many">تم حفظ %d زوجًا لاسم المستخدم وكلمة المرور في \"كلمات المرور\".</item>
+        <item quantity="other">تم حفظ %d من ثنائيات اسم المستخدم وكلمة المرور في كلمات المرور.</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">صفحة %1$d من %2$d</item>
+        <item quantity="one">صفحة %1$d من %2$d</item>
+        <item quantity="two">صفحة %1$d من %2$d</item>
+        <item quantity="few">صفحة %1$d من %2$d</item>
+        <item quantity="many">صفحة %1$d من %2$d</item>
+        <item quantity="other">صفحة %1$d من %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="zero">متاح مرة أخرى بعد %d ثانية</item>
+        <item quantity="one">حاول مرة أخرى خلال ثانية واحدة</item>
+        <item quantity="two">متاح مرة أخرى بعد ثانيتين</item>
+        <item quantity="few">متاح مرة أخرى بعد %d ثوانٍ</item>
+        <item quantity="many">متاح مرة أخرى بعد %d ثانية</item>
+        <item quantity="other">حاول مرة أخرى خلال %d ثانية</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="zero">٠ مرة</item>
+        <item quantity="one">مرة واحدة</item>
+        <item quantity="two">مرتان</item>
+        <item quantity="few">%s مرات</item>
+        <item quantity="many">%s مرة</item>
+        <item quantity="other">%s مرة</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="zero">%s س</item>
+        <item quantity="one">ساعة واحدة</item>
+        <item quantity="two">%s س</item>
+        <item quantity="few">%s س</item>
+        <item quantity="many">%s س</item>
+        <item quantity="other">%s س</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="zero">%s د</item>
+        <item quantity="one">دقيقة واحدة</item>
+        <item quantity="two">%s د</item>
+        <item quantity="few">%s د</item>
+        <item quantity="many">%s د</item>
+        <item quantity="other">%s د</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="zero">%s ث</item>
+        <item quantity="one">ثانية واحدة</item>
+        <item quantity="two">%s ث</item>
+        <item quantity="few">%s ث</item>
+        <item quantity="many">%s ث</item>
+        <item quantity="other">%s ث</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="zero">تم منح %1$d إذن</item>
+        <item quantity="one">تم منح %1$d من الأذونات</item>
+        <item quantity="two">تم منح إذنين</item>
+        <item quantity="few">تم منح %1$d أذونات</item>
+        <item quantity="many">تم منح %1$d إذنًا</item>
+        <item quantity="other">تم منح %1$d من الأذونات</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="zero">%s مرة</item>
+        <item quantity="one">مرة واحدة</item>
+        <item quantity="two">مرتان</item>
+        <item quantity="few">%s مرات</item>
+        <item quantity="many">%s مرة</item>
+        <item quantity="other">%s مرة</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="zero">%s تطبيق</item>
+        <item quantity="one">%s من التطبيقات</item>
+        <item quantity="two">تطبيقان</item>
+        <item quantity="few">%s تطبيقات</item>
+        <item quantity="many">%s تطبيقًا</item>
+        <item quantity="other">%s من التطبيقات</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="zero">%s د</item>
+        <item quantity="one">١ د</item>
+        <item quantity="two">%s د</item>
+        <item quantity="few">%s د</item>
+        <item quantity="many">%s د</item>
+        <item quantity="other">%s د</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="zero">%s ث</item>
+        <item quantity="one">%s ث</item>
+        <item quantity="two">%s ث</item>
+        <item quantity="few">%s ث</item>
+        <item quantity="many">%s ث</item>
+        <item quantity="other">%s ث</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="zero">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد %d محاولة غير صحيحة.</item>
+        <item quantity="one">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد محاولة واحدة غير صحيحة.</item>
+        <item quantity="two">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد محاولتين غير صحيحتين.</item>
+        <item quantity="few">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد %d محاولات غير صحيحة.</item>
+        <item quantity="many">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد %d محاولة غير صحيحة.</item>
+        <item quantity="other">لا يمكن استخدام كلمة المرور القديمة لإعادة التعيين بعد %d محاولة غير صحيحة.</item>
+    </plurals>
+    <plurals name="lockscreen_quick_affordances_summary">
+        <item quantity="zero">بدون قفل شاشة</item>
+        <item quantity="one">%1$s</item>
+        <item quantity="two">\"%1$s\" و\"%2$s\"</item>
+        <item quantity="few">\"%1$s\" و\"%2$s\"</item>
+        <item quantity="many">\"%1$s\" و\"%2$s\"</item>
+        <item quantity="other">\"%1$s\" و\"%2$s\"</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="zero">%d وكيل موثوق نشط</item>
+        <item quantity="one">وكيل واحد معتمد نشط</item>
+        <item quantity="two">وكيلان موثوقان نشيطان</item>
+        <item quantity="few">%d وكلاء موثوقين نشطين</item>
+        <item quantity="many">%d وكيلاً موثوقًا نشطًا</item>
+        <item quantity="other">%d وكيل معتمد نشط</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="zero">استخدمت %1$d تطبيق الذاكرةَ خلال آخر %2$s</item>
+        <item quantity="one">الذاكرة المستخدَمة لتطبيق ١ في آخر %2$s</item>
+        <item quantity="two">استخدم تطبيقان الذاكرةَ خلال آخر %2$s</item>
+        <item quantity="few">استخدمَت %1$d تطبيقات الذاكرة خلال آخر %2$s</item>
+        <item quantity="many">استخدم %1$d تطبيقًا الذاكرةَ خلال آخر %2$s</item>
+        <item quantity="other">الذاكرة المستخدَمة لـ %1$d من التطبيقات في آخر %2$s</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">إشعار جديد واحد (%d)</item>
+        <item quantity="two">إشعاران جديدان (%d)</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d إشعار جديد</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="zero">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+        <item quantity="one">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+        <item quantity="two">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+        <item quantity="few">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+        <item quantity="many">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+        <item quantity="other">إذا قمت بإدخال كلمة المرور الجديدة بشكل غير صحيح ٥ مرات، فسيظل بإمكانك استخدام كلمة المرور القديمة لإعادة تعيينها لمدة %1$d س و%2$d د.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="zero">كلمة مرور غير صحيحة. متبقٍ %d محاولة.</item>
+        <item quantity="one">كلمة مرور غير صحيحة. متبقٍ محاولة واحدة.</item>
+        <item quantity="two">كلمة مرور غير صحيحة. متبقٍ محاولتان.</item>
+        <item quantity="few">كلمة مرور غير صحيحة. متبقٍ %d محاولات.</item>
+        <item quantity="many">كلمة مرور غير صحيحة. متبقٍ %d محاولة.</item>
+        <item quantity="other">كلمة مرور غير صحيحة. متبقٍ %d محاولة.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="zero">يمكن تحسين %1$d عنصر</item>
+        <item quantity="one">يمكن تحسين %1$d من العناصر</item>
+        <item quantity="two">يمكن تحسين عنصرين</item>
+        <item quantity="few">يمكن تحسين %1$d عناصر</item>
+        <item quantity="many">يمكن تحسين %1$d عنصرًا</item>
+        <item quantity="other">يمكن تحسين %1$d من العناصر</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="zero">يحتوي %1$d تطبيق على أذونات غير ضرورية.</item>
+        <item quantity="one">يحتوي تطبيق واحد على أذونات غير ضرورية.</item>
+        <item quantity="two">يحتوي تطبيقان على أذونات غير ضرورية.</item>
+        <item quantity="few">تحتوي %1$d تطبيقات على أذونات غير ضرورية.</item>
+        <item quantity="many">يحتوي %1$d تطبيقًا على أذونات غير ضرورية.</item>
+        <item quantity="other">يحتوي %1$d تطبيق على أذونات غير ضرورية.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="zero">إجابة خاطئة. باقٍ %1$d محاولة.</item>
+        <item quantity="one">إجابة خاطئة. باقٍ محاولة واحدة.</item>
+        <item quantity="two">إجابة خاطئة. باقٍ محاولتان.</item>
+        <item quantity="few">إجابة خاطئة. باقٍ %1$d محاولات.</item>
+        <item quantity="many">إجابة خاطئة. باقٍ %1$d محاولة.</item>
+        <item quantity="other">إجابة خاطئة. باقٍ %1$d محاولة.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="zero">حاول مرة أخرى خلال %d دقيقة.</item>
+        <item quantity="one">حاول مرة أخرى خلال دقيقة واحدة.</item>
+        <item quantity="two">حاول مرة أخرى خلال دقيقتين.</item>
+        <item quantity="few">حاول مرة أخرى خلال %d دقائق.</item>
+        <item quantity="many">حاول مرة أخرى خلال %d دقيقة.</item>
+        <item quantity="other">حاول مرة أخرى خلال %d دقيقة.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="zero">حاول مرة أخرى خلال %d ثانية</item>
+        <item quantity="one">حاول مرة أخرى خلال ثانية واحدة</item>
+        <item quantity="two">حاول مرة أخرى خلال ثانيتين</item>
+        <item quantity="few">حاول مرة أخرى خلال %d ثوانٍ</item>
+        <item quantity="many">حاول مرة أخرى خلال %d ثانية</item>
+        <item quantity="other">حاول مرة أخرى خلال %d ثانية</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">%d إشعار جديد</item>
+        <item quantity="one">%d من الإشعارات الجديدة</item>
+        <item quantity="two">إشعاران جديدان</item>
+        <item quantity="few">%d إشعارات جديدة</item>
+        <item quantity="many">%d إشعارًا جديدًا</item>
+        <item quantity="other">%d من الإشعارات الجديدة</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="zero">حاول مرة أخرى خلال %d ث</item>
+        <item quantity="one">حاول مرة أخرى بعد %d من الثواني</item>
+        <item quantity="two">حاول مرة أخرى خلال %d ث</item>
+        <item quantity="few">حاول مرة أخرى خلال %d ث</item>
+        <item quantity="many">حاول مرة أخرى خلال %d ث</item>
+        <item quantity="other">حاول مرة أخرى بعد %d من الثواني</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="zero">تم إغلاق %1$d تطبيق، تم تحرير %2$.2f م.ب</item>
+        <item quantity="one">تم إغلاق %1$d من التطبيقات، تم تحرير %2$.2f م.ب من المساحة</item>
+        <item quantity="two">تم إغلاق تطبيقين، تم تحرير %2$.2f م.ب</item>
+        <item quantity="few">تم إغلاق %1$d تطبيقات، تم تحرير %2$.2f م.ب</item>
+        <item quantity="many">تم إغلاق %1$d تطبيقًا، تم تحرير %2$.2f م.ب</item>
+        <item quantity="other">تم إغلاق %1$d من التطبيقات، تم تحرير %2$.2f م.ب من المساحة</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">تم قفل %1$d من التطبيقات</item>
+        <item quantity="other">تم قفل %1$d من التطبيقات</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">تم حظر مدة %1$d من الوقت</item>
+        <item quantity="other">تم الحظر %1$d من المرات</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">%1$d من المكالمات</item>
+        <item quantity="other">%1$d من المكالمات</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">%1$d من رسائل SMS</item>
+        <item quantity="other">%1$d من رسائل SMS</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">تم التعرف على عدد %1$d من الأرقام</item>
+        <item quantity="other">تم تحديد %1$d من الأرقام</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">تمت حماية %1$d من عمليات الدفع</item>
+        <item quantity="other">تمت حماية %1$d من عمليات الدفع</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">تم حظر مدة %1$d من الوقت</item>
+        <item quantity="other">تم الحظر %1$d من المرات</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">تمت حماية %1$d عنصر خاص بالمعلومات الشخصية</item>
+        <item quantity="other">تمت حماية %1$d عناصر خاصة بالمعلومات الشخصية</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">تم حظر عدد %1$d من المحطات الرئيسية الوهمية</item>
+        <item quantity="other">تم حظر %1$d من المحطات الرئيسية الوهمية</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="zero">يمكن تحسين %1$d عنصر</item>
+        <item quantity="one">يمكن تحسين %1$d من العناصر</item>
+        <item quantity="two">يمكن تحسين عنصرين</item>
+        <item quantity="few">يمكن تحسين %1$d عناصر</item>
+        <item quantity="many">يمكن تحسين %1$d عنصرًا</item>
+        <item quantity="other">يمكن تحسين %1$d من العناصر</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="zero">تم منح الإذن إلى %1$d تطبيق</item>
+        <item quantity="one">تم منح الإذن إلى %1$d من التطبيقات</item>
+        <item quantity="two">تم منح الإذن إلى تطبيقين</item>
+        <item quantity="few">تم منح الإذن إلى %1$d تطبيقات</item>
+        <item quantity="many">تم منح الإذن إلى %1$d تطبيقًا</item>
+        <item quantity="other">تم منح الإذن إلى %1$d من التطبيقات</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="zero">%1$d تطبيق قيد التشغيل</item>
+        <item quantity="one">%1$d تطبيق قيد التشغيل</item>
+        <item quantity="two">تطبيقان قيد التشغيل</item>
+        <item quantity="few">%1$d تطبيقات قيد التشغيل</item>
+        <item quantity="many">%1$d تطبيقًا قيد التشغيل</item>
+        <item quantity="other">%1$d من التطبيقات قيد التشغيل</item>
+    </plurals>
+</resources>

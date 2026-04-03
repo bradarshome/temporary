@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/breathing_light_eav" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerCrop" android:adjustViewBounds="true" android:forceDarkAllowed="false" app:anim_loop="true" />
+    <TextView android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/breath_light_animation_title_margin_top" android:layout_marginStart="@dimen/breath_light_animation_text_margin" android:layout_marginEnd="@dimen/breath_light_animation_text_margin" style="@style/COUIPreferenceTitleStyle" />
+    <TextView android:textSize="12.0sp" android:id="@id/tv_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/breath_light_animation_tip_margin_top" android:layout_marginStart="@dimen/breath_light_animation_text_margin" android:layout_marginEnd="@dimen/breath_light_animation_text_margin" />
+</LinearLayout>

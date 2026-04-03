@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="?couiColorSecondNeutral" android:id="@id/send_email_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/privacy_email_verification_margin" />
+    <com.coui.appcompat.edittext.COUICodeInputView android:id="@id/code_input_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_below="@id/send_email_view" />
+    <TextView android:textSize="14.0sp" android:textColor="?couiColorSecondNeutral" android:id="@id/send_status_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/code_input_view" android:layout_marginEnd="@dimen/privacy_email_verification_margin" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="14.0sp" android:textColor="?couiColorPrimaryText" android:id="@id/resend_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/code_input_view" android:layout_marginEnd="@dimen/privacy_email_verification_margin" android:layout_alignParentEnd="true" />
+</RelativeLayout>

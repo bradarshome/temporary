@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="@dimen/face_enroll_guide_paddingTop" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.anim.EffectiveAnimationView android:id="@id/enroll_complete_check" android:layout_width="90.0dp" android:layout_height="90.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    <TextView android:id="@id/enroll_complete_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/face_enroll_completed_title" app:layout_constraintTop_toBottomOf="@id/enroll_complete_check" style="@style/FaceEnrollLargeTitle" />
+    <TextView android:id="@id/enroll_complete_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/face_enroll_completed_sub_title" app:layout_constraintTop_toBottomOf="@id/enroll_complete_title" style="@style/BiometricEnrollTipsText_Face" />
+    <com.oplus.settings.widget.LevelFontTextView android:id="@id/face_sheild" android:text="@string/oplus_face_enroll_security_hint" android:drawableStart="@drawable/security_shield" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/FooterNoticeStyle" />
+</androidx.constraintlayout.widget.ConstraintLayout>

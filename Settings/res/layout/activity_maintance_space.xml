@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/root_rl" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/main_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.core.widget.NestedScrollView android:id="@id/scrollView" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/oplus_font_size_9" android:textStyle="bold" android:textColor="@color/coui_preference_title_color_normal" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dimen_17" android:text="@string/repair_model" />
+                <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="@color/coui_color_primary_neutral" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_24" android:layout_marginTop="@dimen/dimen_26" android:layout_marginRight="@dimen/dimen_24" android:text="@string/what_is_repair_model_new" />
+                <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorSecondNeutral" android:id="@id/attention_part1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_24" android:layout_marginTop="@dimen/dimen_17" android:layout_marginRight="@dimen/dimen_24" android:text="@string/repair_model_attention_part1_new" />
+                <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorSecondNeutral" android:id="@id/attention_part2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_24" android:layout_marginTop="@dimen/dimen_8" android:layout_marginRight="@dimen/dimen_24" android:text="@string/repair_model_attention_part2_new" />
+                <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorSecondNeutral" android:id="@id/attention_part3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_24" android:layout_marginTop="@dimen/dimen_8" android:layout_marginRight="@dimen/dimen_24" android:text="@string/repair_model_attention_part3" />
+                <TextView android:textSize="@dimen/oplus_font_size_14" android:textColor="?couiColorSecondNeutral" android:id="@id/attention_part4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/dimen_24" android:layout_marginTop="@dimen/dimen_8" android:layout_marginRight="@dimen/dimen_24" android:text="@string/repair_model_attention_part4" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <com.coui.appcompat.button.COUIButton android:layout_gravity="center_horizontal" android:id="@id/enter_ms" android:layout_width="220.0dp" android:layout_height="wrap_content" android:text="@string/start_repair_model" android:maxLines="2" android:singleLine="false" android:layout_marginVertical="@dimen/dimen_20" style="?couiButtonColorfulDefaultStyle" />
+    </LinearLayout>
+    <include layout="@layout/common_appbar_layout" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

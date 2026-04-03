@@ -1,0 +1,103 @@
+.class Lcom/android/settings/development/storage/SharedDataUtils;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field private static final BLOB_EXPIRY_PATTERN:Ljava/lang/String; = "MMM dd, yyyy HH:mm:ss z"
+
+.field static final BLOB_KEY:Ljava/lang/String; = "BLOB_KEY"
+
+.field private static final CALENDAR:Landroid/icu/util/Calendar;
+
+.field private static final FORMATTER:Landroid/icu/text/SimpleDateFormat;
+
+.field static final LEASE_VIEW_REQUEST_CODE:I = 0x1fac
+
+.field static final LEASE_VIEW_RESULT_CODE_FAILURE:I = -0x1
+
+.field static final LEASE_VIEW_RESULT_CODE_SUCCESS:I = 0x1
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Landroid/icu/text/SimpleDateFormat;
+
+    const-string v1, "MMM dd, yyyy HH:mm:ss z"
+
+    invoke-direct {v0, v1}, Landroid/icu/text/SimpleDateFormat;-><init>(Ljava/lang/String;)V
+
+    sput-object v0, Lcom/android/settings/development/storage/SharedDataUtils;->FORMATTER:Landroid/icu/text/SimpleDateFormat;
+
+    invoke-static {}, Landroid/icu/util/TimeZone;->getDefault()Landroid/icu/util/TimeZone;
+
+    move-result-object v0
+
+    invoke-static {}, Ljava/util/Locale;->getDefault()Ljava/util/Locale;
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/icu/util/Calendar;->getInstance(Landroid/icu/util/TimeZone;Ljava/util/Locale;)Landroid/icu/util/Calendar;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/android/settings/development/storage/SharedDataUtils;->CALENDAR:Landroid/icu/util/Calendar;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static formatSize(J)Ljava/lang/String;
+    .locals 2
+
+    long-to-double p0, p0
+
+    const-wide/high16 v0, 0x4130000000000000L    # 1048576.0
+
+    div-double/2addr p0, v0
+
+    invoke-static {p0, p1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    move-result-object p0
+
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    move-result-object p0
+
+    const-string p1, "%.2f MB"
+
+    invoke-static {p1, p0}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static formatTime(J)Ljava/lang/String;
+    .locals 1
+
+    sget-object v0, Lcom/android/settings/development/storage/SharedDataUtils;->CALENDAR:Landroid/icu/util/Calendar;
+
+    invoke-virtual {v0, p0, p1}, Landroid/icu/util/Calendar;->setTimeInMillis(J)V
+
+    sget-object p0, Lcom/android/settings/development/storage/SharedDataUtils;->FORMATTER:Landroid/icu/text/SimpleDateFormat;
+
+    invoke-virtual {v0}, Landroid/icu/util/Calendar;->getTime()Ljava/util/Date;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Landroid/icu/text/DateFormat;->format(Ljava/util/Date;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method

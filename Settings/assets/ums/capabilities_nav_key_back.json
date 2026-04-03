@@ -1,0 +1,92 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000282",
+      "key": "com.android.settings.open_vibrate_back_switch_on",
+      "packageName": "com.android.settings",
+      "name": "打开返回时振动",
+      "version": "1.0.3",
+      "versionCode": "1000003",
+      "tags": [
+        "系统导航方式",
+        "返回时振动"
+      ],
+      "description": "返回时振动属于开关类设置项，主要功能是打开返回时振动。打开返回时振动是返回时振动设置项的一个具体操作指令，主要用于手势返回时候触发振动提醒。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_SETTINGS",
+          "attributes": {
+            "method": "PUT",
+            "extras": [
+              {
+                "key": "gesture_side_back_vibrate_enable",
+                "type": "int32",
+                "value": "1"
+              }
+            ],
+            "settingType": "SECURE",
+            "defaultValue": "1"
+          }
+        },
+        "protocolVariants": [
+          {
+            "type": "ApiProxy",
+            "apiType": "ANDROID_CONTENT_PROVIDER",
+            "attributes": {
+              "authority": "com.android.settings.ums_service_provider",
+              "type": "CALL",
+              "method": "open_navigation_key_back"
+            },
+            "appPackageName": "com.android.settings",
+            "appVersionCode": "15001001-"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1000283",
+      "key": "com.android.settings.close_vibrate_back_switch_off",
+      "packageName": "com.android.settings",
+      "name": "关闭返回时振动",
+      "version": "1.0.3",
+      "versionCode": "1000003",
+      "tags": [
+        "系统导航方式",
+        "返回时振动"
+      ],
+      "description": "返回时振动属于开关类设置项，主要功能是关闭返回时振动。关闭返回时振动是返回时振动设置项的一个具体操作指令，主要用于手持返回时候不触发振动提醒。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_SETTINGS",
+          "attributes": {
+            "method": "PUT",
+            "extras": [
+              {
+                "key": "gesture_side_back_vibrate_enable",
+                "type": "int32",
+                "value": "0"
+              }
+            ],
+            "settingType": "SECURE",
+            "defaultValue": "0"
+          }
+        },
+        "protocolVariants": [
+          {
+            "type": "ApiProxy",
+            "apiType": "ANDROID_CONTENT_PROVIDER",
+            "attributes": {
+              "authority": "com.android.settings.ums_service_provider",
+              "type": "CALL",
+              "method": "close_navigation_key_back"
+            },
+            "appPackageName": "com.android.settings",
+            "appVersionCode": "15001001-"
+          }
+        ]
+      }
+    }
+  ]
+}

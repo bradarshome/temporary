@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/keywords_auto_layout" android:key="auto_layout_page_title" app:keywords="@string/keywords_auto_layout"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.oplus.settings.feature.display.autolayout.AutoLayoutGuidePreference android:layout="@layout/preference_auto_layout" android:selectable="false" android:key="auto_layout_guide" app:isPreferenceVisible="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="auto_layout_support_app_list" app:isFirstCategory="false" />
+    <Preference android:enabled="false" android:layout="@layout/preference_auto_layout_place_holder" android:key="auto_layout_place_holder" app:isPreferenceVisible="false" />
+</PreferenceScreen>

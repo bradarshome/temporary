@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/coui_color_background_with_card" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/quick_app_fragment_recycle_view" android:paddingBottom="30.0dp" android:focusable="false" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <View android:layout_gravity="center_horizontal" android:id="@id/quick_app_fragment_divider_line" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/divider_background_height" android:alpha="0.0" android:layout_marginStart="@dimen/common_margin" android:layout_marginEnd="@dimen/common_margin" android:forceDarkAllowed="false" />
+    <LinearLayout android:gravity="center" android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/loading_layout" android:background="@color/coui_color_background_with_card" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.coui.appcompat.progressbar.COUILoadingView android:layout_width="wrap_content" android:layout_height="wrap_content" style="?couiLoadingViewLargeStyle" />
+    </LinearLayout>
+</FrameLayout>

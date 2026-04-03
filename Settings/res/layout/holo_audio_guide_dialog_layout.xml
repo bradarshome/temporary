@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.dialog.widget.COUIMaxHeightNestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/COUIAlertDialogCustomScrollViewStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/holo_audio_panel_guide_margin" android:paddingEnd="@dimen/holo_audio_panel_guide_margin">
+        <FrameLayout android:id="@id/content_fl" android:layout_width="@dimen/holo_audio_guide_view_size" android:layout_height="@dimen/holo_audio_guide_view_size" android:layout_marginTop="@dimen/holo_audio_panel_view_margin_top" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/guide_video_view_default_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/holo_video_default_bg" android:scaleType="fitXY" />
+            <ImageView android:id="@id/guide_video_view_video_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/holo_audio_video_bg" android:scaleType="fitXY" />
+            <com.oplus.settings.widget.transparentvideo.GLVideoView android:id="@id/guide_video_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioPreviewView android:layout_gravity="center_horizontal" android:id="@id/holo_audio_guide_start_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/holo_audio_guide_play_view_margin_bottom" android:layout_below="@id/content_fl" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/holo_audio_guide_start_play">
+            <com.coui.appcompat.textview.COUITextView android:textAppearance="?couiTextHeadlineS" android:textColor="?couiColorLabelPrimary" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/holo_audio_panel_guide_title_margin_bottom" android:text="@string/holo_audio" />
+            <com.coui.appcompat.textview.COUITextView android:textAppearance="@style/couiTextAppearanceArticleBody" android:textColor="?couiColorLabelSecondary" android:gravity="center_horizontal" android:layout_gravity="center" android:id="@id/summary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/holo_audio_panel_guide_summary_margin_bottom" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.coui.appcompat.dialog.widget.COUIMaxHeightNestedScrollView>

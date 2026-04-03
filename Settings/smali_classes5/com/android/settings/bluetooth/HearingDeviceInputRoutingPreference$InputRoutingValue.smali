@@ -1,0 +1,27 @@
+.class public interface abstract annotation Lcom/android/settings/bluetooth/HearingDeviceInputRoutingPreference$InputRoutingValue;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/settings/bluetooth/HearingDeviceInputRoutingPreference;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x2609
+    name = "InputRoutingValue"
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->SOURCE:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+
+# static fields
+.field public static final BUILTIN_MIC:I = 0x1
+
+.field public static final HEARING_DEVICE:I

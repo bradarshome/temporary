@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="12.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/storage_content_horizontal_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/txt_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/storage_summary_padding">
+        <RelativeLayout android:id="@id/size_layout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="?couiTextAppearanceHeadline1" android:textColor="?couiColorLabelPrimary" android:id="@id/txt_used" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textStyle="bold" android:textColor="?couiColorLabelPrimary" android:id="@id/txt_delimiter" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="|" android:layout_alignBaseline="@id/txt_used" android:layout_marginStart="8.0dp" android:layout_marginEnd="8.0dp" android:layout_toEndOf="@id/txt_used" />
+            <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorLabelPrimary" android:id="@id/txt_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBaseline="@id/txt_used" android:layout_toEndOf="@id/txt_delimiter" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/computing_tip_panel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true">
+            <TextView android:textAppearance="?couiTextAppearanceHeadline2" android:textColor="?couiColorLabelPrimary" android:id="@id/txt_computing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/computing_storage_size" />
+            <com.oplus.anim.EffectiveAnimationView android:layout_gravity="bottom" android:id="@id/dot_anime_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:anim_autoPlay="true" app:anim_loop="true" app:anim_repeatMode="restart" />
+        </LinearLayout>
+    </FrameLayout>
+    <com.coui.appcompat.cardview.COUICardView android:id="@id/card_view" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="6.0dp" android:layout_below="@id/txt_layout" android:forceDarkAllowed="false" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="10.0dp">
+        <RelativeLayout android:id="@id/re_ratio_bar" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.oplus.settings.feature.storage.widgets.ColorfulRatioBar android:id="@id/ratio_bar" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </RelativeLayout>
+    </com.coui.appcompat.cardview.COUICardView>
+</RelativeLayout>

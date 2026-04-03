@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.oplus.anim.EffectiveAnimationView android:id="@id/empty_iv" android:layout_width="@dimen/empty_anim_view_width_no_file" android:layout_height="@dimen/empty_anim_view_height_no_file" android:forceDarkAllowed="false" />
+    <TextView android:textSize="16.0sp" android:textColor="?couiColorHintNeutral" android:gravity="center" android:id="@id/emptybottle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/empty_file" />
+</LinearLayout>

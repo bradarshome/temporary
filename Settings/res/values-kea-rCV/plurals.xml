@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="abount_phone_security_chip_title_new">
+        <item quantity="zero">965537_Security chips</item>
+        <item quantity="one">965536_Security chip</item>
+        <item quantity="two">965539_Security chips</item>
+        <item quantity="few">965538_Security chips</item>
+        <item quantity="many">965540_Security chips</item>
+        <item quantity="other">965535_Security chips</item>
+    </plurals>
+    <plurals name="action_record_protected_count">
+        <item quantity="zero">921847_Privacy protection protected your info %1$d times</item>
+        <item quantity="one">921845_Privacy protection protected your info %1$d time</item>
+        <item quantity="two">921849_Privacy protection protected your info %1$d times</item>
+        <item quantity="few">921848_Privacy protection protected your info %1$d times</item>
+        <item quantity="many">921850_Privacy protection protected your info %1$d times</item>
+        <item quantity="other">921846_Privacy protection protected your info %1$d times</item>
+    </plurals>
+    <plurals name="action_record_today_num">
+        <item quantity="zero">925476_%1$d times</item>
+        <item quantity="one">925475_%1$d time</item>
+        <item quantity="two">925478_%1$d times</item>
+        <item quantity="few">925477_%1$d times</item>
+        <item quantity="many">925479_%1$d times</item>
+        <item quantity="other">925474_%1$d times</item>
+    </plurals>
+    <plurals name="already_selected_item_count">
+        <item quantity="zero">874212_%d selected</item>
+        <item quantity="one">168910_%d selected</item>
+        <item quantity="two">874215_%d selected</item>
+        <item quantity="few">874213_%d selected</item>
+        <item quantity="many">874214_%d selected</item>
+        <item quantity="other">837129_%d selected</item>
+    </plurals>
+    <plurals name="bugreport_countdown">
+        <item quantity="zero">871616_The system will capture the screen containing the error report in %1$d seconds.</item>
+        <item quantity="one">73059_The system will capture the screen containing the error report in %1$d second.</item>
+        <item quantity="two">871619_The system will capture the screen containing the error report in %1$d seconds.</item>
+        <item quantity="few">871617_The system will capture the screen containing the error report in %1$d seconds.</item>
+        <item quantity="many">871618_The system will capture the screen containing the error report in %1$d seconds.</item>
+        <item quantity="other">836113_The system will capture the screen containing the error report in %1$d seconds.</item>
+    </plurals>
+    <plurals name="codebook_saved_account_number">
+        <item quantity="zero">984225_%d username and password pairs are saved in \"Passwords\".</item>
+        <item quantity="one">984223_%d username and password pair is saved in \"Passwords\".</item>
+        <item quantity="two">984227_%d username and password pairs are saved in \"Passwords\".</item>
+        <item quantity="few">984226_%d username and password pairs are saved in \"Passwords\".</item>
+        <item quantity="many">984228_%d username and password pairs are saved in \"Passwords\".</item>
+        <item quantity="other">984224_%d username and password pairs are saved in \"Passwords\".</item>
+    </plurals>
+    <plurals name="coui_page_indicator_description">
+        <item quantity="zero">1057060_Page %1$d of %2$d</item>
+        <item quantity="one">1057058_Page %1$d of %2$d</item>
+        <item quantity="two">1057062_Page %1$d of %2$d</item>
+        <item quantity="few">1057061_Page %1$d of %2$d</item>
+        <item quantity="many">1057063_Page %1$d of %2$d</item>
+        <item quantity="other">1057059_Page %1$d of %2$d</item>
+    </plurals>
+    <plurals name="forbidden_tip_with_finger">
+        <item quantity="zero">989206_Available again after %d seconds</item>
+        <item quantity="one">989205_Try again in %d second</item>
+        <item quantity="two">989208_Available again after %d seconds</item>
+        <item quantity="few">989207_Available again after %d seconds</item>
+        <item quantity="many">989209_Available again after %d seconds</item>
+        <item quantity="other">989204_Try again in %d seconds</item>
+    </plurals>
+    <plurals name="game_bounce_data_frequency">
+        <item quantity="zero">978348_0 times</item>
+        <item quantity="one">978349_1 time</item>
+        <item quantity="two">978352_%s times</item>
+        <item quantity="few">978351_%s times</item>
+        <item quantity="many">978353_%s times</item>
+        <item quantity="other">978350_%s times</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_hour_new">
+        <item quantity="zero">975962_%s h</item>
+        <item quantity="one">975960_1 h</item>
+        <item quantity="two">975964_%s h</item>
+        <item quantity="few">975963_%s h</item>
+        <item quantity="many">975965_%s h</item>
+        <item quantity="other">975961_%s h</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_minutes_new">
+        <item quantity="zero">975968_%s min</item>
+        <item quantity="one">975967_1 min</item>
+        <item quantity="two">975970_%s min</item>
+        <item quantity="few">975969_%s min</item>
+        <item quantity="many">975971_%s min</item>
+        <item quantity="other">975966_%s min</item>
+    </plurals>
+    <plurals name="game_bounce_data_unit_time_seconds_new">
+        <item quantity="zero">975930_%s s</item>
+        <item quantity="one">975928_1 s</item>
+        <item quantity="two">975932_%s s</item>
+        <item quantity="few">975931_%s s</item>
+        <item quantity="many">975933_%s s</item>
+        <item quantity="other">975929_%s s</item>
+    </plurals>
+    <plurals name="have_authorizations_count">
+        <item quantity="zero">877077_%1$d permissions granted</item>
+        <item quantity="one">863105_%1$d permission granted</item>
+        <item quantity="two">877080_%1$d permissions granted</item>
+        <item quantity="few">877078_%1$d permissions granted</item>
+        <item quantity="many">877079_%1$d permissions granted</item>
+        <item quantity="other">863104_%1$d permissions granted</item>
+    </plurals>
+    <plurals name="hyper_mode_bout_unit_new">
+        <item quantity="zero">1006761_%s times</item>
+        <item quantity="one">1006760_%s time</item>
+        <item quantity="two">1006763_%s times</item>
+        <item quantity="few">1006762_%s times</item>
+        <item quantity="many">1006764_%s times</item>
+        <item quantity="other">1006759_%s times</item>
+    </plurals>
+    <plurals name="hyper_mode_count_unit_new">
+        <item quantity="zero">1006769_%s apps</item>
+        <item quantity="one">1006768_%s app</item>
+        <item quantity="two">1006771_%s apps</item>
+        <item quantity="few">1006770_%s apps</item>
+        <item quantity="many">1006772_%s apps</item>
+        <item quantity="other">1006767_%s apps</item>
+    </plurals>
+    <plurals name="hyper_mode_time_minute_unit">
+        <item quantity="zero">1006338_%s min</item>
+        <item quantity="one">1006337_1 min</item>
+        <item quantity="two">1006340_%s min</item>
+        <item quantity="few">1006339_%s min</item>
+        <item quantity="many">1006341_%s min</item>
+        <item quantity="other">1006336_%s min</item>
+    </plurals>
+    <plurals name="hyper_mode_time_unit_new">
+        <item quantity="zero">1033370_%s s</item>
+        <item quantity="one">1033368_%s s</item>
+        <item quantity="two">1033372_%s s</item>
+        <item quantity="few">1033371_%s s</item>
+        <item quantity="many">1033373_%s s</item>
+        <item quantity="other">1033369_%s s</item>
+    </plurals>
+    <plurals name="invalidate_old_password_warn">
+        <item quantity="zero">"1069439_The old password can't be used for resetting after %d incorrect attempts."</item>
+        <item quantity="one">"1069438_The old password can't be used for resetting after %1$d incorrect attempt."</item>
+        <item quantity="two">"1069441_The old password can't be used for resetting after %d incorrect attempts."</item>
+        <item quantity="few">"1069440_The old password can't be used for resetting after %d incorrect attempts."</item>
+        <item quantity="many">"1069442_The old password can't be used for resetting after %d incorrect attempts."</item>
+        <item quantity="other">"1069437_The old password can't be used for resetting after %d incorrect attempts."</item>
+    </plurals>
+    <plurals name="manage_trust_agents_summary_on">
+        <item quantity="zero">873035_1 active trust agent</item>
+        <item quantity="one">147518_%d active trust agents</item>
+        <item quantity="two">873038_1 active trust agent</item>
+        <item quantity="few">873036_1 active trust agent</item>
+        <item quantity="many">873037_1 active trust agent</item>
+        <item quantity="other">836756_1 active trust agent</item>
+    </plurals>
+    <plurals name="memory_usage_apps_summary">
+        <item quantity="zero">871361_%1$d apps used memory in the last %2$s</item>
+        <item quantity="one">64089_1 app used memory in the last %2$s</item>
+        <item quantity="two">871364_%1$d apps used memory in the last %2$s</item>
+        <item quantity="few">871362_%1$d apps used memory in the last %2$s</item>
+        <item quantity="many">871363_%1$d apps used memory in the last %2$s</item>
+        <item quantity="other">835927_%1$d apps used memory in the last %2$s</item>
+    </plurals>
+    <plurals name="old_password_support_unlock_countdown_message">
+        <item quantity="zero">1065461_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+        <item quantity="one">1065460_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+        <item quantity="two">1065463_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+        <item quantity="few">1065462_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+        <item quantity="many">1065464_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+        <item quantity="other">1065459_If you enter your new password incorrectly 5 times, you can still use your old password to reset it for the next %1$d h %2$d min.</item>
+    </plurals>
+    <plurals name="old_password_verify_fail">
+        <item quantity="zero">1065214_Incorrect password. %d attempts left.</item>
+        <item quantity="one">1065212_Incorrect password. %1$d attempt left.</item>
+        <item quantity="two">1065216_Incorrect password. %d attempts left.</item>
+        <item quantity="few">1065215_Incorrect password. %d attempts left.</item>
+        <item quantity="many">1065217_Incorrect password. %d attempts left.</item>
+        <item quantity="other">1065213_Incorrect password. %d attempts left.</item>
+    </plurals>
+    <plurals name="optimizable_count">
+        <item quantity="zero">871536_%1$d items can be optimized</item>
+        <item quantity="one">70310_%1$d item can be optimized</item>
+        <item quantity="two">871539_%1$d items can be optimized</item>
+        <item quantity="few">871537_%1$d items can be optimized</item>
+        <item quantity="many">871538_%1$d items can be optimized</item>
+        <item quantity="other">836068_%1$d items can be optimized</item>
+    </plurals>
+    <plurals name="permission_recommend_risk_message_v2">
+        <item quantity="zero">938897_%1$d apps have unnecessary permissions.</item>
+        <item quantity="one">938896_%1$d app has unnecessary permissions.</item>
+        <item quantity="two">938899_%1$d apps have unnecessary permissions.</item>
+        <item quantity="few">938898_%1$d apps have unnecessary permissions.</item>
+        <item quantity="many">938900_%1$d apps have unnecessary permissions.</item>
+        <item quantity="other">938895_%1$d apps have unnecessary permissions.</item>
+    </plurals>
+    <plurals name="privacy_question_error_info">
+        <item quantity="zero">1060807_Wrong answer. %1$d attempts remaining.</item>
+        <item quantity="one">1060805_Wrong answer. %1$d attempt remaining.</item>
+        <item quantity="two">1060809_Wrong answer. %1$d attempts remaining.</item>
+        <item quantity="few">1060808_Wrong answer. %1$d attempts remaining.</item>
+        <item quantity="many">1060810_Wrong answer. %1$d attempts remaining.</item>
+        <item quantity="other">1060806_Wrong answer. %1$d attempts remaining.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_minute">
+        <item quantity="zero">1060801_Try again in %d minutes.</item>
+        <item quantity="one">1060799_Try again in %d minute</item>
+        <item quantity="two">1060803_Try again in %d minutes.</item>
+        <item quantity="few">1060802_Try again in %d minutes.</item>
+        <item quantity="many">1060804_Try again in %d minutes.</item>
+        <item quantity="other">1060800_Try again in %d minutes.</item>
+    </plurals>
+    <plurals name="privacy_question_locked_time_sec">
+        <item quantity="zero">1062501_Try again in %d seconds</item>
+        <item quantity="one">1062499_Try again in %d second</item>
+        <item quantity="two">1062503_Try again in %d seconds</item>
+        <item quantity="few">1062502_Try again in %d seconds</item>
+        <item quantity="many">1062504_Try again in %d seconds</item>
+        <item quantity="other">1062500_Try again in %d seconds</item>
+    </plurals>
+    <plurals name="red_dot_with_number_description">
+        <item quantity="zero">875908_%d new notifications</item>
+        <item quantity="one">840949_%d new notification</item>
+        <item quantity="two">875911_%d new notifications</item>
+        <item quantity="few">875909_%d new notifications</item>
+        <item quantity="many">875910_%d new notifications</item>
+        <item quantity="other">840948_%d new notifications</item>
+    </plurals>
+    <plurals name="retry_count_ticker">
+        <item quantity="zero">873584_Try again in %d s</item>
+        <item quantity="one">158130_Try again in %d s</item>
+        <item quantity="two">873587_Try again in %d s</item>
+        <item quantity="few">873585_Try again in %d s</item>
+        <item quantity="many">873586_Try again in %d s</item>
+        <item quantity="other">836935_Try again in %d s</item>
+    </plurals>
+    <plurals name="running_applications_freed">
+        <item quantity="zero">875093_%1$d apps closed, %2$.2f MB freed up</item>
+        <item quantity="one">827452_%1$d app closed, %2$.2f MB freed up</item>
+        <item quantity="two">875096_%1$d apps closed, %2$.2f MB freed up</item>
+        <item quantity="few">875094_%1$d apps closed, %2$.2f MB freed up</item>
+        <item quantity="many">875095_%1$d apps closed, %2$.2f MB freed up</item>
+        <item quantity="other">837471_%1$d apps closed, %2$.2f MB freed up</item>
+    </plurals>
+    <plurals name="security_summary_apps_security">
+        <item quantity="one">83706_%1$d app locked</item>
+        <item quantity="other">83706_%1$d apps locked</item>
+    </plurals>
+    <plurals name="security_summary_float_window">
+        <item quantity="one">83699_Blocked %1$d Time</item>
+        <item quantity="other">83699_Blocked %1$d Times</item>
+    </plurals>
+    <plurals name="security_summary_harassment_call">
+        <item quantity="one">83702_%1$d Call</item>
+        <item quantity="other">83702_%1$d Calls</item>
+    </plurals>
+    <plurals name="security_summary_harassment_sms">
+        <item quantity="one">83703_%1$d SMS Message</item>
+        <item quantity="other">83703_%1$d SMS Messages</item>
+    </plurals>
+    <plurals name="security_summary_intelligent_identification_contact">
+        <item quantity="one">83705_Identified %1$d Number</item>
+        <item quantity="other">83705_Identified %1$d Numbers</item>
+    </plurals>
+    <plurals name="security_summary_payment_protection">
+        <item quantity="one">83701_Protected %1$d payment</item>
+        <item quantity="other">83701_Protected %1$d payments</item>
+    </plurals>
+    <plurals name="security_summary_permission_manager">
+        <item quantity="one">83698_Blocked %1$d Time</item>
+        <item quantity="other">83698_Blocked %1$d Times</item>
+    </plurals>
+    <plurals name="security_summary_private_info_protect">
+        <item quantity="one">85951_Protected %1$d Item of Personal Information</item>
+        <item quantity="other">85951_Protected %1$d Items of Personal Information</item>
+    </plurals>
+    <plurals name="security_summary_pseudo_base_station">
+        <item quantity="one">83704_Blocked %1$d Fake Base Station</item>
+        <item quantity="other">83704_Blocked %1$d Fake Base Stations</item>
+    </plurals>
+    <plurals name="settings_optimizable_count">
+        <item quantity="zero">873235_%1$d items can be optimized</item>
+        <item quantity="one">150726_%1$d item can be optimized</item>
+        <item quantity="two">873238_%1$d items can be optimized</item>
+        <item quantity="few">873236_%1$d items can be optimized</item>
+        <item quantity="many">873237_%1$d items can be optimized</item>
+        <item quantity="other">836814_%1$d items can be optimized</item>
+    </plurals>
+    <plurals name="special_access_permission_allowed_count">
+        <item quantity="zero">877073_Permission granted to %1$d apps</item>
+        <item quantity="one">863050_Permission granted to %1$d app</item>
+        <item quantity="two">877076_Permission granted to %1$d apps</item>
+        <item quantity="few">877074_Permission granted to %1$d apps</item>
+        <item quantity="many">877075_Permission granted to %1$d apps</item>
+        <item quantity="other">863051_Permission granted to %1$d apps</item>
+    </plurals>
+    <plurals name="third_app_status_text">
+        <item quantity="zero">874208_%1$d apps on</item>
+        <item quantity="one">168689_%1$d app on</item>
+        <item quantity="two">874211_%1$d apps on</item>
+        <item quantity="few">874209_%1$d apps on</item>
+        <item quantity="many">874210_%1$d apps on</item>
+        <item quantity="other">837128_%1$d apps on</item>
+    </plurals>
+</resources>

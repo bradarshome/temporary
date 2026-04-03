@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:paddingTop="@dimen/ringer_mode_preference_padding_top" android:paddingBottom="@dimen/ringer_mode_preference_padding_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/ringer_mode_preference_padding_start" android:paddingEnd="@dimen/ringer_mode_preference_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.oplus.settings.feature.sound.ringermode.RingerModeItemView android:id="@id/ringer_mode_normal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:ringer_mode_desc="@string/ringer_mode_nomal" app:ringer_mode_icon="@drawable/ringer_mode_normal" />
+        <com.oplus.settings.feature.sound.ringermode.RingerModeItemView android:id="@id/ringer_mode_vibrate" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:ringer_mode_desc="@string/ringer_mode_vibrate" app:ringer_mode_icon="@drawable/ringer_mode_vibrate" />
+        <com.oplus.settings.feature.sound.ringermode.RingerModeItemView android:id="@id/ringer_mode_slient" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:ringer_mode_desc="@string/ringer_mode_silent" app:ringer_mode_icon="@drawable/ringer_mode_slient" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

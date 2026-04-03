@@ -1,0 +1,18 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877735",
+    "id": "536877735",
+    "type": "apk",
+    "name": "跳转到此设备上的服务",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "我是一个APK软件包，提供不可见的服务。包含跳转到此设备上的服务的能力，适用于语音类的入口。"
+  },
+  "intent": {},
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_open_services_on_this_device.json"
+  }
+}

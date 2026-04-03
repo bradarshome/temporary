@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen app:key="wizard_display_settings_preferencescreen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.WizardDisplayPreviewPreference android:selectable="false" android:key="preview_preference" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="category_size">
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_default" android:key="display_size_default" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_middle" android:key="display_size_middle" />
+        <com.oplus.settings.widget.preference.OplusMarkPreference android:persistent="false" android:title="@string/screen_zoom_large" android:key="display_size_large" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/support_preference_foot_preference_padding_bottom" android:order="5100" />
+</PreferenceScreen>

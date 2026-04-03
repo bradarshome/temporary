@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:id="@id/layout_view" android:paddingTop="24.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/imageAiPower" android:layout_width="@dimen/ai_power_translation_width" android:layout_height="@dimen/ai_power_translation_height" android:scaleType="centerCrop" android:maxWidth="@dimen/ai_power_translation_width" android:maxHeight="@dimen/ai_power_translation_height" android:layout_centerInParent="true" android:forceDarkAllowed="false" />
+        <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/imageAiPowerButton" android:layout_width="@dimen/ai_power_translation_width" android:layout_height="@dimen/ai_power_translation_height" android:scaleType="centerCrop" android:maxWidth="@dimen/ai_power_translation_width" android:maxHeight="@dimen/ai_power_translation_height" android:layout_centerInParent="true" android:forceDarkAllowed="false" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

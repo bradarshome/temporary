@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/root_layout" android:paddingTop="8.0dp" android:paddingBottom="5.0dp" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/coui_preference_fragment_item_padding_side"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textColor="?couiColorSecondNeutral" android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" />
+    <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_primary_neutral" android:gravity="end" android:id="@id/restore_brightness" android:paddingTop="4.0dp" android:layout_width="100.0dp" android:layout_height="wrap_content" android:text="@string/font_weight_restore" android:layout_alignParentTop="true" android:paddingStart="6.0dp" android:layout_marginEnd="4.0dp" android:layout_alignParentEnd="true" />
+</RelativeLayout>

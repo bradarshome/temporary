@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/content_layout" android:paddingTop="@dimen/coui_popup_list_window_item_padding_top_and_bottom" android:paddingBottom="@dimen/coui_popup_list_window_item_padding_top_and_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/coui_popup_list_window_min_width" android:minHeight="@dimen/coui_popup_list_window_item_min_height">
+        <TextView android:textSize="16.0sp" android:textColor="?couiColorPrimaryNeutral" android:layout_gravity="center_vertical" android:id="@id/popup_list_window_item_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxWidth="@dimen/coui_popup_list_window_item_max_width" android:layout_weight="1.0" android:lineSpacingMultiplier="1.2" android:fontFamily="sans-serif-regular" android:textAlignment="viewStart" android:layout_marginStart="@dimen/dimen_16" android:layout_marginEnd="@dimen/dimen_16" android:textFontWeight="400" />
+    </LinearLayout>
+    <View android:layout_gravity="center|bottom" android:id="@id/divide" android:background="?couiColorDivider" android:layout_width="match_parent" android:layout_height="@dimen/coui_popup_list_divider_height" android:layout_marginLeft="@dimen/coui_popup_list_window_item_title_margin_with_no_icon" android:layout_marginRight="@dimen/coui_popup_list_window_item_title_margin_with_no_icon" android:forceDarkAllowed="false" />
+</LinearLayout>

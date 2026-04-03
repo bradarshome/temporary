@@ -1,0 +1,153 @@
+.class public Lcom/android/settings/development/WebViewAppPreferenceController;
+.super Lcom/android/settingslib/development/DeveloperOptionsPreferenceController;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/android/settings/core/PreferenceControllerMixin;
+
+
+# static fields
+.field private static final TAG:Ljava/lang/String; = "WebViewAppPrefCtrl"
+
+.field private static final WEBVIEW_APP_KEY:Ljava/lang/String; = "select_webview_provider"
+
+
+# instance fields
+.field private final mPackageManager:Landroid/content/pm/PackageManager;
+
+.field private final mWebViewUpdateServiceWrapper:Lcom/android/settings/webview/WebViewUpdateServiceWrapper;
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/settingslib/development/DeveloperOptionsPreferenceController;-><init>(Landroid/content/Context;)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/android/settings/development/WebViewAppPreferenceController;->mPackageManager:Landroid/content/pm/PackageManager;
+
+    new-instance p1, Lcom/android/settings/webview/WebViewUpdateServiceWrapper;
+
+    invoke-direct {p1}, Lcom/android/settings/webview/WebViewUpdateServiceWrapper;-><init>()V
+
+    iput-object p1, p0, Lcom/android/settings/development/WebViewAppPreferenceController;->mWebViewUpdateServiceWrapper:Lcom/android/settings/webview/WebViewUpdateServiceWrapper;
+
+    return-void
+.end method
+
+.method private getDefaultAppLabel()Ljava/lang/CharSequence;
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/android/settings/development/WebViewAppPreferenceController;->getDefaultAppInfo()Lcom/android/settingslib/applications/DefaultAppInfo;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lcom/android/settingslib/applications/DefaultAppInfo;->loadLabel()Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public getDefaultAppInfo()Lcom/android/settingslib/applications/DefaultAppInfo;
+    .locals 4
+    .annotation build Landroidx/annotation/VisibleForTesting;
+    .end annotation
+
+    iget-object v0, p0, Lcom/android/settings/development/WebViewAppPreferenceController;->mWebViewUpdateServiceWrapper:Lcom/android/settings/webview/WebViewUpdateServiceWrapper;
+
+    invoke-virtual {v0}, Lcom/android/settings/webview/WebViewUpdateServiceWrapper;->getCurrentWebViewPackage()Landroid/content/pm/PackageInfo;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/android/settingslib/applications/DefaultAppInfo;
+
+    iget-object v2, p0, Lcom/android/settingslib/core/AbstractPreferenceController;->mContext:Landroid/content/Context;
+
+    iget-object p0, p0, Lcom/android/settings/development/WebViewAppPreferenceController;->mPackageManager:Landroid/content/pm/PackageManager;
+
+    invoke-static {}, Landroid/os/UserHandle;->myUserId()I
+
+    move-result v3
+
+    if-nez v0, :cond_0
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, v0, Landroid/content/pm/PackageInfo;->applicationInfo:Landroid/content/pm/ApplicationInfo;
+
+    :goto_0
+    invoke-direct {v1, v2, p0, v3, v0}, Lcom/android/settingslib/applications/DefaultAppInfo;-><init>(Landroid/content/Context;Landroid/content/pm/PackageManager;ILandroid/content/pm/PackageItemInfo;)V
+
+    return-object v1
+.end method
+
+.method public getPreferenceKey()Ljava/lang/String;
+    .locals 0
+
+    const-string/jumbo p0, "select_webview_provider"
+
+    return-object p0
+.end method
+
+.method public updateState(Landroidx/preference/Preference;)V
+    .locals 1
+
+    invoke-direct {p0}, Lcom/android/settings/development/WebViewAppPreferenceController;->getDefaultAppLabel()Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/android/settingslib/development/DeveloperOptionsPreferenceController;->mPreference:Landroidx/preference/Preference;
+
+    instance-of v0, v0, Lcom/coui/appcompat/preference/COUIPreference;
+
+    if-eqz v0, :cond_1
+
+    invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object p0, p0, Lcom/android/settingslib/development/DeveloperOptionsPreferenceController;->mPreference:Landroidx/preference/Preference;
+
+    check-cast p0, Lcom/coui/appcompat/preference/COUIPreference;
+
+    invoke-virtual {p0, p1}, Lcom/coui/appcompat/preference/COUIPreference;->setAssignment(Ljava/lang/CharSequence;)V
+
+    goto :goto_0
+
+    :cond_0
+    const-string p1, "WebViewAppPrefCtrl"
+
+    const-string v0, "No default app"
+
+    invoke-static {p1, v0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    iget-object p1, p0, Lcom/android/settingslib/development/DeveloperOptionsPreferenceController;->mPreference:Landroidx/preference/Preference;
+
+    check-cast p1, Lcom/coui/appcompat/preference/COUIPreference;
+
+    iget-object p0, p0, Lcom/android/settingslib/core/AbstractPreferenceController;->mContext:Landroid/content/Context;
+
+    sget v0, Lcom/android/settings/R$string;->app_list_preference_none:I
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getText(I)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Lcom/coui/appcompat/preference/COUIPreference;->setAssignment(Ljava/lang/CharSequence;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

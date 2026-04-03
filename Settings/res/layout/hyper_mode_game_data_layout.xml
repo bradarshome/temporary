@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:orientation="horizontal" android:padding="@dimen/dimen_32" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_game_optimize_cpu" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" settings:viewText="@string/hyper_mode_game_optimize_cpu" />
+    <com.oplus.settings.feature.othersettings.hypermode.HyperModeSystemView android:id="@id/hyper_mode_game_optimize_memory" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dimen_20" settings:viewText="@string/hyper_mode_system_optimize_memory" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

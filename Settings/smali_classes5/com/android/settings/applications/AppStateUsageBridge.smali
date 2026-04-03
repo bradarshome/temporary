@@ -1,0 +1,111 @@
+.class public Lcom/android/settings/applications/AppStateUsageBridge;
+.super Lcom/android/settings/applications/AppStateAppOpsBridge;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/android/settings/applications/AppStateUsageBridge$UsageState;
+    }
+.end annotation
+
+
+# static fields
+.field private static final APP_OPS_LOADER_STATS:I = 0x5f
+
+.field private static final APP_OPS_OP_CODES:[I
+
+.field private static final APP_OPS_USAGE_STATS:I = 0x2b
+
+.field public static final FILTER_APP_USAGE:Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;
+
+.field private static final PM_LOADER_STATS:Ljava/lang/String; = "android.permission.LOADER_USAGE_STATS"
+
+.field public static final PM_PERMISSIONS:[Ljava/lang/String;
+
+.field private static final PM_USAGE_STATS:Ljava/lang/String; = "android.permission.PACKAGE_USAGE_STATS"
+
+.field private static final TAG:Ljava/lang/String; = "AppStateUsageBridge"
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    const/16 v0, 0x2b
+
+    const/16 v1, 0x5f
+
+    filled-new-array {v0, v1}, [I
+
+    move-result-object v0
+
+    sput-object v0, Lcom/android/settings/applications/AppStateUsageBridge;->APP_OPS_OP_CODES:[I
+
+    const-string v0, "android.permission.PACKAGE_USAGE_STATS"
+
+    const-string v1, "android.permission.LOADER_USAGE_STATS"
+
+    filled-new-array {v0, v1}, [Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/android/settings/applications/AppStateUsageBridge;->PM_PERMISSIONS:[Ljava/lang/String;
+
+    new-instance v0, Lcom/android/settings/applications/AppStateUsageBridge$1;
+
+    invoke-direct {v0}, Lcom/android/settings/applications/AppStateUsageBridge$1;-><init>()V
+
+    sput-object v0, Lcom/android/settings/applications/AppStateUsageBridge;->FILTER_APP_USAGE:Lcom/oplus/settingslib/applications/ApplicationsState$AppFilter;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState;Lcom/android/settings/applications/AppStateBaseBridge$Callback;)V
+    .locals 6
+
+    sget-object v4, Lcom/android/settings/applications/AppStateUsageBridge;->APP_OPS_OP_CODES:[I
+
+    sget-object v5, Lcom/android/settings/applications/AppStateUsageBridge;->PM_PERMISSIONS:[Ljava/lang/String;
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v3, p3
+
+    invoke-direct/range {v0 .. v5}, Lcom/android/settings/applications/AppStateAppOpsBridge;-><init>(Landroid/content/Context;Lcom/oplus/settingslib/applications/ApplicationsState;Lcom/android/settings/applications/AppStateBaseBridge$Callback;[I[Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getUsageInfo(Ljava/lang/String;I)Lcom/android/settings/applications/AppStateUsageBridge$UsageState;
+    .locals 0
+
+    invoke-super {p0, p1, p2}, Lcom/android/settings/applications/AppStateAppOpsBridge;->getPermissionInfo(Ljava/lang/String;I)Lcom/android/settings/applications/AppStateAppOpsBridge$PermissionState;
+
+    move-result-object p0
+
+    new-instance p1, Lcom/android/settings/applications/AppStateUsageBridge$UsageState;
+
+    invoke-direct {p1, p0}, Lcom/android/settings/applications/AppStateUsageBridge$UsageState;-><init>(Lcom/android/settings/applications/AppStateAppOpsBridge$PermissionState;)V
+
+    return-object p1
+.end method
+
+.method public updateExtraInfo(Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;Ljava/lang/String;I)V
+    .locals 0
+
+    invoke-virtual {p0, p2, p3}, Lcom/android/settings/applications/AppStateUsageBridge;->getUsageInfo(Ljava/lang/String;I)Lcom/android/settings/applications/AppStateUsageBridge$UsageState;
+
+    move-result-object p0
+
+    iput-object p0, p1, Lcom/oplus/settingslib/applications/ApplicationsState$AppEntry;->extraInfo:Ljava/lang/Object;
+
+    return-void
+.end method

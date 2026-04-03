@@ -1,0 +1,39 @@
+.class public Lcom/android/settings/enterprise/FailedPasswordWipeCurrentUserPreferenceController;
+.super Lcom/android/settings/enterprise/FailedPasswordWipePreferenceControllerBase;
+.source "SourceFile"
+
+
+# static fields
+.field private static final KEY_FAILED_PASSWORD_WIPE_CURRENT_USER:Ljava/lang/String; = "failed_password_wipe_current_user"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/android/settings/enterprise/FailedPasswordWipePreferenceControllerBase;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getMaximumFailedPasswordsBeforeWipe()I
+    .locals 0
+
+    iget-object p0, p0, Lcom/android/settings/enterprise/FailedPasswordWipePreferenceControllerBase;->mFeatureProvider:Lcom/android/settings/enterprise/EnterprisePrivacyFeatureProvider;
+
+    invoke-interface {p0}, Lcom/android/settings/enterprise/EnterprisePrivacyFeatureProvider;->getMaximumFailedPasswordsBeforeWipeInCurrentUser()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public getPreferenceKey()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "failed_password_wipe_current_user"
+
+    return-object p0
+.end method

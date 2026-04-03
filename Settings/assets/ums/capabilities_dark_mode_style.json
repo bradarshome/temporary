@@ -1,0 +1,36 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000380",
+      "key": "com.android.settings.set_dark_mode_style",
+      "name": "设置暗色风格",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "暗色风格",
+        "增强/适中/柔和"
+      ],
+      "description": "\u003c增强/适中/柔和\u003e属于\u003c选择\u003e类设置项，\u003c设置暗色风格\u003e是\u003c增强/适中/柔和\u003e设置项的一个具体操作指令，主要用于可以选择调整喜欢的暗色风格",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_dark_mode_style"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "dark_mode_style_value",
+            "type": "string",
+            "required": false,
+            "description": "增强/适中/柔和类型，取值限定值为[增强,适中,柔和]，可缺失",
+            "name": "暗色风格"
+          }
+        ]
+      }
+    }
+  ]
+}

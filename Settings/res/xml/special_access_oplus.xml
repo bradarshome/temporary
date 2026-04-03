@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/special_access"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="special_access_category" settings:top_margin_type="small">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/fluid_cloud_display_real_time_activity_title" android:key="post_promoted_notifications" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.oplus.settings.feature.appmanager.details.OplusPostPromotedNotificationsDetails" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/write_settings" android:key="write_settings_apps" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:keywords="@string/keywords_write_settings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$WriteSettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/manage_notification_access_title" android:key="notification_access" android:fragment="com.oplus.settings.privacy.OplusNotificationAccessSettings" settings:activity="com.oplus.settings.OplusSubSettings" settings:controller="com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessController" settings:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/usage_access" android:key="special_app_usage_access" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:keywords="@string/keywords_write_settings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$UsageAccessSettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/manage_external_storage_title" android:key="manage_external_storage" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$ManageExternalStorageActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/change_nfc_tag_apps_title_oplus" android:key="change_nfc_tag_apps_state" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:controller="com.android.settings.nfc.NfcTagAppsPreferenceController" settings:keywords="@string/keywords_change_nfc_tag_apps_state" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$ChangeNfcTagAppsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/premium_sms_access_title" android:key="premium_sms" android:fragment="com.oplus.settings.feature.appmanager.OplusPremiumSmsAccess" settings:activity="com.oplus.settings.OplusSubSettings" settings:controller="com.android.settings.applications.specialaccess.premiumsms.PremiumSmsController" settings:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/change_wifi_state_title" android:key="change_wifi_state" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$ChangeWifiStateActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/interact_across_profiles_title" android:key="interact_across_profiles" android:fragment="com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesSettings" settings:controller="com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$InteractAcrossProfilesSettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/media_management_apps_title" android:key="media_management_apps" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:keywords="@string/keywords_media_management_apps" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$MediaManagementAppsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/floating_window_title" android:key="floating_window_manager" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$OverlaySettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/picture_in_picture_title" android:key="picture_in_picture" android:fragment="com.oplus.settings.applications.specialaccess.pictureinpicture.OplusPictureInPictureSettings" settings:activity="com.oplus.settings.OplusSubSettings" settings:controller="com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureController" settings:keywords="@string/picture_in_picture_keywords" settings:layoutCategory="no_icon_and_summary" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/background_pop_up_page" android:key="background_pop_up_page" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.oplus.settings.OplusSettingsActivity$OplusBackgroundPopUpPageActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/use_full_screen_intent_title" android:key="use_full_screen_intent" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.oplus.settings.feature.appmanager.details.OplusUseFullScreenIntentDetails" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/alarms_and_reminders_title_oplus" android:key="alarms_and_reminder" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$AlarmsAndRemindersActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/turn_screen_on_title_oplus" android:key="turn_screen_on" android:fragment="com.android.settings.applications.manageapplications.ManageApplications" settings:activity="com.oplus.settings.OplusSubSettings" settings:layoutCategory="no_icon_and_summary">
+            <extra android:name="classname" android:value="com.android.settings.Settings$TurnScreenOnSettingsActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

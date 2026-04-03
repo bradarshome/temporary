@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>"كىچىك "</item>
+        <item>چوڭ</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>مىلادىيە چېسلاسىنى كۆرسىتىش</item>
+        <item>مىلادىيە ۋە دېھقانلار چېسلاسىنى كۆرسىتىش</item>
+        <item>كۆرسەتمەسلىك</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>يوق</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ياكى CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>باشتىن-ئاخىر ئېھتىياجلىق</item>
+        <item>15 مىنۇتتىن كېيىن ئېھتىياجلىق</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>ئېتىش</item>
+        <item>تەڭشەپ سىناش</item>
+        <item>تەپسىلىي</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>30 كۈندىن ئاشقان</item>
+        <item>60 كۈندىن ئاشقان</item>
+        <item>90 كۈندىن ئاشقان</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>"سىستېمىنىڭ سۈكۈتتىكى قىممىتىنى ئىشلىتىش: %1$d "</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>ئېتىراپ قىلغان</item>
+        <item>يوق</item>
+        <item>ئىزنا</item>
+        <item>سايە</item>
+        <item>چوقچايغان</item>
+        <item>ئويمان</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>‪‎25%‬</item>
+        <item>‪‎50%‬</item>
+        <item>‪‎75%‬</item>
+        <item>‪‎100%‬</item>
+    </string-array>
+    <string-array name="captioning_preset_selector_titles">
+        <item>ئەپتىن تەڭشەش</item>
+        <item>قارا تەگلىك ئاق خەت</item>
+        <item>ئاق تەگلىك قارا خەت</item>
+        <item>قارا تەگلىك سېرىق خەت</item>
+        <item>كۆك تەگلىك سېرىق خەت</item>
+        <item>ئىختىيارىي</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>سۈكۈتتىكى</item>
+        <item>Sans-serif</item>
+        <item>Sans-serif condensed</item>
+        <item>Sans-serif monospace</item>
+        <item>Serif</item>
+        <item>Serif monospace</item>
+        <item>Casual</item>
+        <item>Cursive</item>
+        <item>Small capitals</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>پەقەت يەرلىك سېستىمىلا</item>
+        <item>ئاپتوماتىك</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>ئاپتوماتىك جۈپلەش</item>
+        <item>چوققا رايونىدا كۆرسىتىش</item>
+        <item>چوققا قىسىمنى يوشۇرۇش (ئەپ پۈتۈن ئېكراندا كۆرسىتىلگەندە)</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>قوڭغۇراق ئاۋاز مىقدارى</item>
+        <item>مېدىيا ئاۋاز مىقدارى</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>تاقاش</item>
+        <item>مودا</item>
+        <item>روك مۇزىكىسى</item>
+        <item>يېزا</item>
+        <item>جاز</item>
+        <item>كلاسسىك</item>
+        <item>مېتال</item>
+        <item>بۇلۇس</item>
+        <item>Hip Hop</item>
+        <item>ئۇسۇل ناخشىسى</item>
+        <item>ئېلېكترون</item>
+        <item>ئۆزى ئېنىقلىما بېرىش</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>‪‎FAT32‬ (سۈكۈتتىكى)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>ئەڭ كۆپ ئىشلىتىلىدىغان كۆچمە ساقلىغۇچ ھۆججىتى سىستېما تىپى</item>
+        <item>يېڭىلانغان ھۆججەت سىستېما تىپى ‪‎4G‬دىن چوڭ يەككە ھۆججەتنى قوللايدۇ، PC غا ئۇلىغاندا ئالدى بىلەن قوزغاتقۇچى قاچىلاشنى تەلەپ قىلىشى مۇمكىن.</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>دەرھال</item>
+        <item>5 سېكۇنت</item>
+        <item>15 سېكۇنت</item>
+        <item>30 سېكۇنت</item>
+        <item>1 مىنۇت</item>
+        <item>2 مىنۇت</item>
+        <item>5 مىنۇت</item>
+        <item>10 مىنۇت</item>
+        <item>30 مىنۇت</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>قىسقا</item>
+        <item>ئوتتۇراھال</item>
+        <item>ئۇزۇن</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>يوق</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>سىنبەلگىنى كۆرسىتىش</item>
+        <item>سانىنى كۆرسىتىش</item>
+        <item>كۆرسەتمەسلىك</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>سىنبەلگىنى كۆرسىتىش</item>
+        <item>سانىنى كۆرسىتىش</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>سىستېما بوشلۇقى</item>
+        <item>SD كارتا بوشلۇقى</item>
+        <item>سىستېما بەلگىلەيدۇ</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>سىستېما بوشلۇقى</item>
+        <item>يان تېلېفون ساقلىغۇچى</item>
+        <item>سىستېما بەلگىلەيدۇ</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>سۈكۈتتىكى</item>
+        <item>مودا</item>
+        <item>روك مۇزىكىسى</item>
+        <item>يېزا</item>
+        <item>جاز</item>
+        <item>كلاسسىك</item>
+        <item>مېتال</item>
+        <item>بۇلۇس</item>
+        <item>Hip Hop</item>
+        <item>ئۇسۇل ناخشىسى</item>
+        <item>ئېلېكترون</item>
+        <item>خاسلاشتۇرۇش</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>6 سېكۇنت</item>
+        <item>دائىم يورۇق</item>
+        <item>ئېتىش</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>سىزنىڭ بىر مۇئەللىمىڭىزنىڭ ئىسمى؟</item>
+        <item>ئانىڭىزنىڭ ئىسمى؟</item>
+        <item>ئاتىڭىزنىڭ ئىسمى؟</item>
+        <item>تولۇق ئوتتۇرا مەكتىپىڭىزنىڭ ئىسمى؟</item>
+        <item>سىز ئەڭ ياقتۇرىدىغان ئاشخانىنىڭ ئىسمى؟</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>نورمال</item>
+        <item>ئوتتۇرا دەرىجە</item>
+        <item>يېتىشمەسلىك</item>
+        <item>جىددىي يېتىشمەسلىك</item>
+        <item>نامەلۇم</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>ئۈچ تەرەپ ئەپ</item>
+        <item>سېستىمىدىكى ئەپ</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 سېكۇنت</item>
+        <item>30 سېكۇنت</item>
+        <item>1 مىنۇت</item>
+        <item>2 مىنۇت</item>
+        <item>5 مىنۇت</item>
+        <item>10 مىنۇت</item>
+        <item>30 مىنۇت</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>سۈرۈشتۈرۈش</item>
+        <item>مەڭگۈ يول قويماسلىق</item>
+        <item>ئىزچىل يول قويۇش</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>يوق</item>
+        <item>قولدا</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>ئۇلىنىش ئۈزۈلدى</item>
+        <item>دەسلىپىگە قايتۇرۇۋاتىدۇ...</item>
+        <item>قوبۇللاۋاتىدۇ...</item>
+        <item>ئۇلاندى</item>
+        <item>ۋاقىتتىن ھالقىپ كېتىش</item>
+        <item>مەغلۇب بولدى</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>WLAN</item>
+        <item>كۆچمە سانلىق مەلۇمات</item>
+        <item>WLAN بىلەنلا چەكلىنىش</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>WLAN</item>
+        <item>كۆچمە سانلىق مەلۇمات</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>ياق</item>
+        <item>ھەئە</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>تىنچ ھالەت</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>ئاپتوماتىك تەكشۈرۈش</item>
+        <item>ئېقىم مىقدارى بويىچە ھەق ھېسابلاش دەپ قاراش</item>
+        <item>ئېقىم مىقدارى بويىچە ھەق ھېسابلىماسلىق دەپ قاراش</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>ئۇلاندى</item>
+        <item>تەكلىپ قىلىندى</item>
+        <item>مەغلۇب بولدى</item>
+        <item>ئىشلەتكىلى بولىدۇ</item>
+        <item>دائىرىدىن ھالقىغان</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ئاجىز</item>
+        <item>ئاجىز</item>
+        <item>ئادەتتىكى</item>
+        <item>ياخشى</item>
+        <item>كۈچلۈك</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>سىكاننېرلاۋاتىدۇ...</item>
+        <item>ئۇلىنىۋاتىدۇ...</item>
+        <item>سالاھىيەتنى دەلىللەۋاتىدۇ...</item>
+        <item>IP ئادرېسىغا ئېرىشىۋاتىدۇ...</item>
+        <item>ئۇلاندى</item>
+        <item>تورمۇزلاندى</item>
+        <item>ئۇلىنىش ئۈزۈلۈۋاتىدۇ...</item>
+        <item>ئۇلىنىش ئۈزۈۋېتىلدى</item>
+        <item>مەغلۇب بولدى</item>
+        <item>توختىتىلدى</item>
+        <item>ۋاقىتلىق ئېتىلدى (تور ياخشى ئەمەس)</item>
+    </string-array>
+</resources>

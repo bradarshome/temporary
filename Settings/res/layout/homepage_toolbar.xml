@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.appbar.SettingsCollapsableAppBarLayout android:id="@id/app_bar_layout" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" app:elevation="0.0dp" app:hasDivider="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.SettingsCollapsingToolbarLayout android:id="@id/collapsingToolbarLayout" app:title="@string/settings_label" style="@style/COUICollapsingToolbarLayoutStyle.WithSearch">
+        <com.coui.appcompat.toolbar.COUIToolbar android:id="@id/toolbar_options" android:paddingLeft="@dimen/coui_preference_card_margin_horizontal" android:paddingRight="@dimen/coui_preference_card_margin_horizontal" style="@style/COUICollapsedToolbarStyle" />
+    </com.google.android.material.appbar.SettingsCollapsingToolbarLayout>
+    <com.android.settings.intelligence.search.SearchViewAnimate android:layout_gravity="center_horizontal" android:id="@id/searchView" android:layout_width="match_parent" android:layout_height="@dimen/coui_search_view_height" android:layout_marginTop="@dimen/searchview_top_margin" android:paddingStart="@dimen/coui_search_view_padding_start_in_toolbar" android:paddingEnd="@dimen/coui_search_view_padding_end_in_toolbar" app:couiSearchViewMainIcon="@drawable/coui_search_view_voice_icon" app:functionalButtonText="@string/coui_search_view_cancel" app:searchHint="@string/settings_search_tips" />
+</com.google.android.material.appbar.SettingsCollapsableAppBarLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/predictive_back_animation_supported_apps" android:key="predict_back_supported_apps_title_key" settings:keywords="@string/predictive_back_animation_supported_apps"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="oplus_predict_back_support_app_list" settings:isFirstCategory="true" />
+    <Preference android:enabled="false" android:layout="@layout/preference_predict_back_place_holder" android:key="oplus_predict_back_place_holder" settings:isPreferenceVisible="false" />
+</PreferenceScreen>

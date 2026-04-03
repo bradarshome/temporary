@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:persistent="false" android:title="@string/lab_other_setting_menu_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/dual_earphone_setting_title" android:key="lab_double_ear_switch" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/string_well_being_title" android:key="lab_well_being_switch" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/settings_dc_backlight_mode_title_new_DC" android:key="lab_dc_backlight_switch" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/heart_rate_detection" android:key="lab_heart_rate_switch" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/lab_mini_capsule_title" android:key="lab_mini_capsule_switch" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/speaker_dust_removal_drainage_new" android:key="lab_dust_removal_drainage_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.SettingsBottomTipPreference android:persistent="false" android:selectable="false" android:summary="@string/lab_other_setting_menu_hint" />
+</PreferenceScreen>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/content_fl" android:paddingTop="@dimen/holo_audio_mode_layout_paddingTop" android:layout_width="@dimen/holo_audio_play_view_size" android:layout_height="@dimen/holo_audio_play_view_size">
+            <ImageView android:id="@id/smart_mode_preview_placeholder" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/holo_video_default_bg" />
+            <ImageView android:id="@id/holo_audio_smart_mode_movie_view_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/holo_audio_video_bg" />
+            <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioMovieView android:id="@id/holo_audio_smart_mode_movie_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/coui_preference_header_footer_textsize" android:textColor="?couiColorSecondNeutral" android:gravity="center_horizontal" android:id="@id/text_play_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/holo_audio_smart_mode_play_tips_new" />
+        <com.oplus.settings.feature.sound.holoaudio.view.HoloAudioPreviewView android:layout_gravity="center_horizontal" android:id="@id/holo_audio_smart_start_play" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/holo_audio_play_button_margin_top" android:layout_marginBottom="@dimen/holo_audio_play_button_margin_bottom" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

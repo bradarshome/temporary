@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="30.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/list_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dolby_choose_list_title_margin_bottom" android:layout_marginBottom="0.0dp" android:text="@string/oreality_choose_scene" android:layout_marginStart="@dimen/dolby_choose_list_title_margin_start" android:layout_marginEnd="@dimen/dolby_choose_list_title_margin_end" style="@style/COUIPreferenceCategoryStyle.Title" />
+    <androidx.recyclerview.widget.COUIRecyclerView android:id="@id/oreality_mode_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dolby_mode_list_margin_start" android:layout_marginEnd="@dimen/dolby_mode_list_margin_end" />
+    <ViewStub android:id="@id/oreality_music_equalizer_custom_view_stub" android:layout="@layout/music_equalizaer_custom_view" android:inflatedId="@id/music_equalizer_custom_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dolby_divider_line_margin_start_end" android:layout_marginEnd="@dimen/dolby_divider_line_margin_start_end" />
+</LinearLayout>

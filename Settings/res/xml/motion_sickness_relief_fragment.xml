@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen android:title="@string/motion_sickness_relief" android:key="motion_sickness_relief_screen"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:top_margin_type="small">
+        <com.oplus.settings.feature.motionsickness.MotionSicknessGuidePreference android:selectable="false" android:key="motion_sickness_relief_guide" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory>
+        <com.oplus.settings.widget.preference.SettingDisabledClickSwitchPreference android:title="@string/motion_sickness_relief" android:key="motion_sickness_relief_switch" android:summary="@string/motion_sickness_relief_summary" app:keywords="@string/keywords_motion_sickness_relief" />
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/motion_sickness_relief_car_moves_title" android:key="motion_sickness_relief_car_moves" android:summary="@string/motion_sickness_relief_car_moves_summary" app:isPreferenceVisible="false" />
+        <com.coui.appcompat.preference.COUIMarkPreference android:title="@string/motion_sickness_relief_permanent_title" android:key="motion_sickness_relief_permanent" android:summary="@string/motion_sickness_relief_permanent_summary" app:isPreferenceVisible="false" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+</androidx.preference.PreferenceScreen>

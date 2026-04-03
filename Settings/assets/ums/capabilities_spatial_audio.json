@@ -1,0 +1,28 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1000444",
+      "key": "com.android.settings.open_spatial_audio_page",
+      "packageName": "com.android.settings",
+      "name": "打开空间音频页面",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "声音与振动",
+        "空间音频"
+      ],
+      "description": "空间音频属于页面类设置项，主要功能是打开空间音频页面。打开空间音频页面是空间音频设置项的一个具体操作指令，主要用于跳转空间音频设置页。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_spatial_audio"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/coui_preference" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/linear_layout" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/TextAppearance.SmallText" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_primary_neutral" android:gravity="right" android:id="@id/tv_default" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/color_mode2_adjust_default" android:layout_weight="1.0" />
+        <View android:id="@id/space" android:layout_width="20.0dp" android:layout_height="wrap_content" />
+        <TextView android:textAppearance="@style/TextAppearance.SmallText" android:textSize="@dimen/TD05" android:textColor="@color/coui_color_primary_neutral" android:gravity="left" android:id="@id/tv_colorful" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/color_mode2_adjust_bright" android:layout_weight="1.0" />
+    </LinearLayout>
+    <com.coui.appcompat.seekbar.COUISectionSeekBar android:id="@id/seekbar" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

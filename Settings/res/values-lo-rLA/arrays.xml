@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>ນ້ອຍ</item>
+        <item>ໃຫຍ່</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>ສະແດງປະຕິທິນກຣິກໍຣຽນ</item>
+        <item>ສະແດງປະຕິທິນກຣິກໍຣຽນ ແລະ ປະຕິທິນຈັນທະຄະຕິ</item>
+        <item>ຢ່າສະແດງ</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ບໍ່ມີ</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ຫຼື CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>ຈໍາເປັນສະເໝີ</item>
+        <item>ຈໍາເປັນຫຼັງຈາກ 15 ນາທີ</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>ປິດຢູ່</item>
+        <item>ແກ້ໄຂບັນຫາ</item>
+        <item>ການໃຊ້ຖ້ອຍຄຳຫຼາຍເກີນໄປ</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>ຫຼາຍກວ່າ 30 ວັນ</item>
+        <item>ຫຼາຍກວ່າ 60 ວັນ</item>
+        <item>ຫຼາຍກວ່າ 90 ວັນ</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>ໃຊ້ຄ່າເດີມຂອງລະບົບ: %1$d</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>ຄ່າເດີມ</item>
+        <item>ບໍ່ມີ</item>
+        <item>ໂຄງຮ່າງ</item>
+        <item>ເງົາພາບ</item>
+        <item>ຍົກສູງຂຶ້ນ</item>
+        <item>ຕໍ່າລົງ</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>25%</item>
+        <item>50%</item>
+        <item>75%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>ຄ່າເດີມ</item>
+        <item>Sans-serif</item>
+        <item>Sans-Serif ຕົວຫຍໍ້</item>
+        <item>Sans-serif monospace</item>
+        <item>Serif</item>
+        <item>Serif monospace</item>
+        <item>ທຳມະດາ</item>
+        <item>ຕົວໜັງສືຕິດກັນ</item>
+        <item>ຕົວພິມໃຫຍ່ຂະໜາດນ້ອຍ</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>ໃນ​ປະ​ເທດ​ເທົ່າ​ນັ້ນ</item>
+        <item>ອັດຕະໂນມັດ</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>ປັບ​ໄດ້​ອັດຕະໂນມັດ</item>
+        <item>​ສະ​ແດງ​ກ້ອງ​ໜ້າ</item>
+        <item>ເຊື່ອງກ້ອງໜ້າ (ເມື່ອແອັບ​ຢູ່​ໃນໜ້າຈໍ​ແບບເຕັມໜ້າຈໍ)</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>ລະດັບສຽງໂທເຂົ້າ</item>
+        <item>ລະດັບສຽງມີເດຍ</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>ປິດ</item>
+        <item>ປັອບ</item>
+        <item>ຣັອກ</item>
+        <item>ລູກທຸ່ງ</item>
+        <item>ແຈ໊ສ</item>
+        <item>ຄລາດສິກ</item>
+        <item>ມີໂທລ</item>
+        <item>ບລູ</item>
+        <item>ຮິບຮັອບ</item>
+        <item>ແດ້ນຊ໌</item>
+        <item>ອີເລັກໂທຣ</item>
+        <item>ປັບຕາມຄວາມຕ້ອງການ</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>FAT32 (ຄ່າເດີມ)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>ປະ​ເພດ​ລະ​ບົບ​ໄຟ​ລ​ທີ່​ໃຊ້​ກັນ​ຢ່າງ​ແຜ່ຫຼາຍ​ສຳ​ລັບ​ອຸ​ປະ​ກອນ​ຈັ​ເກັບ​ຂໍ້​ມູນ​ມື​ຖື</item>
+        <item>​ປັບ​ປຸງ​ລະ​ບົບ​ໄຟ​ລ​ທີ່​ອະ​ນຸ​ຍາດ​ສຳ​ລັບ​ໄຟ​ລ​ຂະ​ໜາດຫຼາຍກວ່າ 4GB. ອາດ​ຈຳ​ເປັນ​ຕ້ອງ​ຕິດ​ຕັ້ງ​ໄດ​ຣ​ເວີ​ໃນ PC ຂອງ​ທ່ານ​ສຳ​ລັບ​ການ​ໂອນ​ໄຟ​ລ.</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ທັນທີ</item>
+        <item>5 ວິນາທີ</item>
+        <item>15 ວິນາທີ</item>
+        <item>30 ວິນາທີ</item>
+        <item>1 ນາທີ</item>
+        <item>2 ນາທີ</item>
+        <item>5 ນາທີ</item>
+        <item>10 ນາທີ</item>
+        <item>30 ນາທີ</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ສັ້ນ</item>
+        <item>ປານກາງ</item>
+        <item>ຍາວ</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>ບໍ່ມີ</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>ໄອຄອນ</item>
+        <item>ຈຳນວນການແຈ້ງເຕືອນ</item>
+        <item>ຢ່າສະແດງ</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>​ສະ​ແດງ​ໄອ​ຄອນ</item>
+        <item>​ສະ​ແດງ​ຈຳ​ນວນ​ການ​ແຈ້ງ​ເຕືອນ</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>ໜ່ວຍເກັບຂອງລະບົບ</item>
+        <item>ບ່ອນເກັບມ້ຽນໃນໂທລະສັບ</item>
+        <item>ຄ່າເດີມຂອງລະບົບ</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>ພື້ນທີ່ວ່າງລະບົບ</item>
+        <item>ບ່ອນເກັບມ້ຽນໃນໂທລະສັບ</item>
+        <item>ຂຶ້ນກັບລະບົບ</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>ຄ່າເດີມ</item>
+        <item>ປັອບ</item>
+        <item>ຣັອກ</item>
+        <item>ລູກທຸ່ງ</item>
+        <item>ແຈ໊ສ</item>
+        <item>ຄລາດສິກ</item>
+        <item>ມີໂທລ</item>
+        <item>ບລູ</item>
+        <item>ຮິບຮັອບ</item>
+        <item>ແດ້ນຊ໌</item>
+        <item>ອີເລັກໂທຣນິກ</item>
+        <item>ປັບຕາມຄວາມຕ້ອງການ</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>6 ວິ</item>
+        <item>ເປີດສະເໝີ</item>
+        <item>ປິດ</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>ໜຶ່ງໃນຄູສອນຂອງທ່ານຊື່ຫຍັງ?</item>
+        <item>ແມ່ຂອງທ່ານຊື່ຫຍັງ?</item>
+        <item>ພໍ່ຂອງທ່ານຊື່ຫຍັງ?</item>
+        <item>ໂຮງຮຽນອຸດົມຂອງທ່ານຊື່ວ່າແນວໃດ?</item>
+        <item>ຮ້ານອາຫານທີ່ທ່ານມັກຊື່ວ່າແນວໃດ?</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>ປົກກະຕິ</item>
+        <item>ປານກາງ</item>
+        <item>ຕໍ່າ</item>
+        <item>ຕໍ່າຫຼາຍ</item>
+        <item>ບໍ່ຮູ້ຈັກ</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>ແອັບຂອງພາກສ່ວນທີສາມ</item>
+        <item>ແອັບຂອງລະບົບ</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 ວິນາທີ</item>
+        <item>30 ວິນາທີ</item>
+        <item>1 ນາທີ</item>
+        <item>2 ນາທີ</item>
+        <item>5 ນາທີ</item>
+        <item>10 ນາທີ</item>
+        <item>30 ນາທີ</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>ຖາມ</item>
+        <item>ຢ່າອະນຸຍາດ</item>
+        <item>ອະນຸຍາດສະເໝີ</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>ບໍ່ມີ</item>
+        <item>ດ້ວຍມື</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>ຕັດເຊື່ອມຕໍ່ແລ້ວ</item>
+        <item>ກໍາລັງລິເລີ່ມ…</item>
+        <item>ກໍາລັງເຊື່ອມຕໍ່…</item>
+        <item>ເຊື່ອມຕໍ່ແລ້ວ</item>
+        <item>ໝົດເວລາ</item>
+        <item>ບໍ່ສຳເລັດຜົນ</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>Wi-Fi</item>
+        <item>ມືຖື</item>
+        <item>Wi-Fi ເທົ່ານັ້ນ</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>Wi-Fi</item>
+        <item>ມືຖື</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>ບໍ່</item>
+        <item>ຕົກລົງ</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ຄົງທີ່</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>ກວດຫາໂດຍອັດຕະໂນມັດ</item>
+        <item>ປະຕິບັດຕາມທີ່ວັດແທກ</item>
+        <item>ປະຕິບັດຕາມທີ່ບໍ່ໄດ້ວັດແທກ</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>ເຊື່ອມຕໍ່ແລ້ວ</item>
+        <item>ເຊີນແລ້ວ</item>
+        <item>ບໍ່ສຳເລັດຜົນ</item>
+        <item>ມີໃຫ້</item>
+        <item>ນອກຂອບເຂດ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ບໍ່ດີ</item>
+        <item>ບໍ່ດີ</item>
+        <item>ຍຸຕິທໍາ</item>
+        <item>ດີ</item>
+        <item>ດີເລີດ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>ກໍາລັງສະແກນ…</item>
+        <item>ກໍາລັງເຊື່ອມຕໍ່…</item>
+        <item>ກໍາລັງກວດຮັບຮອງ…</item>
+        <item>ຂໍເອົາທີ່ຢູ່ IP…</item>
+        <item>ເຊື່ອມຕໍ່ແລ້ວ</item>
+        <item>ໂຈະແລ້ວ</item>
+        <item>ກໍາລັງຕັດເຊື່ອມຕໍ່…</item>
+        <item>ຕັດເຊື່ອມຕໍ່ແລ້ວ</item>
+        <item>ບໍ່ສຳເລັດຜົນ</item>
+        <item>ບລັອກແລ້ວ</item>
+        <item>ການຫຼີກ​ລຽງການເຊື່ອມຕໍ່ບໍ່ດີຊົ່ວຄາວ</item>
+    </string-array>
+</resources>

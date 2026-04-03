@@ -1,0 +1,184 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001434",
+      "key": "com.android.settings.set_font_weight",
+      "name": "调整字体粗细",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "字体粗细"
+      ],
+      "description": "字体粗细属于连续数值调节类设置项，主要功能是调节字体的粗细。调整字体粗细是字体粗细设置项的一个具体操作指令，主要用于调整当前系统字体的粗细。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_font_weight"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "font_weight",
+            "type": "string",
+            "required": false,
+            "description": "字体粗细类型，取值范围不定，可能为[默认（亮色模式78 暗色模式71）,固定数值（范围0 - 100）]，可缺失",
+            "name": "字体粗细",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001436",
+      "key": "com.android.settings.open_font_weight_adaptation",
+      "name": "开启字体根据场景自动调整粗细",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "根据场景自动调整粗细"
+      ],
+      "description": "根据场景自动调整粗细属于开关类设置项，主要功能是系统对于字体的自适应粗细调整。开启字体根据场景自动调整粗细是根据场景自动调整粗细设置项的一个具体操作指令，主要用于开启根据场景自动调整粗细功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_font_weight_adaptation"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001437",
+      "key": "com.android.settings.close_font_weight_adaptation",
+      "name": "关闭字体根据场景自动调整粗细",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "根据场景自动调整粗细"
+      ],
+      "description": "根据场景自动调整粗细属于开关类设置项，主要功能是系统对于字体的自适应粗细调整。关闭字体根据场景自动调整粗细是根据场景自动调整粗细设置项的一个具体操作指令，主要用于关闭根据场景自动调整粗细功能。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "close_font_weight_adaptation"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001459",
+      "key": "com.android.settings.set_font_weight_adaptation",
+      "name": "设置字体根据场景自动调整粗细",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "根据场景自动调整粗细"
+      ],
+      "description": "根据场景自动调整粗细属于页面类设置项，主要功能是系统对于字体的自适应粗细调整。设置字体根据场景自动调整粗细是根据场景自动调整粗细设置项的一个具体操作指令，主要用于跳转OPPO Sans字体，用户可开启/关闭根据场景自动调整粗细。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "open_font_weight_adaptation_page"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001671",
+      "key": "com.android.settings.increase_font_weight",
+      "name": "调粗字体",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "字体粗细"
+      ],
+      "description": "字体粗细属于连续数值调节类设置项，主要功能是调节字体的粗细。调粗字体是字体粗细设置项的一个具体操作指令，主要用于调粗当前系统字体。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "increase_font_weight"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "font_weight_value",
+            "type": "int32",
+            "required": false,
+            "description": "字体粗细数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "字体粗细",
+            "askAnswer": ""
+          }
+        ]
+      }
+    },
+    {
+      "id": "1001672",
+      "key": "com.android.settings.decrease_font_weight",
+      "name": "调细字体",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "壁纸与个性化",
+        "字体",
+        "字体粗细"
+      ],
+      "description": "字体粗细属于连续数值调节类设置项，主要功能是调节字体的粗细。调细字体是字体粗细设置项的一个具体操作指令，主要用于调细当前系统字体。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "decrease_font_weight"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "font_weight_value",
+            "type": "int32",
+            "required": false,
+            "description": "字体粗细数值，取值范围为[0,100]，最小为[0],最大为[100]，可缺失",
+            "name": "字体粗细",
+            "askAnswer": ""
+          }
+        ]
+      }
+    }
+  ]
+}

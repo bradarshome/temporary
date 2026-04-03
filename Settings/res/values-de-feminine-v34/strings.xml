@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_dev_already">Okay, du bist bereits Entwicklerin.</string>
+    <string name="show_dev_countdown">{count,plural, =1{Nur noch # Schritt und du bist Entwicklerin.}other{Nur noch # Schritte und du bist Entwicklerin.}}</string>
+    <string name="show_dev_on">Du bist jetzt Entwicklerin!</string>
+    <string name="user_owner">Eigentümerin</string>
+</resources>

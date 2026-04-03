@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>តូច</item>
+        <item>ធំ</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>បង្ហាញប្រតិទិនគ្រឹស្ដសករាជ</item>
+        <item>បង្ហាញប្រតិទិនគ្រឹស្ដសករាជ និងចន្ទគតិ</item>
+        <item>កុំបង្ហាញ</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>គ្មាន</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAP ឬ CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>ទាមទារជានិច្ច</item>
+        <item>ទាមទារបន្ទាប់ពី 15 នាទី</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>បិទ</item>
+        <item>កំណែកូដ</item>
+        <item>បរិយាយ</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>លើសពី 30 ថ្ងៃ</item>
+        <item>លើសពី 60 ថ្ងៃ</item>
+        <item>លើសពី 90 ថ្ងៃ</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>ប្រើលំនាំដើមរបស់ប្រព័ន្ធ៖ %1$d</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>លំនាំដើម</item>
+        <item>គ្មាន</item>
+        <item>គ្រោង</item>
+        <item>ទម្លាក់ស្រមោល</item>
+        <item>បានបង្កើន</item>
+        <item>បានបន្ថយ</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>25%</item>
+        <item>50%</item>
+        <item>75%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>Default</item>
+        <item>Sans-Serif</item>
+        <item>Sans-Serif condensed</item>
+        <item>Sans-Serif Monospace</item>
+        <item>Serif</item>
+        <item>Serif Monospace</item>
+        <item>Casual</item>
+        <item>Cursive</item>
+        <item>Small Capitals</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>ដើមប៉ុណ្ណោះ</item>
+        <item>ស្វ័យប្រវត្តិ</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>បត់បែនដោយស្វ័យប្រវត្តិ</item>
+        <item>បង្ហាញកាមេរ៉ាខាងមុខ</item>
+        <item>លាក់កាមេរ៉ាខាងមុខ (នៅពេលកម្មវិធីនៅក្នុងអេក្រង់ពេញ)</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>កម្រិតសំឡេងរោទិ៍</item>
+        <item>កម្រិតសំឡេងមេឌៀ</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>បិទ</item>
+        <item>ចង្វាក់ប៉ុប</item>
+        <item>រ៉ក់</item>
+        <item>ខោនទ្រី</item>
+        <item>ជេស</item>
+        <item>ក្លាស៊ិក</item>
+        <item>មេតាល់</item>
+        <item>ប្ល៊ូ</item>
+        <item>ហ៊ីបហប</item>
+        <item>ដាន់</item>
+        <item>អេឡិចត្រូនិក</item>
+        <item>ផ្ទាល់ខ្លួន</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>FAT32 (លំនាំដើម)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>ប្រភេទប្រព័ន្ធឯកសារដែលប្រើញឹកញាប់បំផុតសម្រាប់ឧបករណ៍ទំហំផ្ទុកចល័ត</item>
+        <item>បានកែលម្អប្រព័ន្ធឯកសារដែលអនុញ្ញាតសម្រាប់ឯកសារមានទំហំលើសពី 4GB។ ប្រហែលជាតម្រូវឱ្យដំឡើងដ្រាយវើនៅលើកុំព្យូទ័ររបស់អ្នកសម្រាប់ការផ្ទេរឯកសារ។</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>ភ្លាម</item>
+        <item>5 វិនាទី</item>
+        <item>15 វិនាទី</item>
+        <item>30 វិនាទី</item>
+        <item>1 នាទី</item>
+        <item>2 នាទី</item>
+        <item>5 នាទី</item>
+        <item>10 នាទី</item>
+        <item>30 នាទី</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ខ្លី</item>
+        <item>មធ្យម</item>
+        <item>វែង</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>គ្មាន</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>រូបតំណាង</item>
+        <item>ចំនួនការជូនដំណឹង</item>
+        <item>កុំបង្ហាញ</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>បង្ហាញរូបតំណាង</item>
+        <item>បង្ហាញចំនួនការជូនដំណឹង</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>កន្លែងផ្ទុកប្រព័ន្ធ</item>
+        <item>កន្លែងផ្ទុកទូរស័ព្ទ</item>
+        <item>លំនាំដើមប្រព័ន្ធ</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>ទំហំប្រព័ន្ធ</item>
+        <item>កន្លែងផ្ទុកទូរស័ព្ទ</item>
+        <item>ផ្អែកលើប្រព័ន្ធ</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>លំនាំដើម</item>
+        <item>ចង្វាក់ Pop</item>
+        <item>ចង្វាក់រ៉ក់</item>
+        <item>ចង្វាក់ស្រងូតស្រងាត់</item>
+        <item>ចង្វាក់ Jazz</item>
+        <item>ចង្វាក់ Classical</item>
+        <item>ចង្វាក់ Metal</item>
+        <item>ចង្វាក់ ស្រងូតស្រងាត់</item>
+        <item>ចង្វាក់ Hip Hop</item>
+        <item>ចង្វាក់រាំ</item>
+        <item>ចង្វាក់ អេឡិចត្រូនិច</item>
+        <item>ផ្ទាល់ខ្លួន</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>6 វិនាទី</item>
+        <item>បើកជានិច្ច</item>
+        <item>បិទ</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>តើឈ្មោះ​គ្រូបង្រៀនក្នុងចំណោមគ្រូបង្រៀនទាំងអស់របស់អ្នកឈ្មោះអ្វី?</item>
+        <item>តើម្តាយរបស់អ្នកឈ្មោះអ្វី?</item>
+        <item>តើឪពុករបស់អ្នកឈ្មោះអ្វី?</item>
+        <item>តើសាលារៀនវិទ្យាល័យ​របស់អ្នកឈ្មោះអ្វី?</item>
+        <item>តើភោជនីយដ្ឋានដែលជាទីពេញចិត្តរបស់អ្នកឈ្មោះអ្វី?</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>ធម្មតា</item>
+        <item>មធ្យម</item>
+        <item>ទាប</item>
+        <item>ទាបណាស់</item>
+        <item>មិនស្គាល់</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>កម្មវិធីភាគីទីបី</item>
+        <item>កម្មវិធីប្រព័ន្ធ</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>15 វិនាទី</item>
+        <item>30 វិនាទី</item>
+        <item>1 នាទី</item>
+        <item>2 នាទី</item>
+        <item>5 នាទី</item>
+        <item>10 នាទី</item>
+        <item>30 នាទី</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>សួរ</item>
+        <item>មិនដែលអនុញ្ញាត</item>
+        <item>អនុញ្ញាតជានិច្ច</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>គ្មាន</item>
+        <item>ដោយដៃ</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>បានផ្តាច់</item>
+        <item>កំពុងចាប់ផ្តើម…</item>
+        <item>កំពុងភ្ជាប់…</item>
+        <item>បានភ្ជាប់</item>
+        <item>អស់ម៉ោង</item>
+        <item>មិនជោគជ័យ</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>Wi-Fi</item>
+        <item>ទូរស័ព្ទចល័ត</item>
+        <item>តែ Wi-Fi</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>Wi-Fi</item>
+        <item>ទូរស័ព្ទចល័ត</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>ទេ</item>
+        <item>បាទ/ចាស</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>ថេរ</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>រកឃើញដោយស្វ័យប្រវត្តិ</item>
+        <item>ចាត់ទុកថាបានវាស់ម៉ែត្រ</item>
+        <item>ចាត់ទុកថាមិនបានវាស់ម៉ែត្រ</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>បានភ្ជាប់</item>
+        <item>បានអញ្ជើញ</item>
+        <item>មិនជោគជ័យ</item>
+        <item>អាចរកបាន</item>
+        <item>នៅក្រៅជួរ</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ខ្សោយ</item>
+        <item>ខ្សោយ</item>
+        <item>ល្មម</item>
+        <item>ល្អ</item>
+        <item>ល្អប្រសើរ</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>កំពុងស្កេន …</item>
+        <item>កំពុងភ្ជាប់…</item>
+        <item>កំពុងពិនិត្យផ្ទៀងផ្ទាត់…</item>
+        <item>កំពុងទទួលបានអាសយដ្ឋាន IP…</item>
+        <item>បានភ្ជាប់</item>
+        <item>បានពន្យាពេល</item>
+        <item>កំពុងផ្តាច់…</item>
+        <item>បានផ្តាច់</item>
+        <item>មិនជោគជ័យ</item>
+        <item>បានរាំងខ្ទប់</item>
+        <item>ចៀសវាងការភ្ជាប់ខ្សោយបណ្តោះអាសន្ន</item>
+    </string-array>
+</resources>

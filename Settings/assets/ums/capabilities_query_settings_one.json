@@ -1,0 +1,124 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1001778",
+      "key": "com.android.settings.query_video_beauty_settings",
+      "packageName": "com.android.settings",
+      "name": "查看视频通话美颜效果的相关设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "辅助功能",
+        "美颜效果"
+      ],
+      "description": "美颜效果属于查看类设置项，主要功能是 用于查看美颜效果设置项的开关状态。查看视频通话美颜效果的相关设置是美颜效果设置项的一个具体操作指令，主要用于提供跳转至美颜效果设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_video_beauty_function"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001780",
+      "key": "com.android.settings.query_default_sound_settings",
+      "packageName": "com.android.settings",
+      "name": "查看音量键默认调节的音频类型",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "设置",
+        "音量键默认调节"
+      ],
+      "description": "音量键默认调节属于查看类设置项，主要功能是 用于查看音量键默认调节的音频类型。查看音量键默认调节的音频类型是音量键默认调节设置项的一个具体操作指令，主要用于提供跳转至查看音量键默认调节的音频类型设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_default_sound"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001783",
+      "key": "com.android.settings.query_time_format_settings",
+      "packageName": "com.android.settings",
+      "name": "查看时间显示方式",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "时间显示方式"
+      ],
+      "description": "时间显示方式属于查看类设置项，主要功能是 用于查看时间显示方式设置项的选择切换状态。查看时间显示方式是时间显示方式设置项的一个具体操作指令，主要用于提供跳转至时间显示方式设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_time_format"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001784",
+      "key": "com.android.settings.query_auto_settings_time_settings",
+      "packageName": "com.android.settings",
+      "name": "查看自动设置时间的相关设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "系统与更新",
+        "自动设置时间"
+      ],
+      "description": "自动设置时间属于查看类设置项，主要功能是 用于查看自动设置时间设置项的开关状态。查看自动设置时间的相关设置是自动设置时间设置项的一个具体操作指令，主要用于提供跳转至自动设置时间设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_auto_time_settings_function"
+          }
+        }
+      }
+    },
+    {
+      "id": "1001785",
+      "key": "com.android.settings.query_auto_sync_data_settings",
+      "packageName": "com.android.settings",
+      "name": "查看帐号自动同步应用数据的相关设置",
+      "version": "1.0.0",
+      "versionCode": "1000000",
+      "tags": [
+        "用户与帐号",
+        "自动同步应用数据"
+      ],
+      "description": "自动同步应用数据属于查看类设置项，主要功能是 用于查看自动同步应用数据设置项的开关状态。查看帐号自动同步应用数据的相关设置是自动同步应用数据设置项的一个具体操作指令，主要用于提供跳转至自动同步应用数据设置项所在页面的方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "query_auto_sync_data"
+          }
+        }
+      }
+    }
+  ]
+}

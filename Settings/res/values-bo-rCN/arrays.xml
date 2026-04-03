@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="accessibility_button_size_selector_titles">
+        <item>ཆུང་།</item>
+        <item>ཆེ།</item>
+    </string-array>
+    <string-array name="aod_date_entries">
+        <item>ཡི་ཤུའི་ལོ་ཐོ་འགྲེམ་སྟོོན་བྱ།</item>
+        <item>ཡེ་ཤུ་དང་ཟླ་ངོའི་ལོ་ཐོ་དག་འགྲེམ་སྟོན་བྱ།</item>
+        <item>འགྲེམ་སྟོན་མ་བྱེད།</item>
+    </string-array>
+    <string-array name="apn_auth_entries">
+        <item>ཅང་མེད།</item>
+        <item>PAP</item>
+        <item>CHAP</item>
+        <item>PAPཡང་ན་CHAP</item>
+    </string-array>
+    <string-array name="apn_protocol_entries">
+        <item>IPv4</item>
+        <item>IPv6</item>
+        <item>IPv4/IPv6</item>
+    </string-array>
+    <string-array name="authentication_frequency_entries">
+        <item>རྟག་ཏུ་ལྡན་དགོས།</item>
+        <item>སྐར་མ་ 15 རྗེས་ལྡན་དགོས།</item>
+    </string-array>
+    <string-array name="autofill_logging_level_entries">
+        <item>གསོད།</item>
+        <item>སྐྱོན་སེལ་</item>
+        <item>ཚིག་ལྷག་སྐྱོན་ཅན།</item>
+    </string-array>
+    <string-array name="automatic_storage_management_days">
+        <item>ཉིན་ 30 ལས་མང་བ།</item>
+        <item>ཉིན་ 60 ལས་མང་བ།</item>
+        <item>ཉིན་ 90 ལས་མང་བ།</item>
+    </string-array>
+    <string-array name="bluetooth_max_connected_audio_devices">
+        <item>རྒྱུད་ཁོངས་ཀྱི་སོར་བཞག་གྲངས་ཐང་བེད་སྤྱོད། %1$d</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
+    <string-array name="captioning_edge_type_selector_titles">
+        <item>ཐོག་མ་ནས་ཡོད་པ།</item>
+        <item>ཅང་མེད།</item>
+        <item>ཕྱི་ཐིག</item>
+        <item>གྲིབ་ནག་ལྷུང་།</item>
+        <item>ཡར་འདེགས་ཟིན།</item>
+        <item>གྱོན་ཆས་སྤྲས་པ།</item>
+    </string-array>
+    <string-array name="captioning_opacity_selector_titles">
+        <item>25%</item>
+        <item>50%</item>
+        <item>75%</item>
+        <item>100%</item>
+    </string-array>
+    <string-array name="captioning_preset_selector_titles">
+        <item>ཉེར་སྤྱོད་ཀྱིས་སྒྲིག་བཀོད་བྱེད</item>
+        <item>ནག་པོའི་ཐོག་ལ་ཡི་གེ་དཀར་པོ།</item>
+        <item>དཀར་པོའི་ཐོག་ལ་ཡི་གེ་ནག་པོ།</item>
+        <item>ནག་པོའི་ཐོག་ལ་ཡི་གེ་སེར་པོ།</item>
+        <item>སྔོན་པོའི་ཐོག་ལ་ཡི་གེ་སེར་པོ།</item>
+        <item>རང་སྒྲིག</item>
+    </string-array>
+    <string-array name="captioning_typeface_selector_titles">
+        <item>ཐོག་མ་ནས་ཡོད་པ།</item>
+        <item>Sans-serif</item>
+        <item>Sans-serif བཙིར་བ།</item>
+        <item>Sans-serif བར་སྟོང་རྐྱང་མ།</item>
+        <item>Serif</item>
+        <item>Serif བར་སྟོང་རྐྱང་མ།</item>
+        <item>ངེས་མེད།</item>
+        <item>འཁྱུག་བྲིས།</item>
+        <item>མ་ཙ་ཆུང་ཆུང་།</item>
+    </string-array>
+    <string-array name="cdma_subscription_choices">
+        <item>RUIM/SIM</item>
+        <item>NV</item>
+    </string-array>
+    <string-array name="cdma_system_select_choices">
+        <item>ནང་དུ་གཅིག་པུ།</item>
+        <item>རང་འགུལ།</item>
+    </string-array>
+    <string-array name="cut_mode_entries">
+        <item>རང་འགུལ་གྱིས་མཐུན་སྡེབ་བྱེད།</item>
+        <item>སྟོད་ཕྱོགས་ཁྱབ་ཁོངས་ནས་འཆར་བ།</item>
+        <item>རྩེ་མོའི་ཁུལ་ཁོངས(ཉེར་སྤྱོད་ཡོལ་ཡོངས་མངོན་སྟོན་བྱེད་དུས)ཡིབ་སྐུང་བྱེད།</item>
+    </string-array>
+    <string-array name="default_volume_type">
+        <item>དྲིལ་སྒྲ་སྒྲ་ཤུགས།</item>
+        <item>བརྒྱུད་ལམ་སྒྲ་ཤུགས།</item>
+    </string-array>
+    <string-array name="eq_preset_names">
+        <item>བསུམ།</item>
+        <item>དར་ཆེ།</item>
+        <item>འདར་འགྲིལ།</item>
+        <item>དམངས་གཞས།</item>
+        <item>འཇམ་སི།</item>
+        <item>རྩེ་ཕུད།</item>
+        <item>ལྕགས་རྒྱུའི་སྒྲ།</item>
+        <item>སྐྱོ་ཆད།</item>
+        <item>ཧིབ་ཧོབ།</item>
+        <item>འཁྲབ་གཞས།</item>
+        <item>གློག་རྒྱུའི།</item>
+        <item>རང་བཟོས།</item>
+    </string-array>
+    <string-array name="format_type_entries">
+        <item>FAT32 (ཐོག་མ་ནས་ཡོད་པ།)</item>
+        <item>exFAT</item>
+    </string-array>
+    <string-array name="format_type_summarys">
+        <item>ཁ་པར་གསོག་ཆ་སསྒྲིག་ཆས་ཆེད། ཁྱབ་ཆེན་བེད་སྤྱོད་བྱས་པའི་ཡིག་ཆ་རྒྱུད་ཁོངས་རིགས།</item>
+        <item>ཡར་རྒྱས་ཟིན་པའི་ཡིག་ཆ་རྒྱུད་ཁོངས་རིགས། 4G བརྒྱུད་ནས་ཡིག་ཆ་རྐྱང་པ་དག་རམ་འདེགས་བྱེད་པ་ཡིན། སྒེར་གྱི་ཀམ་པུ་ཊར་རམ་ PC སྟེང་སྦྲེལ་མཐུད་བྱེད་སྐབས། ཁྱེད་ཀྱིས་ཐོག་མ་འདེད་སྒུལ་ཡོ་ཆས་སྒྲིག་འཇུག་བྱེད་དགོས་པ་ཡིན།</item>
+    </string-array>
+    <string-array name="lock_after_timeout_entries">
+        <item>འཕྲལ་མར།</item>
+        <item>སྐར་ཆ། 5</item>
+        <item>སྐར་ཆ།15</item>
+        <item>སྐར་ཆ།30</item>
+        <item>སྐར་མ། 1</item>
+        <item>སྐར་མ། 2</item>
+        <item>སྐར་མ། 5</item>
+        <item>སྐར་མ།10</item>
+        <item>སྐར་མ། 30</item>
+    </string-array>
+    <string-array name="long_press_timeout_selector_titles">
+        <item>ཐུང་།</item>
+        <item>འབྲིང་།</item>
+        <item>རིང་།</item>
+    </string-array>
+    <string-array name="mvno_type_entries">
+        <item>ཅང་མེད།</item>
+        <item>SPN</item>
+        <item>IMSI</item>
+        <item>GID</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries">
+        <item>རིས་རྟགས་སྟོན།</item>
+        <item>གྲངས་ཚད་སྟོན།</item>
+        <item>མི་སྟོན།</item>
+    </string-array>
+    <string-array name="notification_prompt_mode_entries_new">
+        <item>རིས་རྟགས་སྟོན།</item>
+        <item>གྲངས་ཚད་སྟོན།</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_removable_sd">
+        <item>རྒྱུད་ཁོངས་གསོག་ཆས།</item>
+        <item>ཁ་པར་གསོག་ཆས།</item>
+        <item>རྒྱུད་ཁོངས་ཐོག་མའི་སྒྲིག་བཀོད།</item>
+    </string-array>
+    <string-array name="oplus_app_install_location_entries_unremovable_sd">
+        <item>རྒྱུད་ཁོངས་སྟོང་ཆ།</item>
+        <item>ཁ་པར་གསོག་ཆས།</item>
+        <item>རྒྱུད་ཁོངས་སྟེང་རྟེན་པ།</item>
+    </string-array>
+    <string-array name="oplus_preset_names">
+        <item>ཐོག་མ་ནས་ཡོད་པ།</item>
+        <item>དར་ཆེ།</item>
+        <item>འདར་འགྲིལ་རོལ་དབྱངས།</item>
+        <item>དམངས་གཞས།</item>
+        <item>རྗེ་སི་རོལ་མོ།</item>
+        <item>སྔ་རབས་རོལ་དབྱངས།</item>
+        <item>ལྕགས་རྒྱུའི་སྒྲ།</item>
+        <item>སྐྱོ་ཆད།</item>
+        <item>ཧིབ་ཧོབ།</item>
+        <item>འཁྲབ་གཞས།</item>
+        <item>གློག་སྒྲ།</item>
+        <item>རང་བཟོས།</item>
+    </string-array>
+    <string-array name="presskey_backlight_timeout_entries">
+        <item>སྐར་ཆ་ 6</item>
+        <item>རྒྱུན་གསལ།</item>
+        <item>ཁ་རྒྱག</item>
+    </string-array>
+    <string-array name="privacy_question_list">
+        <item>ཁྱེད་ཀྱི་དགེ་རྒན་གཅིག་གི་མིང་གང་ཡིན་ནམ།</item>
+        <item>ཁྱེད་ཀྱི་ཨ་མའི་མིང་གང་ཡིན་ནམ།</item>
+        <item>ཁྱེད་ཀྱི་པྰ་ལགས་ཀྱི་མིང་གང་ཡིན་ནམ།</item>
+        <item>ཁྱེད་ཀྱི་འབྲིང་རིམ་སློབ་གྲྭའི་མིང་གང་ཡིན་ནམ།</item>
+        <item>ཁྱེད་ཀྱི་ཟ་ཁང་དགའ་ཤོས་ཀྱི་མིང་གང་ཡིན་ནམ།</item>
+    </string-array>
+    <string-array name="ram_states">
+        <item>རྒྱུན་ལྡན།</item>
+        <item>རན་པོ།</item>
+        <item>དམའ།</item>
+        <item>ཤིན་ཏུ་དམའ།</item>
+        <item>མི་ཤེས་པ།</item>
+    </string-array>
+    <string-array name="running_applications_tabs">
+        <item>ཕྱོགས་གསུམ་པའི་ཉེར་སྤྱོད།</item>
+        <item>རྒྱུད་ཁོངས་ཉེར་སྤྱོད།</item>
+    </string-array>
+    <string-array name="screen_timeout_entries">
+        <item>སྐར་ཆ།15</item>
+        <item>སྐར་ཆ།30</item>
+        <item>སྐར་མ། 1</item>
+        <item>སྐར་མ། 2</item>
+        <item>སྐར་མ། 5</item>
+        <item>སྐར་མ།10</item>
+        <item>སྐར་མ། 30</item>
+    </string-array>
+    <string-array name="security_settings_premium_sms_values">
+        <item>དྲིས།</item>
+        <item>གཏན་ཏུ་བྱེད་མ་འཇུག</item>
+        <item>གཏན་ཏུ་བྱེད་འཇུག</item>
+    </string-array>
+    <string-array name="swipe_direction_values">
+        <item>1</item>
+        <item>0</item>
+    </string-array>
+    <string-array name="vpn_proxy_settings">
+        <item>གང་ཡང་མེད།</item>
+        <item>ལག་དེབ།</item>
+    </string-array>
+    <string-array name="vpn_states">
+        <item>མཐུད་མཚམས་བཅད།</item>
+        <item>འགོ་འཛུགས་བྱེད…</item>
+        <item>མཐུད་སྦྱོར་བྱེད…</item>
+        <item>མཐུད་ཟིན།</item>
+        <item>དུས་ཡོལ།</item>
+        <item>ཐུབ་མ་སོང་།</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2">
+        <item>WLAN</item>
+        <item>ཁ་པར།</item>
+        <item>WLAN ཁོ་ན།</item>
+    </string-array>
+    <string-array name="wifi_calling_mode_choices_v2_without_wifi_only">
+        <item>WLAN</item>
+        <item>ཁ་པར།</item>
+    </string-array>
+    <string-array name="wifi_hidden_entries">
+        <item>མིན།</item>
+        <item>ཡིན།</item>
+    </string-array>
+    <string-array name="wifi_ip_settings">
+        <item>DHCP</item>
+        <item>གསོར་གནས།</item>
+    </string-array>
+    <string-array name="wifi_metered_entries">
+        <item>རང་འགུལ་གྱི་རྩད་གཅོད་བྱ།</item>
+        <item>ཚད་འཇལ་ཟིན་པའི་ཚུལ་འཛིན།</item>
+        <item>ཚད་འཇལ་མ་བྱེད་པའི་ཚུལ་འཛིན།</item>
+    </string-array>
+    <string-array name="wifi_p2p_status">
+        <item>མཐུད་ཟིན།</item>
+        <item>མགྲོན་བོས།</item>
+        <item>ཐུབ་མ་སོང་།</item>
+        <item>ཐོབ་རུང་།</item>
+        <item>རྒྱ་ཁྱོན་བརྒལ།</item>
+    </string-array>
+    <string-array name="wifi_signal">
+        <item>ཞན་པོ།</item>
+        <item>ཞན་པོ།</item>
+        <item>འབྲིང་།</item>
+        <item>ལེགས།</item>
+        <item>ཕུལ་བྱུང་།</item>
+    </string-array>
+    <string-array name="wifi_status">
+        <item></item>
+        <item>བཤེར་འབེབས་བྱེད…</item>
+        <item>མཐུད་སྦྱོར་བྱེད…</item>
+        <item>ཁུངས་སྐྱེལ་བྱེད…</item>
+        <item>IP ཁ་བྱང་ལེན…</item>
+        <item>མཐུད་ཟིན།</item>
+        <item>དུས་འགྱངས།</item>
+        <item>མཐུད་མཚམས་གཅོད…</item>
+        <item>སྦྲེལ་མཐུད་ཆད་འདུག</item>
+        <item>ཐུབ་མ་སོང་།</item>
+        <item>འགོག་ཟིན་པ།</item>
+        <item>གནས་སྐབས་རིང་སྦྲེལ་མཐུད་ཞན་པོ་འཛེམ་སྤོང་བཞིན་པ།</item>
+    </string-array>
+</resources>

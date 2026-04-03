@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oplus_view_drag" android:key="oplus_view_drag_title" app:keywords="@string/oplus_view_drag"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.coui.appcompat.preference.COUIPreferenceCategory app:top_margin_type="small">
+        <com.oplus.settings.feature.viewdrag.OplusViewDragGuidePreference android:layout="@layout/preference_view_drag" android:selectable="false" android:key="oplus_view_drag_guide" app:isPreferenceVisible="true" />
+    </com.coui.appcompat.preference.COUIPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="oplus_view_drag_switch_category">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/oplus_view_drag" android:key="oplus_view_drag_switch" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIPreferenceCategory android:key="oplus_view_drag_support_app_list" app:isFirstCategory="false" />
+    <Preference android:enabled="false" android:layout="@layout/preference_view_drag_place_holder" android:key="oplus_view_drag_place_holder" app:isPreferenceVisible="false" />
+</PreferenceScreen>

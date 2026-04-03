@@ -1,0 +1,20 @@
+{
+  "identifier": {
+    "url": "com.android.settings.536877291",
+    "id": "536877291",
+    "type": "apk",
+    "name": "pointer_speed",
+    "icons": "",
+    "version": "1.0.0",
+    "versionCode": 1000000,
+    "description": "����һ��APK��������ṩ�û��ɼ��ķ��񡣰������ָ�������ȿ��Ƶ����������������������ڡ�"
+  },
+  "intent": {
+  },
+  "runtime": {
+    "type": "background"
+  },
+  "meta-data": {
+    "capabilities": "ums/capabilities_pointer_speed.json"
+  }
+}

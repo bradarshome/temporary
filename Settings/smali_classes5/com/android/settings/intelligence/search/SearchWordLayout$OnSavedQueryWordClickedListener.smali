@@ -1,0 +1,19 @@
+.class public interface abstract Lcom/android/settings/intelligence/search/SearchWordLayout$OnSavedQueryWordClickedListener;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/android/settings/intelligence/search/SearchWordLayout;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "OnSavedQueryWordClickedListener"
+.end annotation
+
+
+# virtual methods
+.method public abstract onSavedQueryWordClicked(Ljava/lang/String;)V
+.end method

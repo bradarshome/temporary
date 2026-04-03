@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="install_all_warning">"Votre téléphone et vos données personnelles sont plus vulnérables aux attaques d'applis inconnues. En installant des applis depuis cette source, vous reconnaissez être responsable de tout dommage causé à votre téléphone ou de toute perte de données pouvant découler de leur utilisation​."</string>
+    <string name="show_dev_already">Inutile, vous êtes déjà développeur.</string>
+    <string name="show_dev_on">Vous êtes désormais développeur !</string>
+</resources>

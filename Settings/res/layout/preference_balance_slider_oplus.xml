@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:orientation="horizontal" android:clickable="false" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="start|center" android:orientation="horizontal" android:id="@id/icon_frame" android:paddingTop="4.0dp" android:paddingBottom="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="56.0dp" android:paddingEnd="12.0dp">
+        <com.android.internal.widget.PreferenceImageView android:id="@android:id/icon" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+    </LinearLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/tv_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PreferenceContent">
+            <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/COUIPreferenceTitleStyle" />
+            <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/support_preference_margin_between_line" android:layout_below="@android:id/title" android:layout_alignStart="@android:id/title" style="@style/COUIPreferenceSummaryStyle" />
+        </RelativeLayout>
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/side_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" settings:layout_constraintTop_toBottomOf="@id/tv_layout">
+            <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textColor="?couiColorPrimaryNeutral" android:id="@id/left_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/accessibility_toggle_primary_balance_left_label" android:maxLines="1" android:layout_weight="1.0" android:textAlignment="viewStart" />
+            <TextView android:textAppearance="?couiTextAppearanceSmallButton" android:textColor="?couiColorPrimaryNeutral" android:id="@id/right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/accessibility_toggle_primary_balance_right_label" android:maxLines="1" android:layout_weight="1.0" android:textAlignment="viewEnd" />
+        </LinearLayout>
+        <com.oplus.settings.feature.accessibility.BalanceSeekBar android:layout_gravity="center_vertical" android:id="@id/seekbar" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" settings:layout_constraintEnd_toEndOf="parent" settings:layout_constraintStart_toStartOf="parent" settings:layout_constraintTop_toBottomOf="@id/side_layout" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

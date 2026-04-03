@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/oplus_trackpad" android:key="key_trackpad_settings"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.othersettings.trackpad.TrackpadVersionUpdateTipsPreference android:persistent="false" android:selectable="false" android:key="key_trackpad_update" />
+    <com.android.settings.applications.SpacePreference android:layout_height="@dimen/dimen_12" />
+    <com.oplus.settings.feature.othersettings.trackpad.TrackpadGuideBannerPreference android:layout="@layout/trackpad_guide_banner_preference" android:selectable="false" android:key="key_trackpad_guide_banner" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:isFirstCategory="false">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/oplus_trackpad" android:key="tpEnable" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_trackpad_pointer_speed" android:key="trackpad_pointer_speed_key" settings:isFirstCategory="true">
+        <com.oplus.settings.feature.othersettings.trackpad.TrackpadPointerSpeedSectionPreference android:selectable="false" android:key="pointer_speed_seekbar" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:title="@string/oplus_trackpad_settings" android:key="trackpad_setting_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:persistent="false" android:title="@string/oplus_swipe_up_down_on_the_page" android:key="key_trackpad_page_motion" android:fragment="com.oplus.settings.feature.othersettings.trackpad.TrackpadPageMotionFragment" settings:showNormalColor="true" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:layout="@layout/coui_preference" android:title="@string/oplus_tap_replace_click" android:key="key_trackpad_tap_replace_click" />
+        <com.oplus.settings.widget.preference.RestrictedMenuPreference android:entries="@array/trackpad_tap_show_menu_entries" android:title="@string/oplus_trackpad_tap_show_menu" android:key="trackpad_tap_show_menu" android:entryValues="@array/trackpad_tap_show_menu_values" settings:restricted="true" settings:showNormalColor="true" settings:useAdminDisabledSummary="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

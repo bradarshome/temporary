@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/screen_pinning_title_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="screen_pinning" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:layout="@layout/coui_preference" android:title="@string/screen_pinning_title_new" android:key="screen_pinning_enable" settings:keywords="@string/screen_pinning_title_new_en" settings:useAdminDisabledSummary="true" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:persistent="false" android:title="@string/screen_pinning_unlock_none_new" android:key="use_screen_lock" settings:keywords="@string/screen_pinning_unlock_none_new_en" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.coui.appcompat.preference.COUIBottomPreference />
+</PreferenceScreen>

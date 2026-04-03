@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/application_detail_label"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.android.settingslib.widget.LayoutPreference android:layout="@layout/installed_app_details_header" android:selectable="false" android:key="header_view" />
+    <com.android.settingslib.widget.LayoutPreference android:layout="@layout/instant_app_buttons" android:selectable="false" android:key="instant_app_buttons" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory settings:key="permission_control_category">
+        <com.oplus.settings.widget.preference.SettingJumpPreference android:title="@string/oplus_manage_notification" android:key="key_notification_manager" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppNotificationPreferenceController" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/permission_manage" android:key="key_permission_manager" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppPermissionPreferenceController" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/action_record_title" android:key="key_action_record" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppActionRecordPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="state_control_category">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/power_management" android:key="battery" settings:layoutCategory="no_icon" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/data_consume_title" android:key="key_data_usage" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppDataUsagePreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/storage_use" android:key="storage_use" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppStoragePreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="display_control_category" settings:controller="com.oplus.settings.feature.appmanager.details.controller.DisplayCategoryPreferenceController">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/app_locale_picker_title_oplus" android:key="app_language_setting" settings:controller="com.android.settings.applications.appinfo.AppLocalePreferenceController" settings:couiAssignment="@string/summary_placeholder" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/launch_by_default" android:selectable="true" android:key="preferred_settings" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppOpenByDefaultPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/match_screen_title" android:key="display_compat" />
+        <com.android.settings.widget.FilterTouchesSwitchPreference android:title="@string/unused_apps_switch" android:key="hibernation_switch" settings:controller="com.android.settings.applications.appinfo.HibernationSwitchPreferenceController" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/alarms_and_reminders_title_oplus" android:key="alarms_and_reminders" android:fragment="com.android.settings.applications.appinfo.AlarmsAndRemindersDetails" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAlarmsAndRemindersDetailPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/floating_window_title" android:key="system_alert_window" android:fragment="com.android.settings.applications.appinfo.DrawOverlayDetails" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusDrawOverlayDetailPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/picture_in_picture_title" android:key="picture_in_picture" android:fragment="com.oplus.settings.feature.appmanager.details.OplusPictureInPictureDetails" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusPictureInPictureDetailPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/app_info_all_services_label" android:key="all_services_settings" settings:controller="com.android.settings.applications.appinfo.AppAllServicesPreferenceController" settings:couiAssignment="@string/summary_placeholder" settings:layoutCategory="no_icon" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="app_settings_link_category">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/app_settings_link" android:key="app_settings_link" settings:layoutCategory="no_icon" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="app_installer_info_category">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/app_other_info" android:key="app_installer_info" settings:controller="com.oplus.settings.feature.appmanager.details.controller.OplusAppInstallerInfoPreferenceController" settings:layoutCategory="no_icon" settings:showSummary="false" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="application_info_recommend_category">
+        <com.oplus.settings.widget.preference.RecommendedPreference android:key="application_info_recommend_preference" settings:controller="com.oplus.settings.feature.appmanager.controller.ApplicationInfoRecommendedController" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

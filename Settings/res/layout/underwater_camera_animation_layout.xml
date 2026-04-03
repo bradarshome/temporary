@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:orientation="vertical" android:clipChildren="true" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:paddingStart="@dimen/breath_light_animation_padding" android:paddingEnd="@dimen/breath_light_animation_padding"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.widget.OplusViewPager android:id="@id/preview_pager" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.coui.appcompat.indicator.COUIPageIndicator android:id="@id/cpi_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" app:dotColor="?couiColorHintNeutral" app:dotSize="6.0dp" app:dotSpacing="3.0dp" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

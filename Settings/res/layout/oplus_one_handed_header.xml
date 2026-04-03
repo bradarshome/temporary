@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:id="@id/onehandedheader_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/imageOneHanded" android:layout_width="328.0dp" android:layout_height="194.0dp" android:layout_marginTop="36.0dp" android:scaleType="centerInside" android:forceDarkAllowed="false" />
+        </LinearLayout>
+        <TextView android:textSize="12.0sp" android:id="@id/textOneHanded" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="32.0dp" android:layout_marginTop="24.0dp" android:layout_marginRight="32.0dp" android:layout_marginBottom="36.0dp" android:text="@string/onehandedmode_settings_description" android:layout_below="@id/layout_view" />
+    </RelativeLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

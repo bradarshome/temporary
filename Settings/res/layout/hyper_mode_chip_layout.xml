@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.coui.appcompat.chip.COUIChip android:ellipsize="end" android:gravity="center" android:id="@id/chip_hyper_mode_system" android:layout_width="wrap_content" android:layout_height="32.0dp" android:maxWidth="130.0dp" android:minWidth="88.0dp" android:text="@string/hyper_mode_system_chip" android:maxLines="1" android:singleLine="true" style="@style/Widget.COUI.Chip.Choice" />
+    <com.coui.appcompat.chip.COUIChip android:ellipsize="end" android:gravity="center" android:id="@id/chip_hyper_mode_game" android:layout_width="wrap_content" android:layout_height="32.0dp" android:maxWidth="130.0dp" android:minWidth="88.0dp" android:text="@string/hyper_mode_game_chip" android:maxLines="1" android:singleLine="true" android:layout_marginStart="@dimen/dimen_8" style="@style/Widget.COUI.Chip.Choice" />
+</LinearLayout>

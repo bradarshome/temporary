@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.segmentbutton.COUISegmentButtonLayout android:layout_gravity="center_horizontal" android:id="@id/segment_button" android:layout_width="match_parent" android:layout_height="@dimen/special_access_chip_group_height" style="@style/SegmentButton"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen android:title="@string/advanced_privacy_settings" android:key="privacy_dashboard_page"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:order="100">
+        <com.oplus.settings.widget.preference.SettingsSimpleJumpPreference android:title="@string/oplus_collect_diagnostics_title" android:key="key_collect_diagnostics" android:summary="@string/oplus_collect_diagnostics_summary" settings:keywords="@string/oplus_collect_diagnostics_title" settings:layoutCategory="no_icon">
+            <intent android:targetPackage="com.tmobile.echolocate" android:action="com.tmobile.device.settings" android:targetClass="com.tmobile.echolocate.ui.OOBEActivity" />
+        </com.oplus.settings.widget.preference.SettingsSimpleJumpPreference>
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+</PreferenceScreen>

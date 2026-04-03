@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:forceDarkAllowed="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/oplus_font_size_13" android:textStyle="bold" android:textColor="@color/oaid_popup_item_selector" android:gravity="center_vertical" android:id="@id/tv_is_allow" android:layout_width="wrap_content" android:layout_height="@dimen/dimen_42" android:minWidth="@dimen/dimen_42" android:layout_marginStart="@dimen/dimen_24" />
+    <ImageView android:id="@id/iv_check_mark" android:background="@drawable/check_mark" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/dimen_44" android:layout_marginEnd="@dimen/dimen_16" />
+</LinearLayout>

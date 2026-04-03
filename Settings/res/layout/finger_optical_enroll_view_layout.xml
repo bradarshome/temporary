@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.feature.fingerprint.view.FingerEffectiveAnimationView android:id="@id/finger_animate_view" android:layout_width="142.0dp" android:layout_height="170.0dp" android:layout_marginTop="@dimen/finger_enroll_anim_margin_top" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:forceDarkAllowed="false" app:anim_renderMode="hardware" />
+    <com.oplus.settings.feature.password.EnrollProtectAnimationLayout android:id="@id/finger_animation_protect" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/finger_enroll_protect_margin_top" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" android:contentDescription="@null" android:forceDarkAllowed="false" />
+    <com.oplus.settings.feature.spatial.video.AlphaMovieView android:id="@id/finger_enroll_guide_view" android:visibility="gone" android:layout_width="@dimen/finger_enroll_anim_view_width" android:layout_height="@dimen/finger_enroll_anim_view_height" android:layout_marginTop="@dimen/finger_guide_margin_top" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view" android:background="@drawable/shape_widget_list" android:focusable="false" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/my_loading_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/preference_fragment_padding_side" android:layout_marginEnd="@dimen/preference_fragment_padding_side">
+        <com.coui.appcompat.progressbar.COUILoadingView android:id="@id/loading_view" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?couiLoadingViewLargeStyle" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

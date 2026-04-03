@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.RestrictedSwitchPreference android:persistent="false" android:title="@string/nfc_quick_toggle_title" android:key="toggle_nfc" android:summary="@string/nfc_quick_toggle_summary" android:disableDependentsState="true" settings:controller="com.android.settings.nfc.NfcPreferenceController" />
+    <com.android.settingslib.widget.MainSwitchPreference android:title="@string/battery_saver_master_switch_title" android:key="battery_saver" android:summary="@string/battery_saver" settings:controller="com.oplus.settings.feature.slice.BatterySaverSliceController" />
+</PreferenceScreen>

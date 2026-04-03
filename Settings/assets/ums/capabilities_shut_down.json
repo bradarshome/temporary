@@ -1,0 +1,41 @@
+{
+  "invokeCaps": [
+    {
+      "id": "1002400",
+      "key": "com.android.settings.set_shutdown_settings",
+      "packageName": "com.android.settings",
+      "name": "设置关机设置",
+      "version": "1.0.1",
+      "versionCode": "1000001",
+      "tags": [
+        "设置",
+        "辅助功能",
+        "关机设置",
+        "关机设置"
+      ],
+      "description": "关机设置属于选择类设置项，主要功能是设置关机的按键操作方式。设置关机设置是关机设置设置项的一个具体操作指令，主要用于设置关机的按键操作方式。",
+      "invoke": {
+        "protocol": {
+          "type": "ApiProxy",
+          "apiType": "ANDROID_CONTENT_PROVIDER",
+          "attributes": {
+            "authority": "com.android.settings.ums_service_provider",
+            "type": "CALL",
+            "method": "set_shut_down_value"
+          }
+        },
+        "inputParams": [
+          {
+            "key": "shutdown_type",
+            "type": "string",
+            "required": false,
+            "description": "关机设置类型，取值限定值为[长按电源键,同时按住电源键和音量加键]，可缺失。",
+            "name": "关机类型",
+            "askAnswer": ""
+          }
+        ],
+        "protocolVariants": []
+      }
+    }
+  ]
+}

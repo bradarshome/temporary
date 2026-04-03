@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:orientation="horizontal" android:id="@id/coui_preference" android:background="@drawable/coui_preference_bg_selector" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/support_preference_min_height" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:ellipsize="none" android:id="@android:id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_weight="1.0" android:layout_marginEnd="16.0dp" style="@style/COUIPreferenceTitleStyle" />
+        <LinearLayout android:layout_gravity="end|center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginBottom="12.0dp" android:layout_weight="1.0" android:textDirection="locale" android:textAlignment="textEnd">
+            <TextView android:layout_gravity="end|center" android:id="@id/assignment_fengchi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" android:textAlignment="textEnd" style="@style/TextAppearance.COUI.List.Assignment.End" />
+            <TextView android:layout_gravity="end|center" android:id="@id/assignment_gameing_three_cores" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" android:textAlignment="textEnd" style="@style/TextAppearance.COUI.List.Assignment.End" />
+            <TextView android:layout_gravity="end|center" android:id="@id/assignment_high_brush" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" android:textAlignment="textEnd" style="@style/TextAppearance.COUI.List.Assignment.End" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="end|center" android:id="@id/img_jump" android:visibility="visible" android:layout_width="12.0dp" android:layout_height="24.0dp" android:src="@drawable/coui_btn_next" android:layout_marginStart="5.0dp" />
+    </LinearLayout>
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

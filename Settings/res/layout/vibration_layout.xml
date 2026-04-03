@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_horizontal" android:orientation="vertical" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/support_preference_title_padding_start" android:paddingEnd="@dimen/support_preference_title_padding_end" style="@style/PreferenceContent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?couiTextAppearanceHeadline6" android:textColor="?couiColorPrimaryNeutral" android:gravity="start" android:id="@id/vibration_type" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/face_circle_width" android:layout_marginBottom="@dimen/face_circle_width" android:layout_weight="1.0" android:textDirection="locale" />
+    <com.oplus.settings.widget.SettingsSeekBar android:id="@id/seekbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:hapticFeedbackEnabled="false" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

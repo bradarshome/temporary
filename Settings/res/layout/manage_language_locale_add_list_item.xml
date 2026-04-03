@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.coui.appcompat.cardlist.COUICardListSelectedItemLayout android:gravity="center_vertical" android:id="@id/content_layout" android:paddingLeft="@dimen/coui_preference_card_margin_horizontal" android:paddingRight="@dimen/coui_preference_card_margin_horizontal" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:paddingStart="@dimen/support_preference_image_padding_start" style="@style/PreferenceContent">
+        <TextView android:id="@android:id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textDirection="locale" style="@style/COUIPreferenceTitleStyle" />
+        <TextView android:id="@android:id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/support_preference_margin_between_line" android:layout_below="@android:id/title" android:layout_alignStart="@android:id/title" style="@style/COUIPreferenceSummaryStyle" />
+    </RelativeLayout>
+    <ImageView android:id="@id/btn_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/support_preference_image_padding_start" android:layout_marginEnd="@dimen/support_preference_image_padding_start" android:layout_alignParentEnd="true" android:forceDarkAllowed="true" />
+</com.coui.appcompat.cardlist.COUICardListSelectedItemLayout>

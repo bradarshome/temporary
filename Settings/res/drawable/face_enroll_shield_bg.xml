@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="214.0dp" android:width="214.0dp" android:viewportWidth="214.0" android:viewportHeight="214.0"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt">
+    <path android:fillColor="#f0f1f2" android:pathData="M107,107m-65.19,0a65.19,65.19 0,1 1,130.38 0a65.19,65.19 0,1 1,-130.38 0" />
+    <path android:fillColor="@drawable/$face_enroll_shield_bg__0" android:pathData="M107,107m-77.04,0a77.04,77.04 0,1 1,154.08 0a77.04,77.04 0,1 1,-154.08 0" />
+</vector>

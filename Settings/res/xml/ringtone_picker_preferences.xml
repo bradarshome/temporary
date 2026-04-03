@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto">
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_follow_sim_one_category" android:order="0" settings:isFirstCategory="true">
+        <com.oplus.settings.widget.preference.SettingSwitchPreference android:title="@string/follow_to_settings" android:key="key_follow_sim_one" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_vibrate_category" android:order="10" settings:isFirstCategory="true">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/exp_tag_name_482" android:key="key_vibrate" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceCategory android:key="key_ringtone_default_category" android:order="20" settings:isFirstCategory="true" />
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:title="@string/system_ringtone" android:key="key_system_ringtone_category" android:order="30">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/classic_ringtone" android:key="key_classic_ringtone" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/nature_ringtones" android:key="key_aquatic_ringtone" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/spotify_ringtone" android:key="key_spotify_ringtones" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/weather_ringtone" android:key="key_weather_ringtone" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/oplus_dynamic_notification_ring" android:key="key_dynamic_notification_ringtone" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory>
+    <com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory android:title="@string/customize_ringtone" android:key="key_custom_ringtone_category" android:order="40">
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/local_ringtone" android:key="key_local_ringtones" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/ringtone_from_network" android:key="key_online_ringtones" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/video_ringtone" android:key="key_online_video_ringtones" />
+        <com.coui.appcompat.preference.COUIJumpPreference android:title="@string/video_ringtone" android:key="key_local_video_ringtones" />
+        <com.coui.appcompat.preference.COUIMenuPreference android:title="@string/video_ringtone" android:key="key_call_video_ringtones" android:entryValues="@array/call_video_ringtones_type" />
+    </com.oplus.settings.widget.preference.SettingsPreferenceEnableCategory>
+</androidx.preference.PreferenceScreen>

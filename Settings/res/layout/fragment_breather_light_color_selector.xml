@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/breath_light_color_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:settings="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/parent_coordinator_layout" android:background="@color/breath_light_color_background" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:layout_gravity="center_horizontal" android:id="@id/breathing_light_show_color" android:background="@color/breath_light_color_background" android:layout_width="@dimen/main_usage_tab_item_min_width" android:layout_height="@dimen/main_usage_tab_item_min_width" android:layout_marginTop="@dimen/breathing_light_textview_top" android:forceDarkAllowed="false" />
+        <com.oplus.anim.EffectiveAnimationView android:layout_gravity="center_horizontal" android:id="@id/animation_gesture_navigation" android:layout_width="@dimen/breathing_light_animator_width" android:layout_height="@dimen/breathing_light_animator_height" android:layout_marginTop="@dimen/breathing_light_animator_top" android:maxWidth="@dimen/breathing_light_animator_width" android:maxHeight="@dimen/breathing_light_animator_height" android:forceDarkAllowed="false" />
+        <include layout="@layout/breather_light_color_drag_view_layout" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</FrameLayout>
